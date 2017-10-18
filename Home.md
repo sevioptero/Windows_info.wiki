@@ -1,3 +1,4 @@
 * [Microsoft Security Compliance Toolkit 1.0](https://www.microsoft.com/en-us/download/details.aspx?id=55319).
 * [Administrative Templates (.admx) for Windows 10 Fall Creators Update (1709)](https://www.microsoft.com/es-es/download/details.aspx?id=56121).
 * [Windows Assessment and Deployment Kit (Windows ADK)](https://developer.microsoft.com/es-es/windows/hardware/windows-assessment-deployment-kit).
+* [Identificadores de seguridad conocidos en los sistemas operativos Windows](https://support.microsoft.com/es-es/help/243330/well-known-security-identifiers-in-windows-operating-systems).
