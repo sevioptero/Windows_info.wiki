@@ -1,5 +1,5 @@
 ## Aplicaciones UWP
-Windows 10 trae integradas una serie de aplicaciones [UWP](https://docs.microsoft.com/es-es/windows/uwp/get-started/whats-a-uwp). Esas aplicaciones se pueden eliminar de la imagen de Windows y así no se instalan a los usuarios del equipo.
+Windows 10 trae integradas (aprovisionadas) una serie de aplicaciones [UWP](https://docs.microsoft.com/es-es/windows/uwp/get-started/whats-a-uwp). Esas aplicaciones se instalan a cada usuario cada vez que realiza el primer inicio de sesión en el sistema. Se pueden eliminar de la imagen de Windows y así no se instalan a los usuarios del equipo.
 ## Consultar las aplicaciones UWP integradas en la imagen
 Partimos de una imagen ISO original de Windows 10. 
 Montamos la ISO y para el ejemplo suponemos que se monta en la unidad E: 
@@ -57,6 +57,7 @@ Microsoft.ZuneVideo_2019.16112.11601.0_neutral_~_8wekyb3d8bbwe
 ```powershell
 Dismount-WindowsImage -Path "C:\Lab\Offline" -Save
 ```
+
 ## Recursos:
 ### Microsoft TechNet
 * [Formato de archivo Windows Imaging (WIM)](https://technet.microsoft.com/es-es/library/cc749478(v=ws.10).aspx)
