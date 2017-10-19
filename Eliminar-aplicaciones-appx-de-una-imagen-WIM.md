@@ -1,6 +1,6 @@
 Partimos de una imagen ISO original de Windows 10. 
 Montamos la ISO y copiamos el archivo \sources\install.wim al directorio C:\Lab\images.
-```cmd
+```
 Dism /Mount-Image /ImageFile:C:\Lab\images\install.wim /Index:1 /MountDir:C:\Lab\offline
 ```
 Listamos las aplicaciones Appx que van instaladas en la imagen:
