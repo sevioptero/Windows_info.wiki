@@ -1,6 +1,6 @@
 Partimos de una imagen ISO original de Windows 10. 
 Montamos la ISO y para el ejemplo suponemos que se monta en la unidad E: 
-1. Copiamos el archivo \sources\install.wim al directorio C:\Lab\images.
+1. Copiamos el archivo E:\sources\install.wim al directorio C:\Lab\images.
 ```
 mkdir C:\Lab\images
 copy E:\sources\install.wim C:\Lab\images
