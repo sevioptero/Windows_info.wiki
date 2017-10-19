@@ -14,7 +14,7 @@ Mount-WindowsImage -ImagePath "C:\Lab\Images\install.wim" -Index 1 -Path "C:\Lab
 ```powershell
 Get-AppxProvisionedPackage -Path "C:\Lab\Offline" | Select-Object PackageName
 ```
-Y nos mostrará algo similar a esto:
+Y nos mostrará algo similar a esto (Windows 10 Enterprise 1703):
 ```
 PackageName
 -----------
