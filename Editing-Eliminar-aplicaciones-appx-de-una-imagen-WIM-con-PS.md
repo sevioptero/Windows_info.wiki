@@ -1,3 +1,5 @@
+Windows 10 trae integradas una serie de aplicaciones [UWP](https://docs.microsoft.com/es-es/windows/uwp/get-started/whats-a-uwp). Esas aplicaciones se pueden eliminar de la imagen de Windows y así no se instalan a los usuarios del equipo.
+
 Partimos de una imagen ISO original de Windows 10. 
 Montamos la ISO y para el ejemplo suponemos que se monta en la unidad E: 
 1. Copiamos el archivo E:\sources\install.wim al directorio C:\Lab\images.
