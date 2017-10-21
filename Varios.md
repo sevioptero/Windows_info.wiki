@@ -6,7 +6,7 @@ Configuración del equipo, Plantillas administrativas, Componentes de Windows, C
 
 También es recomendable deshabilitar las recomendaciones de Windows.
 Configuración del equipo, Plantillas administrativas, Componentes de Windows, Contenido en la nube.
-* No mostrar recomendaciones de Windows.
+* No mostrar recomendaciones de Windows: Habilitado.
 
 ### Usando el registro de Windows
 ```
