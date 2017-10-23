@@ -57,7 +57,7 @@ La operación se completó correctamente.
 
 ## Consultar las aplicaciones UWP integradas en la imagen
 Partimos de una imagen ISO original de Windows 10. 
-Montamos la ISO y para el ejemplo suponemos que se monta en la unidad E: También suponemos que ya hemos consultado las imágenes que contiene el archivo WIM y que queremos montar la imagene número 3.
+Montamos la ISO y para el ejemplo suponemos que se monta en la unidad E: También suponemos que ya hemos consultado las imágenes que contiene el archivo WIM y que queremos montar la imagen número 3.
 1. Copiamos el archivo E:\sources\install.wim al directorio C:\Lab\images.
 ```powershell
 New-Item -Path "c:\" -Name "Lab\Images" -ItemType "directory"
