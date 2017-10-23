@@ -15,6 +15,45 @@ Suponiendo que tenemos montada la ISO de Windows en la unidad E:, podemos consul
 ```
 dism /Get-ImageInfo /ImageFile:E:\sources\install.wim
 ```
+Y nos mostraría, algo similar a esto:
+```
+Herramienta Administración y mantenimiento de imágenes de implementación
+Versión: 10.0.16299.15
+
+Detalles de la imagen : E:\sources\install.wim
+
+Índice: 1
+Nombre: Windows 10 Education
+Descripción: Windows 10 Education
+Tamaño: 15.871.905.410 bytes
+
+Índice: 2
+Nombre: Windows 10 Education N
+Descripción: Windows 10 Education N
+Tamaño: 14.798.503.250 bytes
+
+Índice: 3
+Nombre: Windows 10 Enterprise
+Descripción: Windows 10 Enterprise
+Tamaño: 15.893.845.826 bytes
+
+Índice: 4
+Nombre: Windows 10 Enterprise N
+Descripción: Windows 10 Enterprise N
+Tamaño: 14.818.669.312 bytes
+
+Índice: 5
+Nombre: Windows 10 Pro
+Descripción: Windows 10 Pro
+Tamaño: 15.872.570.560 bytes
+
+Índice: 6
+Nombre: Windows 10 Pro N
+Descripción: Windows 10 Pro N
+Tamaño: 14.799.276.440 bytes
+
+La operación se completó correctamente.
+```
 
 ## Consultar las aplicaciones UWP integradas en la imagen
 Partimos de una imagen ISO original de Windows 10. 
