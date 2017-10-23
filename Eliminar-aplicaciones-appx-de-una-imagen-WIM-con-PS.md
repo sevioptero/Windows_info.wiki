@@ -77,4 +77,5 @@ Dismount-WindowsImage -Path "C:\Lab\Offline" -Save
 ### Microsoft TechNet
 * [Formato de archivo Windows Imaging (WIM)](https://technet.microsoft.com/es-es/library/cc749478(v=ws.10).aspx)
 * [ImageX y el formato de imagen WIM](https://technet.microsoft.com/es-es/library/aa905070.aspx)
+* [Windows 10 DISM Command-Line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deployment-image-servicing-and-management--dism--command-line-options)
 
