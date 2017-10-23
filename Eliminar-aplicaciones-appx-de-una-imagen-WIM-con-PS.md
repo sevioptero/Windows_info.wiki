@@ -57,7 +57,7 @@ La operación se completó correctamente.
 
 ## Consultar las aplicaciones UWP integradas en la imagen
 Partimos de una imagen ISO original de Windows 10. 
-Montamos la ISO y para el ejemplo suponemos que se monta en la unidad E: 
+Montamos la ISO y para el ejemplo suponemos que se monta en la unidad E: También suponemos que ya hemos consultado las imágenes que contiene el archivo WIM y que queremos montar la imagene número 3.
 1. Copiamos el archivo E:\sources\install.wim al directorio C:\Lab\images.
 ```powershell
 New-Item -Path "c:\" -Name "Lab\Images" -ItemType "directory"
@@ -66,7 +66,7 @@ Copy-Item "E:\sources\install.wim" -Destination "C:\Lab\images"
 2. Montamos el archivo de imagen **install.wim**. 
 ```powershell
 New-Item -Path "c:\" -Name "Lab\Offline" -ItemType "directory"
-Mount-WindowsImage -ImagePath "C:\Lab\Images\install.wim" -Index 1 -Path "C:\Lab\Offline\" 
+Mount-WindowsImage -ImagePath "C:\Lab\Images\install.wim" -Index 3 -Path "C:\Lab\Offline\" 
 ```
 3. Listamos las aplicaciones Appx que van instaladas en la imagen:
 ```powershell
