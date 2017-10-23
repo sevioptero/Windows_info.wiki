@@ -7,6 +7,14 @@ Contenido:
 
 ## Aplicaciones UWP
 Windows 10 trae integradas (aprovisionadas) una serie de aplicaciones [UWP](https://docs.microsoft.com/es-es/windows/uwp/get-started/whats-a-uwp). Esas aplicaciones se instalan a cada usuario cada vez que realiza el primer inicio de sesión en el sistema. Se pueden eliminar de la imagen de Windows y así no se instalan a los usuarios del equipo.
+
+## Consultar las imagenes contenidas en el archivo WIM
+Los archivos WIM pueden contener varias imágenes correspondientes a distintas versiones de Windows. Es decir, un archivo install.wim puede contener Windows 10 Education, Windows 10 Enterprise y Windows 10 Pro, además de las correspondientes versiones N, que se diferencian de las normales en que no incorporan Windows Media para cumpir con un imperativo de la Unión europea.
+Suponiendo que tenemos montada la ISO de Windows en la unidad E:, podemos consultar las imagenes que incorpora el archivo install.wim así:
+```
+dism /Get-ImageInfo /ImageFile:E:\sources\install.wim
+```
+
 ## Consultar las aplicaciones UWP integradas en la imagen
 Partimos de una imagen ISO original de Windows 10. 
 Montamos la ISO y para el ejemplo suponemos que se monta en la unidad E: 
