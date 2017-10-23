@@ -1,7 +1,7 @@
 Contenido:
-[Aplicaciones UWP](#aplicaciones-uwp)
-[Consultar las aplicaciones UWP integradas en la imagen](#consultar-las-aplicaciones-uwp-integradas-en-la-imagen)
-[Recursos](#recursos)
+* [Aplicaciones UWP](#aplicaciones-uwp)
+* [Consultar las aplicaciones UWP integradas en la imagen](#consultar-las-aplicaciones-uwp-integradas-en-la-imagen)
+* [Recursos](#recursos)
 
 ***
 
