@@ -1,3 +1,10 @@
+Contenido:
+[Aplicaciones UWP](#aplicaciones-uwp)
+[Consultar las aplicaciones UWP integradas en la imagen](#consultar-las-aplicaciones-uwp-integradas-en-la-imagen)
+[Recursos](#recursos)
+
+***
+
 ## Aplicaciones UWP
 Windows 10 trae integradas (aprovisionadas) una serie de aplicaciones [UWP](https://docs.microsoft.com/es-es/windows/uwp/get-started/whats-a-uwp). Esas aplicaciones se instalan a cada usuario cada vez que realiza el primer inicio de sesión en el sistema. Se pueden eliminar de la imagen de Windows y así no se instalan a los usuarios del equipo.
 ## Consultar las aplicaciones UWP integradas en la imagen
