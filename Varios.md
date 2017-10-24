@@ -48,3 +48,4 @@ Al eliminar la imagen número 2, la que antes era la imaen número 3 pasa a aser
 ## Recursos
 ### Microsoft TechNet:
 * [Opciones de línea de comandos de administración de imágenes de DISM](https://technet.microsoft.com/es-es/library/hh825258.aspx)
+* [Reg.exe](https://technet.microsoft.com/es-es/library/cc732643(v=ws.11).aspx)
