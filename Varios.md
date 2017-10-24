@@ -1,3 +1,10 @@
+Contenidos:
+* [Desactivar experiencias del consumidor de Windows](#)
+* [Eliminar imágenes de un archivo WIM](#)
+* [Recursos](#)
+
+***
+
 ## Desactivar experiencias del consumidor de Windows
 Desactivando experiencias del consumidor de Windows evitamos que tras el priemr inicio de sesión en el sistema se instalen aplicaciones recomendadas por Microsoft sin internvención del usuario (Photoshop Elements, etc.).
 ### Usando el editor de políticas de grupo
@@ -13,3 +20,29 @@ Configuración del equipo, Plantillas administrativas, Componentes de Windows, C
 reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\CloudContent" /v "DisableSoftLanding"  /t REG_DWORD /d 1 /f
 reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\CloudContent" /v "DisableWindowsConsumerFeatures"  /t REG_DWORD /d 1 /f
 ```
+## Eliminar imágenes de un archivo WIM
+Los archivos WIM pueden contener varias imágenes (varias versiones de Windows o varias plataformas). Si tenemos un archivo install.wim que contiene varias versiones de Windows y queremos eliminar una o varias de estas, haremos lo siguiente:
+Partimos de que tenemos el archivo install.wim en la carpeta C:\Lab\Images. Dicho archivo contiene 3 imágenes:
+```
+Índice: 1
+Nombre: Windows 10 Enterprise
+Descripción: Windows 10 Enterprise
+Tamaño: 15.893.845.826 bytes
+
+Índice: 2
+Nombre: Windows 10 Pro
+Descripción: Windows 10 Pro
+Tamaño: 15.872.570.560 bytes
+
+Índice: 3
+Nombre: Windows 10 Education
+Descripción: Windows 10 Pro N
+Tamaño: 14.799.276.440 bytes
+```
+Queremos dejar solo la de Windows 10 Enterprise.
+Eliminamos la imagen de índice número 2.
+```
+Dism.exe /Delete-Image /ImageFile:C:\Lab\images\install.wim /Index:2
+```
+Al eliminar la imagen número 2, la que antes era la imaen número 3 pasa a aser la 2, por lo que el comando a usar para eliminar la imagen es el mismo de antes. 
+
