@@ -11,7 +11,8 @@ Windows 10 trae integradas (aprovisionadas) una serie de aplicaciones [UWP](http
 
 ## Consultar las imagenes contenidas en el archivo WIM
 Los archivos WIM pueden contener varias imágenes correspondientes a distintas versiones de Windows. Es decir, un archivo install.wim puede contener Windows 10 Education, Windows 10 Enterprise y Windows 10 Pro, además de las correspondientes versiones N, que se diferencian de las normales en que no incorporan Windows Media para cumpir con un imperativo de la Unión europea.
-Suponiendo que tenemos montada la ISO de Windows en la unidad E:, podemos consultar las imagenes que incorpora el archivo install.wim así:
+Suponiendo que tenemos montada la ISO de Windows en la unidad E:, podemos consultar las imagenes que incorpora el archivo install.wim.
+### Utilizando Dism.exe
 ```
 dism /Get-ImageInfo /ImageFile:E:\sources\install.wim
 ```
@@ -54,6 +55,11 @@ Tamaño: 14.799.276.440 bytes
 
 La operación se completó correctamente.
 ```
+### Utilizando PowerShell
+```powershell
+Get-WindowsImage -ImagePath E:\sources\install.wim
+```
+
 
 ## Consultar las aplicaciones UWP integradas en la imagen
 Partimos de una imagen ISO original de Windows 10. 
