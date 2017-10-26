@@ -1,7 +1,8 @@
 Contenido:
 * [Aplicaciones UWP](#aplicaciones-uwp)
-* [Consultar las imagenes contenidas en el archivo WIM](#consultar-las-imagenes-contenidas-en-el-archivo-wim)
+* [Consultar las imágenes contenidas en el archivo WIM](#consultar-las-imagenes-contenidas-en-el-archivo-wim)
 * [Consultar las aplicaciones UWP integradas en la imagen](#consultar-las-aplicaciones-uwp-integradas-en-la-imagen)
+* [Eliminar aplicaciones UWP integradas en la imagen](#eliminar-aplicaciones-uwp-integradas-en-la-imagen)
 * [Recursos](#recursos)
 
 ***
@@ -9,7 +10,7 @@ Contenido:
 ## Aplicaciones UWP
 Windows 10 trae integradas (aprovisionadas) una serie de aplicaciones [UWP](https://docs.microsoft.com/es-es/windows/uwp/get-started/whats-a-uwp). Esas aplicaciones se instalan a cada usuario cada vez que realiza el primer inicio de sesión en el sistema. Se pueden eliminar de la imagen de Windows y así no se instalan a los usuarios del equipo.
 
-## Consultar las imagenes contenidas en el archivo WIM
+## Consultar las imágenes contenidas en el archivo WIM
 Los archivos WIM pueden contener varias imágenes correspondientes a distintas versiones de Windows. Es decir, un archivo install.wim puede contener Windows 10 Education, Windows 10 Enterprise y Windows 10 Pro, además de las correspondientes versiones N, que se diferencian de las normales en que no incorporan Windows Media para cumpir con un imperativo de la Unión europea.
 Suponiendo que tenemos montada la ISO de Windows en la unidad E:, podemos consultar las imagenes que incorpora el archivo install.wim.
 ### Utilizando Dism.exe
@@ -115,6 +116,15 @@ Microsoft.ZuneVideo_2019.16112.11601.0_neutral_~_8wekyb3d8bbwe
 4. Desmontamos la imagen:
 ```powershell
 Dismount-WindowsImage -Path "C:\Lab\Offline" -Save
+```
+## Eliminar aplicaciones UWP integradas en la imagen
+Una vez hemos listado las aplicaciones que vienen aprovisionadas en la imagen podemos eliminar las que queramos conociendo su PackageName.
+```powershell
+Remove-AppxProvisionedPackage -Path "C:\Lab\Offline" -PackageName "Microsoft.BingWeather_4.18.56.0_neutral_~_8wekyb3d8bbwe"
+```
+Podemos eliminarlas también de una instalación de Windows de la siguiente forma:
+```powershell
+Remove-AppxProvisionedPackage -Online -PackageName "Microsoft.BingWeather_4.18.56.0_neutral_~_8wekyb3d8bbwe"
 ```
 
 ## Recursos:
