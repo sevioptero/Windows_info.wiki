@@ -59,8 +59,6 @@ La operación se completó correctamente.
 ```powershell
 Get-WindowsImage -ImagePath E:\sources\install.wim
 ```
-
-
 ## Consultar las aplicaciones UWP integradas en la imagen
 Partimos de una imagen ISO original de Windows 10. 
 Montamos la ISO y para el ejemplo suponemos que se monta en la unidad E: También suponemos que ya hemos consultado las imágenes que contiene el archivo WIM y que queremos montar la imagen número 3.
@@ -124,4 +122,9 @@ Dismount-WindowsImage -Path "C:\Lab\Offline" -Save
 * [Formato de archivo Windows Imaging (WIM)](https://technet.microsoft.com/es-es/library/cc749478(v=ws.10).aspx)
 * [ImageX y el formato de imagen WIM](https://technet.microsoft.com/es-es/library/aa905070.aspx)
 * [Windows 10 DISM Command-Line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deployment-image-servicing-and-management--dism--command-line-options)
-
+* [Get-WindowsImage](https://docs.microsoft.com/es-es/powershell/module/dism/get-windowsimage)
+* [Copy-Item](https://docs.microsoft.com/es-es/powershell/module/microsoft.powershell.management/copy-item)
+* [New-Item](https://docs.microsoft.com/es-es/powershell/module/microsoft.powershell.management/new-item)
+* [Mount-WindowsImage](https://docs.microsoft.com/es-es/powershell/module/dism/mount-windowsimage)
+* [Get-AppxProvisionedPackage](https://docs.microsoft.com/es-es/powershell/module/dism/Get-AppxProvisionedPackage)
+* [Remove-AppxProvisionedPackage](https://docs.microsoft.com/es-es/powershell/module/dism/remove-appxprovisionedpackage)
