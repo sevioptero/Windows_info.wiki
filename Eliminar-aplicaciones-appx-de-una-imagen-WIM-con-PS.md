@@ -1,6 +1,5 @@
 Contenido:
 * [Aplicaciones UWP](#aplicaciones-uwp)
-* [Consultar las imágenes contenidas en el archivo WIM](#consultar-las-imagenes-contenidas-en-el-archivo-wim)
 * [Consultar las aplicaciones UWP integradas en la imagen](#consultar-las-aplicaciones-uwp-integradas-en-la-imagen)
 * [Eliminar aplicaciones UWP integradas en la imagen](#eliminar-aplicaciones-uwp-integradas-en-la-imagen)
 * [Recursos](#recursos)
