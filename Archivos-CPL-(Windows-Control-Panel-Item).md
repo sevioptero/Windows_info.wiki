@@ -8,6 +8,7 @@ Contenido:
 
 ## Ubicados en C:\WINDOWS\System32
 | Archivo | Descripción |
+| ------- | ----------- |
 | appwiz.cpl | Desinstalar o cambiar un programa |
 | bthprops.cpl | Bluetooth y otros dispositivos |
 | desk.cpl | Seleccionar y reorganizar pantallas |
@@ -30,12 +31,15 @@ Contenido:
 
 ## Ubicados en C:\WINDOWS\System32\Speech\SpeechUX
 | Archivo | Descripción |
+| ------- | ----------- |
 | sapi.cpl | Propiedades de voz |
 
 ## Ubicados en C:\WINDOWS\SysWOW64
 | Archivo | Descripción |
+| ------- | ----------- |
 | FlashPlayerCPLApp.cpl | Administrador de configuración de Flash Player |
 
 ## Ubicados en C:\Program Files (x86)\Java\jre1.N.0_xyz\bin
 | Archivo | Descripción |
+| ------- | ----------- |
 | javacpl.cpl | Panel de Control de Java |
