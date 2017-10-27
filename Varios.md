@@ -1,7 +1,7 @@
 Contenidos:
 * [Desactivar experiencias del consumidor de Windows](#desactivar-experiencias-del-consumidor-de-windows)
+* [Consultar las imágenes contenidas en un archivo WIM](#consultar-las-imágenes-contenidas-en-el-archivo-wim)
 * [Eliminar imágenes de un archivo WIM](#eliminar-imágenes-de-un-archivo-wim)
-* [Consultar las imágenes contenidas en el archivo WIM](#consultar-las-imágenes-contenidas-en-el-archivo-wim)
 * [Recursos](#recursos)
 
 ***
@@ -22,7 +22,7 @@ reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\CloudContent" /v
 reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\CloudContent" /v "DisableWindowsConsumerFeatures"  /t REG_DWORD /d 1 /f
 ```
 
-## Consultar las imágenes contenidas en el archivo WIM
+## Consultar las imágenes contenidas en un archivo WIM
 Los archivos WIM pueden contener varias imágenes correspondientes a distintas versiones de Windows. Es decir, un archivo install.wim puede contener Windows 10 Education, Windows 10 Enterprise y Windows 10 Pro, además de las correspondientes versiones N, que se diferencian de las normales en que no incorporan Windows Media para cumpir con un imperativo de la Unión europea.
 Suponiendo que tenemos montada la ISO de Windows en la unidad E:, podemos consultar las imagenes que incorpora el archivo install.wim.
 ### Utilizando Dism.exe
