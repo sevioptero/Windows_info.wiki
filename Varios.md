@@ -75,6 +75,7 @@ Get-WindowsImage -ImagePath E:\sources\install.wim
 ## Eliminar imágenes de un archivo WIM
 Los archivos WIM pueden contener varias imágenes (varias versiones de Windows o varias plataformas). Si tenemos un archivo install.wim que contiene varias versiones de Windows y queremos eliminar una o varias de estas, haremos lo siguiente:
 Partimos de que tenemos el archivo install.wim en la carpeta C:\Lab\Images. Dicho archivo contiene 3 imágenes:
+### Utilizando Dism.exe
 ```
 Índice: 1
 Nombre: Windows 10 Enterprise
@@ -97,7 +98,11 @@ Eliminamos la imagen de índice número 2.
 Dism.exe /Delete-Image /ImageFile:C:\Lab\images\install.wim /Index:2
 ```
 Al eliminar la imagen número 2, la que antes era la imagen número 3 pasa a ser la 2, por lo que el comando a usar para eliminar la imagen es el mismo de antes. 
+### Utilizando PowerShell
 ## Recursos
 ### Microsoft TechNet:
 * [Opciones de línea de comandos de administración de imágenes de DISM](https://technet.microsoft.com/es-es/library/hh825258.aspx)
 * [Reg.exe](https://technet.microsoft.com/es-es/library/cc732643(v=ws.11).aspx)
+### Microsoft Docs:
+* [Get-WindowsImage](https://docs.microsoft.com/es-es/powershell/module/dism/Get-WindowsImage)
+* [Remove-WindowsImage](https://docs.microsoft.com/es-es/powershell/module/dism/Remove-WindowsImage)
