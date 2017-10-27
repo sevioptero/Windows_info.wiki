@@ -99,6 +99,9 @@ Dism.exe /Delete-Image /ImageFile:C:\Lab\images\install.wim /Index:2
 ```
 Al eliminar la imagen número 2, la que antes era la imagen número 3 pasa a ser la 2, por lo que el comando a usar para eliminar la imagen es el mismo de antes. 
 ### Utilizando PowerShell
+```powershell
+Remove-WindowsImage -ImagePath "C:\Lab\images\install.wim" -Index 2 -CheckIntegrity
+```
 ## Recursos
 ### Microsoft TechNet:
 * [Opciones de línea de comandos de administración de imágenes de DISM](https://technet.microsoft.com/es-es/library/hh825258.aspx)
