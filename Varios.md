@@ -1,7 +1,7 @@
 Contenidos:
 * [Desactivar experiencias del consumidor de Windows](#desactivar-experiencias-del-consumidor-de-windows)
 * [Eliminar imágenes de un archivo WIM](#eliminar-imágenes-de-un-archivo-wim)
-* [Consultar las imágenes contenidas en el archivo WIM](#)
+* [Consultar las imágenes contenidas en el archivo WIM](#consultar-las-imágenes-contenidas-en-el-archivo-wim)
 * [Recursos](#recursos)
 
 ***
