@@ -21,8 +21,19 @@ Las posibles claves raíz son:
 |  | HKEY_PERFORMANCE_DATA |
 |  | HKEY_DYN_DATA |
 
-Los posibles tipos de dato son:
-...
+Los tipos de dato más comunes son:
+
+| Tipo | Descripción |
+| ---- | ----------- |
+| REG_SZ | Valor de cadena |
+| REG_MULTI_SZ | Valor de cadena múltiple |
+| REG_EXPAND_SZ | Valor de cadena "expandible" |
+| REG_DWORD |  Número entero no negativo de 32 bits |
+| REG_QWORD | Número entero de 64 bits |
+| REG_BINARY | Dato binario |
+| REG_NONE | Datos sin ningún tipo |
+ Si se omite, se asume que el tipo es REG_SZ.
+
 
 # Consulta del registro
 ## Listar los valores dentro de una clave del registro
@@ -33,7 +44,7 @@ reg query HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
 ```
 reg query HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v dontdisplaylastusername
 ```
-# Buscar el valor de clave “dontdisplaylastusername” en la raíz HKLM
+## Buscar el valor de clave “dontdisplaylastusername” en la raíz HKLM
 ```
 reg query hklm /f dontdisplaylastusername /s
 ```
@@ -61,7 +72,7 @@ reg ADD HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v dontdi
 ```
 reg ADD HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v dontdisplaylastusername /t REG_DWORD /d 1 /f
 ```
-# Eliminar una clave del registro y sus subclaves y valores
+## Eliminar una clave del registro y sus subclaves y valores
 ```
 reg DELETE HKLM\SOFTWARE\MiClave
 ```
