@@ -18,8 +18,8 @@ Las posibles claves raíz son:
 | HKCR | HKEY_CLASSES_ROOT |
 | HKU  | HKEY_USERS |
 | HKCC | HKEY_CURRENT_CONFIG |
-| x | HKEY_PERFORMANCE_DATA |
-| x | HKEY_DYN_DATA |
+|  | HKEY_PERFORMANCE_DATA |
+|  | HKEY_DYN_DATA |
 
 Los posibles tipos de dato son:
 ...
