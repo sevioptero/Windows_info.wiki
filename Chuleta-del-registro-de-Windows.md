@@ -1,16 +1,18 @@
 Contenido:
-* [Sobre el registro de Windows]()
-* [Listar los valores dentro de una clave del registro]()
-* [Listar un valor concreto dentro de una clave del registro]()
-* [Buscar el valor de una clave en la raíz HKLM]()
-* [Agregar una clave al registro]()
-* [Agregar un valor a una clave del registro]()
-* [Modificar un valor de una clave del registro]()
-* [Modificar un valor de una clave del registro sin confirmación]()
-* [Eliminar una clave del registro y sus subclaves y valores]()
-* [Eliminar un valor de una clave del registro]()
-* [Eliminar un valor de una clave del registro sin confirmación]()
-
+[Consulta del registro](#consulta-del-registro)
+* [Sobre el registro de Windows](#sobre-el-registro-de-windows)
+* [Listar los valores dentro de una clave del registro](#listar-los-valores-dentro-de-una-clave-del-registro)
+* [Listar un valor concreto dentro de una clave del registro](#listar-un-valor-concreto-dentro-de-una-clave-del-registro)
+* [Buscar el valor de una clave en la raíz HKLM](#buscar-el-valor-de-clave-dontdisplaylastusername-en-la-raíz-hklm)
+[Modificación del registro](#consulta-del-registro)
+* [Agregar una clave al registro](#agregar-una-clave-al-registro)
+* [Agregar un valor a una clave del registro](#agregar-un-valor-a-una-clave-del-registro)
+* [Modificar un valor de una clave del registro](#modificar-un-valor-de-una-clave-del-registro)
+* [Modificar un valor de una clave del registro sin confirmación](#modificar-un-valor-de-una-clave-del-registro-sin-confirmación)
+* [Eliminar una clave del registro y sus subclaves y valores](#eliminar-una-clave-del-registro-y-sus-subclaves-y-valores)
+* [Eliminar un valor de una clave del registro](#eliminar-un-valor-de-una-clave-del-registro)
+* [Eliminar un valor de una clave del registro sin confirmación](#eliminar-un-valor-de-una-clave-del-registro-sin-confirmación)
+* [Recursos](#recursos)
 ***
 
 # Sobre el registro de Windows
@@ -90,3 +92,8 @@ reg DELETE HKLM\SOFTWARE\MiClave /v MiValor3
 ```
 reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f
 ```
+## Recursos
+### Wikipedia:
+* [Registro de Windows](https://es.wikipedia.org/wiki/Registro_de_Windows)
+### www.fwhibbit.es:
+* [Registro de Windows](https://www.fwhibbit.es/registro-de-windows-prepara-la-cafetera)
