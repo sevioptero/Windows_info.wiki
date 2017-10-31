@@ -95,4 +95,4 @@ reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f
 ### Wikipedia:
 * [Registro de Windows](https://es.wikipedia.org/wiki/Registro_de_Windows)
 ### www-fwhibbit-es:
-* [Registro de Windows](https://www.fwhibbit.es/registro-de-windows-prepara-la-cafetera)
+* [Registro de Windows. Uso de RegRipper](https://www.fwhibbit.es/registro-de-windows-prepara-la-cafetera)
