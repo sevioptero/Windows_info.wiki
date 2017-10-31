@@ -32,6 +32,7 @@ Los tipos de dato más comunes son:
 | REG_QWORD | Número entero de 64 bits |
 | REG_BINARY | Dato binario |
 | REG_NONE | Datos sin ningún tipo |
+
  Si se omite, se asume que el tipo es REG_SZ.
 
 
