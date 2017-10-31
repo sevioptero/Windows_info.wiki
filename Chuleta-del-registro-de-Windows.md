@@ -10,6 +10,7 @@ Contenido:
 
 # Sobre el registro de Windows
 Las posibles claves raíz son:
+
 | Abreviatura | Clave |
 | ----------- | ----- |
 | HKLM | HKEY_LOCAL_MACHINE | 
