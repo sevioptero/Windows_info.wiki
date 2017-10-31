@@ -1,6 +1,8 @@
 Contenido:
-* [Crear un pendrive para instalar Windows desde él](#)
-* [Reducir el tamaño de una partición/volumen](#)
+* [Crear un pendrive para instalar Windows desde él](#crear-un-pendrive-para-instalar-windows-desde-él)
+* [Reducir el tamaño de una partición/volumen](#reducir-el-tamaño-de-una-particiónvolumen)
+* [Aumentar el tamaño de una partición/volumen](#aumentar-el-tamaño-de-una-particiónvolumen)
+* [Referencia](#referencia)
 
 ***
 
