@@ -1,0 +1,73 @@
+Contenido:
+* [Sobre el registro de Windows]()
+* [Listar los valores dentro de una clave del registro]()
+* [Listar un valor concreto dentro de una clave del registro]()
+* [Buscar el valor de una clave en la raíz HKLM]()
+* []()
+* []()
+
+***
+
+# Sobre el registro de Windows
+Las posibles claves raíz son:
+| Abreviatura | Clave|
+| HKLM | HKEY_LOCAL_MACHINE | 
+| HKCU | HKEY_CURRENT_USER |
+| HKCR | HKEY_CLASSES_ROOT |
+| HKU  | HKEY_USERS |
+| HKCC | HKEY_CURRENT_CONFIG |
+| - | HKEY_PERFORMANCE_DATA |
+| - | HKEY_DYN_DATA |
+
+Los posibles tipos de dato son:
+...
+
+# Consulta del registro
+## Listar los valores dentro de una clave del registro
+```
+reg query HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
+```
+## Listar un valor concreto dentro de una clave del registro
+```
+reg query HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v dontdisplaylastusername
+```
+# Buscar el valor de clave “dontdisplaylastusername” en la raíz HKLM
+```
+reg query hklm /f dontdisplaylastusername /s
+```
+
+# Modificación del registro
+## Agregar una clave al registro
+```
+reg ADD HKLM\SOFTWARE\MiClave
+```
+## Agregar un valor a una clave del registro
+```
+reg ADD HKLM\SOFTWARE\MiClave /v MiValor /t REG_DWORD /d 1
+```
+```
+reg ADD HKLM\SOFTWARE\MiClave /v MiValor2 /t REG_SZ /d "MiDato"
+```
+```
+reg ADD HKLM\SOFTWARE\MiClave /v MiValor3 /t REG_BINARY /d 1
+```
+## Modificar un valor de una clave del registro
+```
+reg ADD HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v dontdisplaylastusername /t REG_DWORD /d 1
+```
+## Modificar un valor de una clave del registro sin confirmación
+```
+reg ADD HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v dontdisplaylastusername /t REG_DWORD /d 1 /f
+```
+# Eliminar una clave del registro y sus subclaves y valores
+```
+reg DELETE HKLM\SOFTWARE\MiClave
+```
+## Eliminar un valor de una clave del registro
+```
+reg DELETE HKLM\SOFTWARE\MiClave /v MiValor3
+```
+## Eliminar un valor de una clave del registro sin confirmación
+```
+reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f
+```
