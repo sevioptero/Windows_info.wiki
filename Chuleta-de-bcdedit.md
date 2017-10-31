@@ -1,16 +1,16 @@
 Contenido:
-* [Mostrar las entradas que contiene un almacén](#)
-* [Modificar la descripción de un entrada del menú](#)
-* [Modificar el orden en el que se muestran las entradas](#)
-* [Modificar el tiempo de muestra del menú](#)
-* [Modificar la entrada que se inicia por defecto](#)
-* [Añadir una entrada al inicio del menú](#)
-* [Añadir una entrada al final del menú](#)
-* [Eliminar una entrada del menú](#)
-* [Habilitar PAE para una entrada del menú](#)
-* [Crear una nueva entrada de inicio en el menú con opciones de inicio diferentes](#)
-* [Crear una entrada para iniciar un WIM desde un disco duro](#)
-* [Referencia](#)
+* [Mostrar las entradas que contiene un almacén](#mostrar-las-entradas-que-contiene-un-almacén)
+* [Modificar la descripción de un entrada del menú](#modificar-la-descripción-de-un-entrada-del-menú)
+* [Modificar el orden en el que se muestran las entradas](#modificar-el-orden-en-el-que-se-muestran-las-entradas)
+* [Modificar el tiempo de muestra del menú](#modificar-el-tiempo-de-muestra-del-menú)
+* [Modificar la entrada que se inicia por defecto](#modificar-la-entrada-que-se-inicia-por-defecto)
+* [Añadir una entrada al inicio del menú](#añadir-una-entrada-al-inicio-del-menú)
+* [Añadir una entrada al final del menú](#añadir-una-entrada-al-final-del-menú)
+* [Eliminar una entrada del menú](#eliminar-una-entrada-del-menú)
+* [Habilitar PAE para una entrada del menú](#habilitar-pae-para-una-entrada-del-menú)
+* [Crear una nueva entrada de inicio en el menú con opciones de inicio diferentes](#crear-una-nueva-entrada-de-inicio-en-el-menú-con-opciones-de-inicio-diferentes)
+* [Crear una entrada para iniciar un WIM desde un disco duro](#crear-una-entrada-para-iniciar-un-wim-desde-un-disco-duro)
+* [Referencia](#referencia)
 
 ***
 
