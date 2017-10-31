@@ -11,14 +11,14 @@ Contenido:
 # Sobre el registro de Windows
 Las posibles claves raíz son:
 | Abreviatura | Clave|
-|-------------|------|
+| ----------- | ---- |
 | HKLM | HKEY_LOCAL_MACHINE | 
 | HKCU | HKEY_CURRENT_USER |
 | HKCR | HKEY_CLASSES_ROOT |
 | HKU  | HKEY_USERS |
 | HKCC | HKEY_CURRENT_CONFIG |
-| - | HKEY_PERFORMANCE_DATA |
-| - | HKEY_DYN_DATA |
+| x | HKEY_PERFORMANCE_DATA |
+| x | HKEY_DYN_DATA |
 
 Los posibles tipos de dato son:
 ...
