@@ -1,10 +1,11 @@
 Contenido:
-[Consulta del registro](#consulta-del-registro)
+Consulta del registro:
 * [Sobre el registro de Windows](#sobre-el-registro-de-windows)
 * [Listar los valores dentro de una clave del registro](#listar-los-valores-dentro-de-una-clave-del-registro)
 * [Listar un valor concreto dentro de una clave del registro](#listar-un-valor-concreto-dentro-de-una-clave-del-registro)
 * [Buscar el valor de una clave en la raíz HKLM](#buscar-el-valor-de-clave-dontdisplaylastusername-en-la-raíz-hklm)
 [Modificación del registro](#consulta-del-registro)
+Modificación del registro:
 * [Agregar una clave al registro](#agregar-una-clave-al-registro)
 * [Agregar un valor a una clave del registro](#agregar-un-valor-a-una-clave-del-registro)
 * [Modificar un valor de una clave del registro](#modificar-un-valor-de-una-clave-del-registro)
