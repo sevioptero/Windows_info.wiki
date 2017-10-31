@@ -3,8 +3,13 @@ Contenido:
 * [Listar los valores dentro de una clave del registro]()
 * [Listar un valor concreto dentro de una clave del registro]()
 * [Buscar el valor de una clave en la raíz HKLM]()
-* []()
-* []()
+* [Agregar una clave al registro]()
+* [Agregar un valor a una clave del registro]()
+* [Modificar un valor de una clave del registro]()
+* [Modificar un valor de una clave del registro sin confirmación]()
+* [Eliminar una clave del registro y sus subclaves y valores]()
+* [Eliminar un valor de una clave del registro]()
+* [Eliminar un valor de una clave del registro sin confirmación]()
 
 ***
 
