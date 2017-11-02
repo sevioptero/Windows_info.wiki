@@ -1,9 +1,11 @@
 Contenido:
-* [Listar impresoras instaladas e indicar la que está por defecto](#)
-* [Mostrar el nombre de la impresora por defecto](#)
-* [Ver el nombre de una impresora conociendo una parte de éste](#)
-* [Eliminar una impresora](#)
-* [Referencia](#)
+* [Listar impresoras instaladas e indicar la que está por defecto](#listar-impresoras-instaladas-e-indicar-la-que-está-por-defecto)
+* [Mostrar el nombre de la impresora por defecto](#mostrar-el-nombre-de-la-impresora-por-defecto)
+* [Ver el nombre de una impresora conociendo una parte de éste](#ver-el-nombre-de-una-impresora-conociendo-una-parte-de-éste)
+* [Eliminar una impresora](#eliminar-una-impresora)
+* [Consultar datos sobre la BIOS del sistema]()
+* [Consultar datos sobre la placa base]()
+* [Referencia](#referencia)
 
 ***
 
@@ -50,3 +52,30 @@ Lo que nos da la salida:
 Eliminando la instancia \\PC01\ROOT\CIMV2:Win32_Printer.DeviceID="HP Color LaserJet 1600"
 Instancia eliminada correctamente.
 ```
+# Hardware
+## Consultar datos sobre la BIOS del sistema
+```
+wmic bios get Manufacturer, SMBIOSBIOSVersion, Version
+```
+Lo que nos da la salida:
+```
+Manufacturer              SMBIOSBIOSVersion  Version
+American Megatrends Inc.  1.90               ALASKA - 1072009
+```
+
+## Consultar datos sobre la placa base
+```
+wmic baseboard get Manufacturer, Product, SerialNumber, Status
+```
+Lo que nos da la salida:
+```
+Manufacturer                        Product                           SerialNumber  Status
+Micro-Star International Co., Ltd.  X370 GAMING PRO CARBON (MS-7A32)  H211784422    OK
+```
+
+
+## Referencia
+### ss64-com:
+* [WMIC.exe](https://ss64.com/nt/wmic.html)
+### Microsoft MSDN:
+* [WMI Reference](https://msdn.microsoft.com/es-es/library/aa394572(v=vs.85).aspx)
