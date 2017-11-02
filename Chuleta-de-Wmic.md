@@ -3,8 +3,8 @@ Contenido:
 * [Mostrar el nombre de la impresora por defecto](#mostrar-el-nombre-de-la-impresora-por-defecto)
 * [Ver el nombre de una impresora conociendo una parte de éste](#ver-el-nombre-de-una-impresora-conociendo-una-parte-de-éste)
 * [Eliminar una impresora](#eliminar-una-impresora)
-* [Consultar datos sobre la BIOS del sistema]()
-* [Consultar datos sobre la placa base]()
+* [Consultar datos sobre la BIOS del sistema](#consultar-datos-sobre-la-bios-del-sistema)
+* [Consultar datos sobre la placa base](#consultar-datos-sobre-la-placa-base)
 * [Referencia](#referencia)
 
 ***
