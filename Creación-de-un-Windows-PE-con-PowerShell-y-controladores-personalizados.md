@@ -9,7 +9,7 @@ Contenido
 * [Posibles problemas](#posibles-problemas)
 * [Generar el medio de instalación en formato ISO](#generar-el-medio-de-instalación-en-formato-iso)
 * [Generar el medio de instalación en un pendrive](#generar-el-medio-de-instalación-en-un-pendrive)
-* [Versiones de NDIS a usar según la versión de Windows](#versiones-de-ndis-a-usar-segun-la-versión-de-windows)
+* [Versiones de NDIS a usar según la versión de Windows](#versiones-de-ndis-a-usar-según-la-versión-de-windows)
 * [Referencias](#referencias)
 
 ***
