@@ -1,14 +1,14 @@
 # Creación de un Windows PE con PowerShell y controladores personalizados
 
 Contenido
-* [Creación de un Windows PE](#creacion-de-un-windows-pe)
-* [Cómo añadir controladores de dispositivo adicionales](#como-añadir-controladores-de-dispositivo-adicionales)
-* [Cómo establecer el idioma a español](#como-establecer-el-idioma-a-español)
+* [Creación de un Windows PE](#creación-de-un-windows-pe)
+* [Cómo añadir controladores de dispositivo adicionales](#cómo-añadir-controladores-de-dispositivo-adicionales)
+* [Cómo establecer el idioma a español](#cómo-establecer-el-idioma-a-español)
 * [Añadir soporte para PowerShell](#añadir-soporte-para-powershell)
-* [Añadir otras herramientas útiles](#añadir-otras-herramientas-utiles)
+* [Añadir otras herramientas útiles](#añadir-otras-herramientas-útiles)
 * [Posibles problemas](#posibles-problemas)
-* [Generar el medio de instalación en formato ISO](#generar-el-medio-de-instalacion-en-formato-iso)
-* [Generar el medio de instalación en un pendrive](#generar-el-medio-de-instalacion-en-un-pendrive)
+* [Generar el medio de instalación en formato ISO](#generar-el-medio-de-instalación-en-formato-iso)
+* [Generar el medio de instalación en un pendrive](#generar-el-medio-de-instalación-en-un-pendrive)
 * [Versiones de NDIS a usar según la versión de Windows](#versiones-de-ndis-a-usar-segun-la-versión-de-windows)
 * [Referencias](#referencias)
 
