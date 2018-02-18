@@ -22,7 +22,7 @@ Contenido
 	* Herramientas de implementación.
 3. Iniciamos como **Administrador** el programa **Deployment and Imaging Tools** o **Entorno de herramientas de implementación y creación de imágenes**.
 4. Creamos el conjunto de archivos de Windows PE:
-C:\WinPE es la carpeta en la que se van a copiar los archivos de Windows PE.
+	* C:\WinPE es la carpeta en la que se van a copiar los archivos de Windows PE.
 ```Batchfile
 CopyPE AMD64 C:\WinPE
 ```
