@@ -69,21 +69,26 @@ Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /commit
 
 ## Añadir soporte para PowerShell
 1. Ejecutamos los siguientes comandos:
-```Batchfile
-Dism /Mount-Image /ImageFile:"C:\WinPE\media\sources\boot.wim" /Index:1 /MountDir:"C:\WinPE\mount"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\WinPE-WMI.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\en-us\WinPE-WMI_en-us.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\WinPE-NetFX.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\en-us\WinPE-NetFX_en-us.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\WinPE-Scripting.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\en-us\WinPE-Scripting_en-us.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\WinPE-PowerShell.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\en-us\WinPE-PowerShell_en-us.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\WinPE-StorageWMI.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\en-us\WinPE-StorageWMI_en-us.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\WinPE-DismCmdlets.cab"
-Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\en-us\WinPE-DismCmdlets_en-us.cab"
-Dism /Unmount-Image /MountDir:C:\WinPE\mount /Commit
+```powershell
+$PEDir = "C:\WinPE"
+$PackagesDir = "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs"
+
+
+Mount-WindowsImage -ImagePath $PEDir\media\sources\boot.wim -Index 1 -Path $PEDir\mount
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\WinPE-WMI.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\es-es\WinPE-WMI_es-es.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\WinPE-NetFX.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\es-es\WinPE-NetFX_es-es.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\WinPE-Scripting.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\es-es\WinPE-Scripting_es-es.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\WinPE-PowerShell.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\es-es\WinPE-PowerShell_es-es.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\WinPE-StorageWMI.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\es-es\WinPE-StorageWMI_es-es.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\WinPE-DismCmdlets.cab
+Add-WindowsPackage -Path $PEDir\mount -PackagePath $PackagesDir\es-es\WinPE-DismCmdlets_es-es.cab
+Dismount-WindowsImage -Path $PEDir\mount -Save
+pause
 ```
 2. Iniciamos PowerShell con el siguiente comando:
 ```Batchfile
@@ -97,10 +102,7 @@ Dism /Mount-Image /ImageFile:"C:\WinPE\media\sources\boot.wim" /index:1 /MountDi
 ```
 2. Añadimos dism.exe y imageX.exe.
 ```Batchfile
-copy "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\dism.exe" C:\WinPE\mount\Windows\System32
-copy "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\ImageX.exe" C:\WinPE\mount\Windows\System32
-copy "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\en-US" C:\WinPE\mount\Windows\System32
-copy "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\es-ES" C:\WinPE\mount\Windows\System32
+xcopy "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" C:\WinPE\mount\DISM /E /I
 ```
 3. Una vez hayamos terminado, y si no queremos seguir modificando la imagen, la desmontamos confirmando los cambios.
 ```Batchfile
