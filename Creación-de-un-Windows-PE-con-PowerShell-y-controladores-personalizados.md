@@ -41,11 +41,14 @@ Dism /Mount-Image /ImageFile:"C:\WinPE\media\sources\boot.wim" /index:1 /MountDi
 ```Batchfile
 Dism /Add-Driver /Image:"C:\WinPE\mount" /Driver:"C:\WinPE\Drivers\ixn65x64.inf"
 ```
-4. Comprobamos que los controladores se han agregado a la imagen:
+4. También podemos añadir todos los controladores de una carpeta de una sola vez:
+```Batchfile
+Dism /Add-Driver /Image:"C:\WinPE\mount" /Driver:C:\WinPE\Drivers\Red\PRO1000-NDIS65
+```
+5. Comprobamos que los controladores se han agregado a la imagen:
 ```Batchfile
 Dism /Get-Drivers /Image:"C:\WinPE\mount"
 ```
-5. Repetimos el proceso con el resto de controladores que queramos añadir.
 6. Una vez hayamos terminado, y si no queremos seguir modificando la imagen, la desmontamos confirmando los cambios.
 ```Batchfile
 Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /commit
