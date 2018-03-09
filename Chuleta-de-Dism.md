@@ -1,6 +1,8 @@
 Contenido:
 * [Capturar la partición de Windows](#capturar-la-partición-de-windows-en-formato-wim)
-* [Aplicar una imagen en formato WIM a una partición](aplicar-una-imagen-en-formato-wim-a-una-partición)
+* [Aplicar una imagen en formato WIM a una partición](#aplicar-una-imagen-en-formato-wim-a-una-partición)
+* [Capturar una unidad en formato FFU](#capturar-una-unidad-en-formato-ffu)
+* [Aplicar una imagen en formato FFU a una unidad](#aplicar-una-imagen-en-formato-ffu-a-una-unidad)
 * [Recursos](#recursos)
 
 ***
@@ -20,7 +22,22 @@ Una vez aplicada debemos configurarla para que pueda iniciar Windows desde ella.
 ```Batchfile
 bcdboot.exe C:\Windows
 ```
+# Capturar una unidad en formato FFU
+Captura la unidad 0, con todas sus particiones, en el archivo de imagen Windows10.ffu.
+Para saber el número de disco, en Diskpart, usamos la orden list disk.
+```Batchfile
+Dism /Capture-ffu /Imagefile=W:\Windows10.ffu /Capturedrive=\\.\PhysicalDrive0 /name:Windows10 /description:”Windows 10 FFU”
+```
+# Aplicar una imagen en formato FFU a una unidad
+Aplica una imagen FFU a una unidad de disco duro. Este debe ser de tamaño igual o mayor que el de la unidad original.
+```Batchfile
+Dism /Apply-ffu /ImageFile=W:\Windows10.ffu /ApplyDrive:\\.\PhysicalDrive0
+```
 
 # Recursos
 ## MSDN
 * [DISM: administración y mantenimiento de imágenes de implementación](https://msdn.microsoft.com/es-es/library/windows/hardware/dn898558(v=vs.85).aspx)
+## Microsoft Docs
+* [Windows Full Flash Update (FFU) images](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deploy-windows-using-full-flash-update--ffu)
+## Win10-guru
+* [Windows FFU image – Faster capture & deployment](https://win10.guru/windows-ffu-image-faster-capture-deployment/)
