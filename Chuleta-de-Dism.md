@@ -10,5 +10,5 @@ Dism /Capture-Image /ImageFile:"D:\Windows10.wim" /CaptureDir:C:\ /Name:Windows_
 ```
 
 # Recursos
-## Microsoft MSDN
+## MSDN
 * [DISM: administración y mantenimiento de imágenes de implementación](https://msdn.microsoft.com/es-es/library/windows/hardware/dn898558(v=vs.85).aspx)
