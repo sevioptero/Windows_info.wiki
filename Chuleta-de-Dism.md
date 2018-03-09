@@ -4,7 +4,7 @@ Contenido:
 
 ***
 # Capturar la partición de Windows
-Crea una imagen de C:\ con todos sus archivos y subdirectorios en formato WIM y la guarda en D:\ con el nombre de archivo Windows10.wim.
+Captura una imagen de una unidad en un archivo .wim nuevo. Los directorios capturados incluyen todas las subcarpetas y los datos. No puedes capturar un directorio vacío. Un directorio debe contener como mínimo un archivo.
 ```Batchfile
 Dism /Capture-Image /ImageFile:"D:\Windows10.wim" /CaptureDir:C:\ /Name:Windows_10
 ```
