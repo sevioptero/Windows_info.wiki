@@ -4,3 +4,4 @@
 * [Identificadores de seguridad conocidos en los sistemas operativos Windows](https://support.microsoft.com/es-es/help/243330/well-known-security-identifiers-in-windows-operating-systems).
 * [Administrar y actualizar Windows10](https://docs.microsoft.com/es-es/windows/deployment/)
 * [Configurar un servidor PXE para cargar Windows PE](https://docs.microsoft.com/es-es/windows/deployment/configure-a-pxe-server-to-load-windows-pe)
+* [Windows Recovery Environment (Windows RE)](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference)
