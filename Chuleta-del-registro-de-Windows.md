@@ -96,3 +96,5 @@ reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f
 * [Registro de Windows](https://es.wikipedia.org/wiki/Registro_de_Windows)
 ### www-fwhibbit-es:
 * [Registro de Windows. Uso de RegRipper](https://www.fwhibbit.es/registro-de-windows-prepara-la-cafetera)
+### www-sysadmit-com
+* [Windows: Editar registro offline](http://www.sysadmit.com/2018/03/windows-editar-registro-offline.html)
