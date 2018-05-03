@@ -38,6 +38,7 @@ Dism /Apply-ffu /ImageFile=W:\Windows10.ffu /ApplyDrive:\\.\PhysicalDrive0
 ## MSDN
 * [DISM: administración y mantenimiento de imágenes de implementación](https://msdn.microsoft.com/es-es/library/windows/hardware/dn898558(v=vs.85).aspx)
 ## Microsoft Docs
+* [Windows 10 DISM Command-Line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deployment-image-servicing-and-management--dism--command-line-options)
 * [Windows Full Flash Update (FFU) images](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deploy-windows-using-full-flash-update--ffu)
 ## Win10-guru
 * [Windows FFU image – Faster capture & deployment](https://win10.guru/windows-ffu-image-faster-capture-deployment/)
