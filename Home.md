@@ -6,3 +6,4 @@
 * [Configurar un servidor PXE para cargar Windows PE](https://docs.microsoft.com/es-es/windows/deployment/configure-a-pxe-server-to-load-windows-pe)
 * [Windows Recovery Environment (Windows RE)](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference)
 * [Windows Commands](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands)
+* [Activación de la suscripción de Windows 10](https://docs.microsoft.com/es-es/windows/deployment/windows-10-enterprise-subscription-activation)
