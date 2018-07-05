@@ -70,7 +70,7 @@ Dism /image:C:\winpe\mount /Set-InputLocale:es-ES
 Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /commit
 ```
 
-## Añadir soporte para PowerShell
+## Añadir soporte para PowerShell y otros componentes opcionales
 1. Ejecutamos los siguientes comandos:
 ```powershell
 $PEDir = "C:\WinPE"
