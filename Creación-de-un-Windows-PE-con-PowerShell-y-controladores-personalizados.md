@@ -4,7 +4,7 @@ Contenido
 * [Creación de un Windows PE](#creación-de-un-windows-pe)
 * [Cómo añadir controladores de dispositivo adicionales](#cómo-añadir-controladores-de-dispositivo-adicionales)
 * [Cómo establecer el idioma a español](#cómo-establecer-el-idioma-a-español)
-* [Añadir soporte para PowerShell](#añadir-soporte-para-powershell)
+* [Añadir soporte para PowerShell y otros componentes opcionales](#añadir-soporte-para-powershell-y-otros-componentes-opcionales)
 * [Añadir otras herramientas útiles](#añadir-otras-herramientas-útiles)
 * [Posibles problemas](#posibles-problemas)
 * [Generar el medio de instalación en formato ISO](#generar-el-medio-de-instalación-en-formato-iso)
