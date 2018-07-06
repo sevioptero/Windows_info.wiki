@@ -22,58 +22,58 @@ Contenido
 	* Herramientas de implementación.
 3. Iniciamos como **Administrador** el programa **Deployment and Imaging Tools** o **Entorno de herramientas de implementación y creación de imágenes**.
 4. Creamos el conjunto de archivos de Windows PE:
-	* C:\WinPE es la carpeta en la que se van a copiar los archivos de Windows PE.
+	* WinPE es la carpeta en la que se van a copiar los archivos de Windows PE.
 ```Batchfile
-CopyPE AMD64 C:\WinPE
+CopyPE AMD64 WinPE
 ```
 5. Si queremos, podemos comprobar la imagen de inicio:
 ```Batchfile
-Dism /Get-ImageInfo /ImageFile:C:\WinPE\media\sources\boot.wim
+Dism /Get-ImageInfo /ImageFile:WinPE\media\sources\boot.wim
 ```
 
 ## Cómo añadir controladores de dispositivo adicionales
 1. Montamos la imagen de inicio:
 ```Batchfile
-Dism /Mount-Image /ImageFile:"C:\WinPE\media\sources\boot.wim" /index:1 /MountDir:"C:\WinPE\mount"
+Dism /Mount-Image /ImageFile:"WinPE\media\sources\boot.wim" /index:1 /MountDir:"WinPE\mount"
 ```
-2. Situamos los controladores en una carpeta (p.e. C:\WinPE\Drivers).
+2. Situamos los controladores en una carpeta (p.e. WinPE\Drivers).
 3. Agregamos el controlador de dispositivo (p.e. ixn65x64.inf).
 ```Batchfile
-Dism /Add-Driver /Image:"C:\WinPE\mount" /Driver:"C:\WinPE\Drivers\ixn65x64.inf"
+Dism /Add-Driver /Image:"WinPE\mount" /Driver:"WinPE\Drivers\ixn65x64.inf"
 ```
 4. También podemos añadir todos los controladores de una carpeta de una sola vez:
 ```Batchfile
-Dism /Add-Driver /Image:"C:\WinPE\mount" /Driver:C:\WinPE\Drivers\Red\PRO1000-NDIS65
+Dism /Add-Driver /Image:"WinPE\mount" /Driver:WinPE\Drivers\Red\PRO1000-NDIS65
 ```
 5. Comprobamos que los controladores se han agregado a la imagen:
 ```Batchfile
-Dism /Get-Drivers /Image:"C:\WinPE\mount"
+Dism /Get-Drivers /Image:"WinPE\mount"
 ```
 6. Una vez hayamos terminado, y si no queremos seguir modificando la imagen, la desmontamos confirmando los cambios.
 ```Batchfile
-Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /commit
+Dism /Unmount-Image /MountDir:"WinPE\mount" /commit
 ```
 
 ## Cómo establecer el idioma a español
 1. Montamos la imagen de inicio:
 ```Batchfile
-Dism /Mount-Image /ImageFile:"C:\WinPE\media\sources\boot.wim" /index:1 /MountDir:"C:\WinPE\mount"
+Dism /Mount-Image /ImageFile:"WinPE\media\sources\boot.wim" /index:1 /MountDir:"WinPE\mount"
 ```
 2. Ejecutamos los siguientes comandos:
 ```Batchfile
-Dism /image:C:\winpe\mount /Set-SysLocale:es-ES
-Dism /image:C:\winpe\mount /Set-UserLocale:es-ES
-Dism /image:C:\winpe\mount /Set-InputLocale:es-ES
+Dism /image:WinPE\mount /Set-SysLocale:es-ES
+Dism /image:WinPE\mount /Set-UserLocale:es-ES
+Dism /image:WinPE\mount /Set-InputLocale:es-ES
 ```
 3. Una vez hayamos terminado, y si no queremos seguir modificando la imagen, la desmontamos confirmando los cambios.
 ```Batchfile
-Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /commit
+Dism /Unmount-Image /MountDir:"WinPE\mount" /commit
 ```
 
 ## Añadir soporte para PowerShell y otros componentes opcionales
 1. Ejecutamos los siguientes comandos:
 ```powershell
-$PEDir = "C:\WinPE"
+$PEDir = "WinPE"
 $PackagesDir = "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs"
 
 
@@ -101,15 +101,15 @@ X:\Windows\system32\WindowsPowerShell\v1.0\powershell
 ## Añadir otras herramientas útiles
 1. Montamos la imagen de inicio:
 ```Batchfile
-Dism /Mount-Image /ImageFile:"C:\WinPE\media\sources\boot.wim" /index:1 /MountDir:"C:\WinPE\mount"
+Dism /Mount-Image /ImageFile:"WinPE\media\sources\boot.wim" /index:1 /MountDir:"WinPE\mount"
 ```
 2. Añadimos dism.exe y imageX.exe.
 ```Batchfile
-xcopy "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" C:\WinPE\mount\DISM /E /I
+xcopy "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" WinPE\mount\DISM /E /I
 ```
 3. Una vez hayamos terminado, y si no queremos seguir modificando la imagen, la desmontamos confirmando los cambios.
 ```Batchfile
-Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /commit
+Dism /Unmount-Image /MountDir:"WinPE\mount" /commit
 ```
 
 ## Posibles problemas
@@ -121,13 +121,13 @@ Dism /CleanUp-Wim
 ## Generar el medio de instalación en formato ISO
 1. Ejecutamos el comando:
 ```Batchfile
-MakeWinPEMedia /ISO C:\WinPE C:\WinPE\WinPE.iso
+MakeWinPEMedia /ISO WinPE WinPE\WinPE.iso
 ```
 
 ## Generar el medio de instalación en un pendrive
 1. Ejecutamos el comando:
 ```Batchfile
-MakeWinPEMedia /UFD C:\WinPE E:
+MakeWinPEMedia /UFD WinPE E:
 ```
 
 ## Versiones de NDIS a usar según la versión de Windows
