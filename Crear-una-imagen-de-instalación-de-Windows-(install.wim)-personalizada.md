@@ -71,7 +71,9 @@ DISM /Image:Mount /Add-Driver /Driver:Drivers /ForceUnsigned /Recurse
 # Aplicar actualizaciones
 Es conveniente aplicar las últimas actualizaciones de Windows que hayan salido.
 Por ejemplo, vamos a aplicar la Cuality Update de julio de 2018 ([KB4338819](https://support.microsoft.com/es-ec/help/4338819/windows-10-update-kb4338819)).
+
 * Ver en [Referencia](#referencia) dónde podemos consultar las últimas actualizaciones.
+
 Previamente hemos descargado el archivo windows10.0-kb4338819-x64_73cef45cbee3c689ddddf596aed7cb6a61092180.msu y lo hemos copiado al directorio CualityUpdates.
 ```dosbatch
 DISM /Image:Mount /Add-Package /PackagePath:CualityUpdates\windows10.0-kb4284848-x64_c0f16e1e5fe0f81c17a8bfaa547b0b7140c5debc.msu
