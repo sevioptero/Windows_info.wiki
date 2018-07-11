@@ -62,7 +62,7 @@ DISM /Mount-Image /ImageFile:1803-Edu\install.wim /Index:1 /MountDir:Mount
 ```
 
 # Añadir controladores adicionales
-Pasamos a añadir todos los controaldores que hayamos dejado en el directorio Drivers.
+Pasamos a añadir todos los controladores que hayamos dejado en el directorio Drivers.
 Podemos omitir el parámetro /ForceUnsigned si todos los controladores están firmados.
 ```dosbatch
 DISM /Image:Mount /Add-Driver /Driver:Drivers /ForceUnsigned /Recurse
@@ -71,6 +71,7 @@ DISM /Image:Mount /Add-Driver /Driver:Drivers /ForceUnsigned /Recurse
 # Aplicar actualizaciones
 Es conveniente aplicar las últimas actualizaciones de Windows que hayan salido.
 Por ejemplo, vamos a aplicar la Cuality Update de julio de 2018 ([KB4338819](https://support.microsoft.com/es-ec/help/4338819/windows-10-update-kb4338819)).
+* Ver en [Referencia](#referencia) dónde podemos consultar las últimas actualizaciones.
 Previamente hemos descargado el archivo windows10.0-kb4338819-x64_73cef45cbee3c689ddddf596aed7cb6a61092180.msu y lo hemos copiado al directorio CualityUpdates.
 ```dosbatch
 DISM /Image:Mount /Add-Package /PackagePath:CualityUpdates\windows10.0-kb4284848-x64_c0f16e1e5fe0f81c17a8bfaa547b0b7140c5debc.msu
@@ -96,6 +97,10 @@ Hecho esto, eliminamos el archivo install.wim del directorio sources del medio d
 # Referencia
 ## Microsoft Docs
 * [DISM Image Management Command-Line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/dism-image-management-command-line-options-s14)
+
+## Microsoft
+* [Información de versión de Windows 10](https://www.microsoft.com/es-es/itpro/windows-10/release-information)
+* [Historial de actualizaciones de Windows 10](https://support.microsoft.com/es-es/help/4099479/windows-10-update-history)
 
 ## Mike's Tech Blog
 * [Optimizing Win10 OS Upgrade WIM Sizes](https://miketerrill.net/2018/06/23/optimizing-win10-os-upgrade-wim-sizes/)
