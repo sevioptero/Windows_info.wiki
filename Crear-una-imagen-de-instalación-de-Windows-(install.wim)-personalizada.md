@@ -7,7 +7,7 @@ Contenido
 * [Añadir controladores adicionales](#añadir-controladores-adicionales)
 * [Aplicar actualizaciones](#aplicar-actualizaciones)
 * [Desmontado de la imagen](#desmontado-de-la-imagen)
-* [División del archivo WIM en partes](#división-del-archivo-WIM-en-partes)
+* [División del archivo WIM en partes](#división-del-archivo-wim-en-partes)
 * [Copia de la imagen al medio de instalación](#copia-de-la-imagen-al-medio-de-instalación)
 * [Referencia](#referencia)
 
@@ -93,7 +93,7 @@ DISM /Split-Image /ImageFile:1803-Edu\install.wim /SWMFile:1803-Edu\install.swm 
 # Copia de la imagen al medio de instalación
 Hecho esto, eliminamos el archivo install.wim del directorio sources del medio de instalación y copiamos en su lugar el archivo install.wim que hemos modificado (o los install.swm, install2.swm, etc. si es que lo dividimos en partes). Ambos estarán en el directorio 1803-Edu.
 
-# Recursos
+# Referencia
 ## Microsoft Docs
 * [DISM Image Management Command-Line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/dism-image-management-command-line-options-s14)
 
