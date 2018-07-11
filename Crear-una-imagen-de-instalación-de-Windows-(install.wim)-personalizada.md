@@ -1,7 +1,7 @@
 Contenido
 * [Consideraciones](#consideraciones)
 * [Preparación previa](#preparación-previa)
-* [Consulta del archivo install.wim original y exportación de la edición Education](#consulta-del-archivo-install.wim-original-y-exportación-de-la-edición-education)
+* [Consulta del archivo install.wim original y exportación de la edición Education](#consulta-del-archivo-installwim-original-y-exportación-de-la-edición-education)
 * [Obtener controladores a añadir](#obtener-controladores-a-añadir)
 * [Montado de la imagen](#montado-de-la-imagen)
 * [Añadir controladores adicionales](#añadir-controladores-adicionales)
