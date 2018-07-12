@@ -75,7 +75,9 @@ Micro-Star International Co., Ltd.  X370 GAMING PRO CARBON (MS-7A32)  H211784422
 
 
 ## Referencia
-### ss64-com:
+### ss64-com
 * [WMIC.exe](https://ss64.com/nt/wmic.html)
-### Microsoft TechNet:
+### Microsoft TechNet
 * [Wmic](https://technet.microsoft.com/es-es/library/aa394531.aspx)
+### Microsoft Docs
+*[Win32 Provider](https://docs.microsoft.com/es-es/windows/desktop/cimwin32prov/win32-provider)
