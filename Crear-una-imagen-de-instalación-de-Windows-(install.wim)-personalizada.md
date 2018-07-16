@@ -49,6 +49,11 @@ Otra opción, si no encontramos los controladores en formato inf, es la siguient
 ```dosbatch
 DISM /Online /Export-Driver /Destination:Drivers\Lenovo-T460
 ```
+O desde PowerShell:
+```powershell
+Export-WindowsDriver -Online -Destination .\Drivers\Lenovo-T460
+```
+
 4. Ahora tenemos en el directorio Drivers\Lenovo-T460 los controladores del equipo.
 
 ## Copiar controladores al directorio de trabajo
