@@ -28,10 +28,18 @@ Lo primero es listar las imágenes que vienen en el archivo install.wim original
 ```dosbatch
 DISM /Get-WimInfo /WimFile:1803\install.wim
 ```
+O desde PowerShell:
+```powershell
+Get-WindowsImage -ImagePath "1803\install.wim" -Name "Windows 10 Education"
+```
 Nos indica que es la imagen número (índice) 4.
-Procedemos a exportar esta a un nuevo archo install.wim que solo contendrá la imagen de la edición Education.
+Procedemos a exportar esta a un nuevo archivo install.wim que solo contendrá la imagen de la edición Education.
 ```dosbatch
 DISM /Export-Image /SourceImageFile:1803\install.wim /SourceIndex:4 /DestinationImageFile:1803-Edu\install.wim
+```
+O desde PowerShell:
+```powershell
+Export-WindowsImage -SourceImagePath "1803\install.wim" -SourceIndex 4 -DestinationImagePath "1803-Edu\install.wim" -DestinationName "Windows 10 Education"
 ```
 Ahora tenemos en el directorio 1803-Edu un archivo install.wim que solo contiene la edición Education y es con este con el que trabajaremos a partir de ahora.
 
@@ -51,7 +59,7 @@ DISM /Online /Export-Driver /Destination:Drivers\Lenovo-T460
 ```
 O desde PowerShell:
 ```powershell
-Export-WindowsDriver -Online -Destination .\Drivers\Lenovo-T460
+Export-WindowsDriver -Online -Destination ".\Drivers\Lenovo-T460"
 ```
 
 4. Ahora tenemos en el directorio Drivers\Lenovo-T460 los controladores del equipo.
@@ -65,12 +73,19 @@ Montamos la imagen a la que queremos añadir los controladores (como solo hay un
 ```dosbatch
 DISM /Mount-Image /ImageFile:1803-Edu\install.wim /Index:1 /MountDir:Mount
 ```
-
+O desde PowerShell:
+```powershell
+Mount-WindowsImage -ImagePath "1803-Edu\install.wim" -Index 1 -Path ".\Mount"
+```
 # Añadir controladores adicionales
 Pasamos a añadir todos los controladores que hayamos dejado en el directorio Drivers.
 Podemos omitir el parámetro /ForceUnsigned si todos los controladores están firmados.
 ```dosbatch
 DISM /Image:Mount /Add-Driver /Driver:Drivers /ForceUnsigned /Recurse
+```
+O desde PowerShell:
+```powershell
+Add-WindowsDriver -Path ".\Mount" -Driver ".\Drivers" -Recurse 
 ```
 
 # Aplicar actualizaciones
@@ -83,6 +98,10 @@ Previamente hemos descargado el archivo windows10.0-kb4338819-x64_73cef45cbee3c6
 ```dosbatch
 DISM /Image:Mount /Add-Package /PackagePath:CualityUpdates\windows10.0-kb4284848-x64_c0f16e1e5fe0f81c17a8bfaa547b0b7140c5debc.msu
 ```
+O desde PowerShell:
+```powershell
+Add-WindowsPackage -Path ".\Mount" -PackagePath ".\Updates"
+```
 
 # Desmontado de la imagen
 Cuando hemos aplicado a la imagen todos los cambios que queríamos hacer procedemos a desmontarla.
@@ -90,12 +109,20 @@ Para evitar errores no podemos estar dentro del directorio Mount.
 ```dosbatch
 DISM /Unmount-Image /MountDir:Mount /Commit
 ```
+O desde PowerShell:
+```powershell
+Dismount-WindowsImage -Path ".\Mount" -Save
+```
 Ahora tenemos en 1803-Edu el nuevo archivo install.wim modificado.
 
 # División del archivo WIM en partes
-Es muy probable que el tamaño del nuevo archivo install.wim supero los 4 GB de tamaño, por lo que no podremos copiarlo en un pendrive con sistema de archivos FAT32. Podemos partir este archivo WIM en dos o más partes del tamaño que queramos para solucionar esto.
+Es muy probable que el tamaño del nuevo archivo install.wim supere los 4 GB de tamaño ((2^32)-1 = 4294967295), por lo que no podremos copiarlo en un pendrive con sistema de archivos FAT32. Podemos partir este archivo WIM en dos o más partes del tamaño que queramos para solucionar esto.
 ```dosbatch
 DISM /Split-Image /ImageFile:1803-Edu\install.wim /SWMFile:1803-Edu\install.swm /FileSize:3950
+```
+O desde PowerShell:
+```powershell
+Split-WindowsImage -ImagePath "1803-Edu\install.wim" -SplitImagePath "1803-Edu\install.swm" -FileSize 3950 -CheckIntegrity
 ```
 
 # Copia de la imagen al medio de instalación
@@ -104,6 +131,13 @@ Hecho esto, eliminamos el archivo install.wim del directorio sources del medio d
 # Referencia
 ## Microsoft Docs
 * [DISM Image Management Command-Line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/dism-image-management-command-line-options-s14)
+* [Get-WindowsImage](https://docs.microsoft.com/es-es/powershell/module/dism/get-windowsimage)
+* [Export-WindowsDriver](https://docs.microsoft.com/es-es/powershell/module/dism/export-windowsdriver)
+* [Mount-WindowsImage](https://docs.microsoft.com/es-es/powershell/module/dism/mount-windowsimage)
+* [Add-WindowsDriver](https://docs.microsoft.com/es-es/powershell/module/dism/add-windowsdriver)
+* [Add-WindowsPackage](https://docs.microsoft.com/es-es/powershell/module/dism/add-windowspackage)
+* [Dismount-WindowsImage](https://docs.microsoft.com/es-es/powershell/module/dism/dismount-windowsimage)
+* [Split-WindowsImage](https://docs.microsoft.com/es-es/powershell/module/dism/split-windowsimage)
 
 ## Microsoft
 * [Información de versión de Windows 10](https://www.microsoft.com/es-es/itpro/windows-10/release-information)
