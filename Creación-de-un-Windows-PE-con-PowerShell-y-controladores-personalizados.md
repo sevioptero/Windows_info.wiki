@@ -113,7 +113,7 @@ Dism /Unmount-Image /MountDir:"WinPE\mount" /commit
 ```
 
 ## Posibles problemas
-Si al desmontar la imagen da error, ejecutamos el siguiente comando:
+Si al desmontar la imagen da error, eliminamos manualmente el contenido del directorio Mount y ejecutamos el siguiente comando:
 ```Batchfile
 Dism /CleanUp-Wim
 ```
