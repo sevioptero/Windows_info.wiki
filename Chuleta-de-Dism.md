@@ -43,7 +43,7 @@ Dism /Online /Export-DefaultAppAssociations:D:\AppAssoc.xml
 # Importar desde un archivo la definición de las asociaciones de archivo por defecto
 Cuando estemos preparando un master, podemos configurar la asociación de extensiones por defecto importando el archivo generado en el paso anterior.
 ```Batchfile
-Dism 
+Dism /Online /Import-DefaultAppAssociations:D:\AppAssoc.xml
 ```
 
 # Recursos
