@@ -3,6 +3,8 @@ Contenido:
 * [Aplicar una imagen en formato WIM a una partición](#aplicar-una-imagen-en-formato-wim-a-una-partición)
 * [Capturar una unidad en formato FFU](#capturar-una-unidad-en-formato-ffu)
 * [Aplicar una imagen en formato FFU a una unidad](#aplicar-una-imagen-en-formato-ffu-a-una-unidad)
+* [Exportar a un archivo la definición de las asociaciones de archivo por defecto](#exportar-a-un-archivo-la-definición-de-las-asociaciones-de-archivo-por-defecto)
+* [Importar desde un archivo la definición de las asociaciones de archivo por defecto](#importar-desde-un-archivo-la-definición-de-las-asociaciones-de-archivo-por-defecto)
 * [Recursos](#recursos)
 
 ***
@@ -33,6 +35,16 @@ Aplica una imagen FFU a una unidad de disco duro. Este debe ser de tamaño igual
 ```Batchfile
 Dism /Apply-ffu /ImageFile=W:\Windows10.ffu /ApplyDrive:\\.\PhysicalDrive0
 ```
+# Exportar a un archivo la definición de las asociaciones de archivo por defecto
+Tras establecer manualmente las asociaciones de archivo que queremos (por ejemplo, que los archivos PDF se abran con Adobe Reader, etc.) exportamos a un archivo la definición de las asociaciones por defecto.
+```Batchfile
+Dism /Online /Export-DefaultAppAssociations:D:\AppAssoc.xml
+```
+# Importar desde un archivo la definición de las asociaciones de archivo por defecto
+Cuando estemos preparando un master, podemos configurar la asociación de extensiones por defecto importando el archivo generado en el paso anterior.
+```Batchfile
+Dism 
+```
 
 # Recursos
 ## MSDN
@@ -40,5 +52,6 @@ Dism /Apply-ffu /ImageFile=W:\Windows10.ffu /ApplyDrive:\\.\PhysicalDrive0
 ## Microsoft Docs
 * [Windows 10 DISM Command-Line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deployment-image-servicing-and-management--dism--command-line-options)
 * [Windows Full Flash Update (FFU) images](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deploy-windows-using-full-flash-update--ffu)
+* [Export or Import Default Application Associations](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/export-or-import-default-application-associations)
 ## Win10-guru
 * [Windows FFU image – Faster capture & deployment](https://win10.guru/windows-ffu-image-faster-capture-deployment/)
