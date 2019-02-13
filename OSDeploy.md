@@ -1,5 +1,3 @@
-[TOC]
-
 # Instalación
 ```powershell
 Install-Module -Name OSBuilder -Scope CurrentUser
