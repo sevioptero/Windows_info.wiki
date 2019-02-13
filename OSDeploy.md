@@ -1,7 +1,7 @@
 # Instalación
 ```powershell
-Install-Module -Name OSBuilder -Scope CurrentUser
-Import-Module -Name OSBuilder
+Install-Module -Name OSBuilder -Force
+Import-Module -Name OSBuilder -Force
 ```
 ## Referencia: 
 * [Installation](https://www.osdeploy.com/osbuilder/docs/instructions/installation)
