@@ -33,6 +33,12 @@ Get-OSBUpdate -UpdateCatalogs
 ## Referencia: 
 * [Get-OSBuilderUpdates -UpdateCatalogs](https://www.osdeploy.com/osbuilder/docs/functions/osbupdate/get-osbupdate#get-osbuilderupdates-updatecatalogs)
 
+# Actualizar los OSMedia
+Si tenemos varios [OSMedia](https://www.osdeploy.com/osbuilder/docs/functions/osmedia), podemos actualizarlos así:
+```powershell
+Get-OSMedia | Update-OSMedia -DownloadUpdates
+```
+
 # Creación paso a paso
 ## Importar un sistema operativo
 Montamos la ISO de Windows que queremos importar y ejecutamos:
@@ -64,3 +70,4 @@ New-OSBMediaISO
 * [Customize Windows 10 Installations: Part 1 – Using OSBuilder](http://supportishere.com/customize-windows-10-installations-part-1-using-osbuilder/)
 * [Trabajando con OSBuilder](http://blogs.itpro.es/octaviordz/2018/08/31/trabajando-con-osbuilder/)
 * [Update-OneDriveSetup](https://www.osdeploy.com/osbuilder/docs/functions/osbuild/new-osbuildtask-external-content/powershell-scripts/update-onedrivesetup)
+* [Offline Servicing vs Reference Image](https://www.osdeploy.com/blog/2019-02/offline-servicing-vs-reference-image)
