@@ -64,6 +64,13 @@ Import-OSMedia -EditionId Education -SkipGridView
 Update-OSMedia -DownloadUpdates -Execute
 ```
 
+# Creación de una tarea
+Le damos el nombre indicado a la tarea, nos aparecera un GridView donde seleccionaremos las Appx que queremos que se eliminen de la imagen de instalación y se habilitará la característica .NET Framework 3.5.
+```powershell
+New-OSBuildTask -TaskName 'Win10 Edu x64 1809 HP' -BuildName 'HP_ProDesk_G4' -RemoveAppxProvisionedPackage -EnableNetFX3 
+```
+
+
 # Creación de la imagen ISO
 Una vez tenemos el sistema operativo a nuestro gusto creamos una ISO.
 ```powershell
