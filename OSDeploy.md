@@ -78,3 +78,4 @@ New-OSBMediaISO
 * [Trabajando con OSBuilder](http://blogs.itpro.es/octaviordz/2018/08/31/trabajando-con-osbuilder/)
 * [Update-OneDriveSetup](https://www.osdeploy.com/osbuilder/docs/functions/osbuild/new-osbuildtask-external-content/powershell-scripts/update-onedrivesetup)
 * [Offline Servicing vs Reference Image](https://www.osdeploy.com/blog/2019-02/offline-servicing-vs-reference-image)
+* [OSBuild Registry](https://www.osdeploy.com/osbuilder/docs/guides/registry)
