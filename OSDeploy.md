@@ -69,10 +69,14 @@ Le damos el nombre indicado a la tarea, nos aparecera un GridView donde seleccio
 ```powershell
 New-OSBuildTask -TaskName 'Win10 Edu x64 1809 HP' -BuildName 'HP_ProDesk_G4' -RemoveAppxProvisionedPackage -EnableNetFX3 
 ```
-
+# Crear una nuevo "sistema operativo"
+Una vez tenemos todo a nuestro gusto creamos el sistema operativo, que incluirá todas nuestras personalizaciones.
+```powershell
+New-OSBuild -Execute
+```
 
 # Creación de la imagen ISO
-Una vez tenemos el sistema operativo a nuestro gusto creamos una ISO.
+Una vez creado podemos crear una ISO.
 ```powershell
 New-OSBMediaISO
 ```
