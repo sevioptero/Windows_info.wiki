@@ -67,7 +67,7 @@ Update-OSMedia -DownloadUpdates -Execute
 # Creación de una tarea
 Le damos el nombre indicado a la tarea, nos aparecera un GridView donde seleccionaremos las Appx que queremos que se eliminen de la imagen de instalación y se habilitará la característica .NET Framework 3.5.
 ```powershell
-New-OSBuildTask -TaskName 'Win10 Edu x64 1809 HP' -BuildName 'HP_ProDesk_G4' -RemoveAppxProvisionedPackage -EnableNetFX3 
+New-OSBuildTask -TaskName 'Win10 Edu x64 1809 HP' -RemoveAppxProvisionedPackage -EnableNetFX3 
 ```
 # Crear una nuevo "sistema operativo"
 Una vez tenemos todo a nuestro gusto creamos el sistema operativo, que incluirá todas nuestras personalizaciones.
