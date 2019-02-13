@@ -7,8 +7,7 @@ Nota: Antes de poder ejecutar el módulo deberemos habilitar la ejecución de sc
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
-
-## Referencia: 
+**Referencia:**
 * [Installation](https://www.osdeploy.com/osbuilder/docs/instructions/installation)
 
 # Creación de carpetas
@@ -16,6 +15,8 @@ Podemos establecer la ubicación en la que se almacenarán todos los direcotiors
 ```powershell
 Get-OSBuilder -CreatePaths -SetPath C:\OSBuilder
 ```
+**Referencia:**
+* [Get-OSBuilder](https://www.osdeploy.com/osbuilder/docs/basics/get-started#get-osbuilder)
 
 # Comprobación
 Una vez instalado, para comprobar el estado (si hay nuevas versiones del módulo o de los catálogos).
@@ -28,7 +29,7 @@ Si hay nueva versión, para actualizar, antes debemos eliminar la actual.
 ```powershell
 Uninstall-Module -Name OSBuilder -AllVersions -Force
 ```
-## Referencia: 
+**Referencia:**
 * [Installation](https://www.osdeploy.com/osbuilder/docs/instructions/installation)
 
 # Actualizar catálogo
@@ -36,7 +37,7 @@ Una vez instalada la última versión, para actualizar el catálogo:
 ```powershell
 Get-OSBUpdate -UpdateCatalogs
 ```
-## Referencia: 
+**Referencia:**
 * [Get-OSBuilderUpdates -UpdateCatalogs](https://www.osdeploy.com/osbuilder/docs/functions/osbupdate/get-osbupdate#get-osbuilderupdates-updatecatalogs)
 
 # Actualizar los OSMedia
@@ -68,7 +69,7 @@ Una vez tenemos el sistema operativo a nuestro gusto creamos una ISO.
 ```powershell
 New-OSBMediaISO
 ```
-## Referencia: 
+**Referencia:**
 * [New-OSBMediaISO](https://www.osdeploy.com/osbuilder/docs/functions/osbmedia/new-osbmediaiso)
 
 # Enlaces
