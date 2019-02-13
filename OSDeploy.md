@@ -3,10 +3,16 @@
 Install-Module -Name OSBuilder -Force
 Import-Module -Name OSBuilder -Force
 ```
+Nota: Antes de poder ejecutar el módulo deberemos habilitar la ejecución de scripts.
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+```
+
 ## Referencia: 
 * [Installation](https://www.osdeploy.com/osbuilder/docs/instructions/installation)
 
 # Creación de carpetas
+Podemos establecer la ubicación en la que se almacenarán todos los direcotiors y archivos generados por OSBuilder.
 ```powershell
 Get-OSBuilder -CreatePaths -SetPath C:\OSBuilder
 ```
