@@ -1,0 +1,68 @@
+[TOC]
+
+# Instalación
+```powershell
+Install-Module -Name OSBuilder -Scope CurrentUser
+Import-Module -Name OSBuilder
+```
+## Referencia: 
+* [Installation](https://www.osdeploy.com/osbuilder/docs/instructions/installation)
+
+# Creación de carpetas
+```powershell
+Get-OSBuilder -CreatePaths -SetPath C:\OSBuilder
+```
+
+# Comprobación
+Una vez instalado, para comprobar el estado (si hay nuevas versiones del módulo o de los catálogos).
+```powershell
+OSBuilder
+```
+
+# Desinstalación
+Si hay nueva versión, para actualizar, antes debemos eliminar la actual.
+```powershell
+Uninstall-Module -Name OSBuilder -AllVersions -Force
+```
+## Referencia: 
+* [Installation](https://www.osdeploy.com/osbuilder/docs/instructions/installation)
+
+# Actualizar catálogo
+Una vez instalada la última versión, para actualizar el catálogo:
+```powershell
+Get-OSBUpdate -UpdateCatalogs
+```
+## Referencia: 
+* [Get-OSBuilderUpdates -UpdateCatalogs](https://www.osdeploy.com/osbuilder/docs/functions/osbupdate/get-osbupdate#get-osbuilderupdates-updatecatalogs)
+
+# Creación paso a paso
+## Importar un sistema operativo
+Montamos la ISO de Windows que queremos importar y ejecutamos:
+```powershell
+Import-OSMedia
+```
+Evalúa la ISO y nos muestra un Grid-View con las ediciones encontradas. Seleccionamos la(s) deseada(s) y pulsamos **Aceptar**.
+
+Si ya tenemos clara la edición a importar:
+```powershell
+Import-OSMedia -EditionId Education -SkipGridView
+```
+
+## Actualizar un sistema operativo
+```powershell
+Update-OSMedia -DownloadUpdates -Execute
+```
+
+# Creación de la imagen ISO
+Una vez tenemos el sistema operativo a nuestro gusto creamos una ISO.
+```powershell
+New-OSBMediaISO
+```
+## Referencia: 
+* [New-OSBMediaISO](https://www.osdeploy.com/osbuilder/docs/functions/osbmedia/new-osbmediaiso)
+
+# Enlaces
+* [Imágenes de Windows 10 siempre actualizadas con OSBuilder](http://www.manelrodero.com/blog/notas/imagenes-de-windows-10-siempre-actualizadas-con-osbuilder.html)
+* [Customize Windows 10 Installations: Part 1 – Using OSBuilder](http://supportishere.com/customize-windows-10-installations-part-1-using-osbuilder/)
+* [Trabajando con OSBuilder](http://blogs.itpro.es/octaviordz/2018/08/31/trabajando-con-osbuilder/)
+* [Update-OneDriveSetup](https://www.osdeploy.com/osbuilder/docs/functions/osbuild/new-osbuildtask-external-content/powershell-scripts/update-onedrivesetup)
