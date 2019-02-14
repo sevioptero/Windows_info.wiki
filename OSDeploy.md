@@ -30,7 +30,7 @@ Si hay nueva versión, para actualizar, antes debemos eliminar la actual.
 Uninstall-Module -Name OSBuilder -AllVersions -Force
 ```
 **Referencia:**
-* [Installation](https://www.osdeploy.com/osbuilder/docs/instructions/installation)
+* [Installation](https://www.osdeploy.com/osbuilder/docs/basics/installation#update-existing-version)
 
 # Actualizar catálogo
 Una vez instalada la última versión, para actualizar el catálogo:
