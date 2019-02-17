@@ -43,6 +43,9 @@
 * [Adobe adds Group Policy Administrative Templates to Adobe Acrobat and Reader DC](https://www.404techsupport.com/2015/07/15/adobeacrobat-readerdc-grouppolicy/).
 * [Adobe Acrobat ADM Template (ftp)](ftp://ftp.adobe.com/pub/adobe/acrobat/win/AcrobatDC/misc/AcrobatADMTemplate.zip).
 
+# Enlaces
+* [GetADMX - Group Policy Administrative Templates Catalog](https://getadmx.com/).
+
 Original de:
 
 [https://blog.soporteti.net/plantillas-administrativas-de-gpos-para-office-google-chrome-y-mas/](https://blog.soporteti.net/plantillas-administrativas-de-gpos-para-office-google-chrome-y-mas/).
