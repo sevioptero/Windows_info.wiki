@@ -1,7 +1,8 @@
 # Windows
 ## Windows 10
-* [Administrative Templates (.admx) for Windows 10 (1607) and Windows Server 2016 - Español](https://www.microsoft.com/es-es/download/details.aspx?id=53430).
+* [Administrative Templates (.admx) for Windows 10 October 2018 Update (1809)](https://www.microsoft.com/en-us/download/details.aspx?id=57576).
 * [Administrative Templates (.admx) for Windows 10 April 2018 Update (1803) - Español](https://www.microsoft.com/es-es/download/details.aspx?id=56880).
+* [Administrative Templates (.admx) for Windows 10 (1607) and Windows Server 2016 - Español](https://www.microsoft.com/es-es/download/details.aspx?id=53430).
 * [Administrative Templates (.admx) for Windows 10 - Español](https://www.microsoft.com/es-es/download/details.aspx?id=48257).
 
 ## Windows 8/8.1
