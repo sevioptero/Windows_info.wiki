@@ -1,0 +1,47 @@
+# Windows
+## Windows 10
+* [Administrative Templates (.admx) for Windows 10 (1607) and Windows Server 2016 - Español](https://www.microsoft.com/es-es/download/details.aspx?id=53430).
+* [Administrative Templates (.admx) for Windows 10 April 2018 Update (1803) - Español](https://www.microsoft.com/es-es/download/details.aspx?id=56880).
+* [Administrative Templates (.admx) for Windows 10 - Español](https://www.microsoft.com/es-es/download/details.aspx?id=48257).
+
+## Windows 8/8.1
+* [Administrative Templates (.admx) for Windows 8.1 Update and Windows Server 2012 R2 Update](https://www.microsoft.com/en-us/download/details.aspx?id=43413).
+* [Administrative Templates (.admx) for Windows 8 and Windows Server 2012 - Español](https://www.microsoft.com/es-es/download/details.aspx?id=36991).
+
+## Windows 7
+* [Administrative Templates (ADMX) for Windows Server 2008 R2 and Windows 7](https://www.microsoft.com/en-us/download/details.aspx?id=6243).
+* [Administrative Templates (.admx) for Windows Vista](https://www.microsoft.com/en-us/download/details.aspx?id=17835)
+
+# Microsoft Office
+* [Administrative Template files (ADMX/ADML) and Office Customization Tool for Office 365 ProPlus, Office 2019, and Office 2016](https://www.microsoft.com/en-us/download/details.aspx?id=49030)
+* [Office 2013 Administrative Template files (ADMX/ADML) and Office Customization Tool](https://www.microsoft.com/en-us/download/details.aspx?id=35554).
+* [Office 2010 Administrative Template files (ADM, ADMX/ADML) and Office Customization Tool download](https://www.microsoft.com/en-us/download/details.aspx?id=18968).
+* [Archivos de la plantilla administrativa de 2007 Office system (ADM, ADMX y ADML) y Herramienta de personalización de Office, versión 2.0](https://www.microsoft.com/es-es/download/details.aspx?id=22666).
+
+# Navegadores
+## Internet Explorer
+* [Administrative Templates for Internet Explorer](https://www.microsoft.com/en-us/download/details.aspx?id=40905).
+
+## Google Chrome
+* [Definir políticas de Chrome en dispositivos para ordenadores gestionados](https://support.google.com/chrome/a/answer/187202?hl=es).
+* [The Chromium Projects - Policy Templates](https://www.chromium.org/administrators/policy-templates).
+
+## Mozilla Firefox
+* [Mozilla Firefox - Policy-templates](https://github.com/mozilla/policy-templates).
+
+# Varios
+## Microsoft Desktop Optimization Pack
+* [Plantillas administrativas de Microsoft Desktop Optimization Pack](https://www.microsoft.com/es-es/download/details.aspx?id=55531).
+
+## Citrix Receiver
+* [Configurar la plantilla administrativa de objeto de directiva de grupo](https://docs.citrix.com/es-es/receiver/windows/current-release/configure/config-gpo-template.html).
+* [Receiver for Windows](https://www.citrix.com/downloads/citrix-receiver/windows/receiver-for-windows-latest.html).
+
+## Adobe Acrobat
+* [Adobe Acrobat Group Policy-Active Directory](Group Policy-Active Directory).
+* [Adobe adds Group Policy Administrative Templates to Adobe Acrobat and Reader DC](https://www.404techsupport.com/2015/07/15/adobeacrobat-readerdc-grouppolicy/).
+* [Adobe Acrobat ADM Template (ftp)](ftp://ftp.adobe.com/pub/adobe/acrobat/win/AcrobatDC/misc/AcrobatADMTemplate.zip).
+
+Original de:
+
+[https://blog.soporteti.net/plantillas-administrativas-de-gpos-para-office-google-chrome-y-mas/](https://blog.soporteti.net/plantillas-administrativas-de-gpos-para-office-google-chrome-y-mas/).
