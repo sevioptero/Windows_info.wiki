@@ -69,6 +69,9 @@ Le damos el nombre indicado a la tarea, nos aparecera un GridView donde seleccio
 ```powershell
 New-OSBuildTask -TaskName 'Win10 Edu x64 1809 HP' -RemoveAppxProvisionedPackage -EnableNetFX3 
 ```
+**Referencia:**
+* [New-OSBuildTask](https://www.osdeploy.com/osbuilder/docs/functions/osbuild/new-osbuildtask)
+
 # Crear una nuevo "sistema operativo"
 Una vez tenemos todo a nuestro gusto creamos el sistema operativo, que incluirá todas nuestras personalizaciones.
 ```powershell
