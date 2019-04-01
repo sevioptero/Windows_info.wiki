@@ -10,6 +10,16 @@ Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 **Referencia:**
 * [Installation](https://www.osdeploy.com/osbuilder/docs/basics/installation)
 
+# Actualización
+Si ya lo tenemos instalado, para actualizar a la última versión del módulo, desinstalamos y volvemos a instalarlo:
+```powershell
+Uninstall-Module -Name OSBuilder -AllVersions -Force
+Install-Module -Name OSBuilder -Force
+Import-Module -Name OSBuilder -Force
+```
+**Referencia:**
+* [Installation](https://www.osdeploy.com/osbuilder/docs/basics/installation#update-existing-version)
+
 # Creación de carpetas
 Podemos establecer la ubicación en la que se almacenarán todos los direcotiors y archivos generados por OSBuilder.
 ```powershell
