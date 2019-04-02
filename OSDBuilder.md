@@ -1,0 +1,172 @@
+# Instalación y mantenimiento
+## Instalación
+```powershell
+Install-Module -Name OSDBuilder -Force
+Import-Module -Name OSDBuilder -Force
+```
+Nota:   
+Antes de poder ejecutar el módulo deberemos habilitar la ejecución de scripts.
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+```
+**Referencia:**
+
+* [Installation](https://www.osdeploy.com/osdbuilder/docs/basics/installation)
+
+## Desinstalación
+Para desinstalar el módulo.
+```powershell
+Uninstall-Module OSDBuilder -AllVersions -Force
+```
+
+## Actualización
+Si ya lo tenemos instalado, para actualizar a la última versión el módulo y los catálogos:
+```powershell
+OSDBuilder -Update
+```
+**Referencia:**
+* [Update to latest version](https://www.osdeploy.com/osdbuilder/docs/basics/installation#update-to-latest-version)
+* [OSDBuilder -Update](https://www.osdeploy.com/osdbuilder/docs/basics/update-osdbuilder#osdbuilder-update)
+
+## Establecer ubicación de carpetas
+Podemos establecer la ubicación en la que se almacenarán todos los directorios y archivos generados por OSBuilder.   
+Con el parámetro `-CreatePaths` se crearán tambien los directorios.
+```powershell
+Get-OSDBuilder -SetPath E:\OSBuilder -CreatePaths
+```
+**Referencia:**
+* [Get-OSDBuilder -SetPath C:\OSD](https://www.osdeploy.com/osdbuilder/docs/basics/get-started#get-osdbuilder-setpath-c-osd)
+
+## Comprobación
+Una vez instalado, para comprobar el estado (si hay nuevas versiones del módulo o de los catálogos).   
+Si tenemos la última versión esta nos aparecerá en color verde.
+```powershell
+Get-OSDBuilder
+```
+**Referencia:**
+* [Check OSDBuilder for Updates](https://www.osdeploy.com/osdbuilder/docs/basics/update-osdbuilder#check-osdbuilder-for-updates)
+
+
+# OSMedia
+## Importar un OSMedia
+
+Hay que importar un sistema operativo para usarlo con OSDBuilder. Para ello montamos una ISO original de Windows y lanzamos el siguiente comando:
+
+```powershell
+Import-OSMedia
+```
+
+Se escanearán las unidades y nos mostrará una lista con los que haya encontrado. Seleccionamos el que queramos importar. Si una ISO tiene varias ediciones podemos seleccionar varias a la vez. Tras pulsar Ok se inicia el proceso de importación.
+
+## Descarga de actualizaciones
+Para ver las actualizaciones disponibles para un OSMedia:
+```powershell
+Update-OSMedia
+```
+
+Si se muestran actualizaciones disponibles pero aparecen como **Missing** es que no están descargadas.
+
+Si añadimos el parámetro `-Download` se descargarán las actualizaciones, pero aun no se instalarán.
+
+```powershell
+Update-OSMedia -Download
+```
+
+**Referencia:**
+
+* [Automatic Download](https://www.osdeploy.com/osdbuilder/docs/basics/windows-updates/automatic-download)
+* [Update-OSMedia](https://www.osdeploy.com/osdbuilder/docs/basics/update-osmedia)
+
+## Actualizar un OSMedia
+
+Cuando tenemos las actualizaciones descargadas podemos aplicarlas al OSMedia.
+
+```powershell
+Update-OSMedia -Execute
+```
+Si no están todas las actualizaciones descargadas se deshabilitará la execución.
+
+Si añadimos el parámetro `-Download` se descargarán todas las actualizaciones que falten antes de iniciar el proceso de actualización del OSMedia.
+
+```powershell
+Update-OSMedia -Download -Execute
+```
+
+
+
+# Tareas
+## Creación de una nueva tarea
+Las tareas permiten aplicar personalizaciones a un OSMedia existente.   
+
+Ejemplos de tareas:
+
+### Eliminar aplicaciones Appx
+Para crear una tarea que elimine todas o varias aplicaciones Appx que vienen aprovisionadas en la imagen de Windows.
+
+1. Ejecutamos el comando
+    ```powershell
+    New-OSBuildTask -TaskName 'Eliminar Appx' -RemoveAppxProvisionedPackage
+    ```
+1. Nos preguntará por el OSMedia al que se debe aplicar. Lo seleccionamos de la lista.
+1. Nos mostrará una lista de las aplicaciones aprovisionadas en la que seleccionaremos las que queremos que se eliminen.
+
+### Habilitar .Net Framework 3.5
+1. Ejecutamos el comando
+    ```powershell
+    New-OSBuildTask -TaskName 'Habilitar NetFx3' -EnableNetFX3 
+    ```
+1. Nos preguntará por el OSMedia al que se debe aplicar. Lo seleccionamos de la lista.
+
+Las dos tareas anteriores se pueden hacer en un solo paso.
+```powershell
+New-OSBuildTask -TaskName 'Habilitar NetFx3' -EnableNetFX3 -RemoveAppxProvisionedPackage
+```
+
+**Referencia:**
+* [New-OSBuildTask](https://www.osdeploy.com/osdbuilder/docs/basics/new-osbuildtask)
+
+# Crear un nuevo "sistema operativo"
+Una vez tenemos todo a nuestro gusto creamos el sistema operativo, que incluirá todas nuestras personalizaciones.   
+Si queremos que se añadan controladores a la imagen de Windows (por ejemplo de tarjetas de red no soportadas por Windows) debemos copiarlos en la carpeta `OSBuilder\Content\Drivers`.
+
+## Validación
+Primero validamos tod mediante el comando:
+```powershell
+New-OSBuild
+```
+Si hubiera actualizaciones pendiente de aplicar o descargar nos lo diría en este punto.
+
+Lo solucionamos con el comando:
+```powershell
+New-OSBuild -Download
+```
+## Creación
+Cuando ya tenemos todo listo iniciamos la creación.
+```powershell
+New-OSBuild -Execute
+```
+Una vez creado se copiará en `OSBuilder\OSBuilds`.
+
+**Refrencia:**
+* [OSBuild Validate](https://www.osdeploy.com/osdbuilder/docs/basics/new-osbuild/osbuild-validate)
+* [OSBuild Download](https://www.osdeploy.com/osdbuilder/docs/basics/new-osbuild/osbuild-download)
+* [OSBuild Execute](https://www.osdeploy.com/osdbuilder/docs/basics/new-osbuild/osbuild-execute)
+
+# Creación de medios de instalación
+## Creación de una imagen ISO
+Una vez creado podemos crear una ISO.
+```powershell
+New-OSBMediaISO
+```
+**Referencia:**
+* [New-OSBMediaISO](https://www.osdeploy.com/osdbuilder/docs/basics/media-functions/create-an-iso)
+
+# Enlaces
+* [Imágenes de Windows 10 siempre actualizadas con OSBuilder](http://www.manelrodero.com/blog/notas/imagenes-de-windows-10-siempre-actualizadas-con-osbuilder.html)
+* [Customize Windows 10 Installations: Part 1 – Using OSBuilder](http://supportishere.com/customize-windows-10-installations-part-1-using-osbuilder/)
+* [Trabajando con OSBuilder](http://blogs.itpro.es/octaviordz/2018/08/31/trabajando-con-osbuilder/)
+* [Update-OneDriveSetup](https://www.osdeploy.com/osbuilder/docs/functions/osbuild/new-osbuildtask-external-content/powershell-scripts/update-onedrivesetup)
+* [Offline Servicing vs Reference Image](https://www.osdeploy.com/blog/2019-02/offline-servicing-vs-reference-image)
+* [OSBuild Registry](https://www.osdeploy.com/osbuilder/docs/guides/registry)
+* [OSBuild Templates](https://www.osdeploy.com/osbuilder/docs/guides/templates)
