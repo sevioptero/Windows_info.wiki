@@ -20,9 +20,10 @@ OSDBuilder -Update
 * [Update to latest version](https://www.osdeploy.com/osdbuilder/docs/basics/installation#update-to-latest-version)
 
 # Establecer ubicación de carpetas
-Podemos establecer la ubicación en la que se almacenarán todos los directorios y archivos generados por OSBuilder.
+Podemos establecer la ubicación en la que se almacenarán todos los directorios y archivos generados por OSBuilder.   
+Con el parámetro `-CreatePaths` se crearán tambien los directorios.
 ```powershell
-Get-OSDBuilder -SetPath C:\OSD
+Get-OSDBuilder -SetPath E:\OSBuilder -CreatePaths
 ```
 **Referencia:**
 * [Get-OSDBuilder -SetPath C:\OSD](https://www.osdeploy.com/osdbuilder/docs/basics/get-started#get-osdbuilder-setpath-c-osd)
