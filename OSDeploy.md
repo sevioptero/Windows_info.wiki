@@ -1,29 +1,27 @@
 # Instalación
 ```powershell
-Install-Module -Name OSBuilder -Force
-Import-Module -Name OSBuilder -Force
+Install-Module -Name OSDBuilder -Force
+Import-Module -Name OSDBuilder -Force
 ```
 Nota: Antes de poder ejecutar el módulo deberemos habilitar la ejecución de scripts.
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
 **Referencia:**
-* [Installation](https://www.osdeploy.com/osbuilder/docs/basics/installation)
+* [Installation](https://www.osdeploy.com/osdbuilder/docs/basics/installation)
 
 # Actualización
-Si ya lo tenemos instalado, para actualizar a la última versión del módulo, desinstalamos y volvemos a instalarlo:
+Si ya lo tenemos instalado, para actualizar a la última versión del módulo:
 ```powershell
-Uninstall-Module -Name OSBuilder -AllVersions -Force
-Install-Module -Name OSBuilder -Force
-Import-Module -Name OSBuilder -Force
+OSDBuilder -Update
 ```
 **Referencia:**
-* [Installation](https://www.osdeploy.com/osbuilder/docs/basics/installation#update-existing-version)
+* [Installation](https://www.osdeploy.com/osdbuilder/docs/basics/installation#update-to-latest-version)
 
-# Creación de carpetas
-Podemos establecer la ubicación en la que se almacenarán todos los direcotiors y archivos generados por OSBuilder.
+# Establecer ubicación de carpetas
+Podemos establecer la ubicación en la que se almacenarán todos los directorios y archivos generados por OSBuilder.
 ```powershell
-Get-OSBuilder -CreatePaths -SetPath C:\OSBuilder
+Get-OSDBuilder -SetPath C:\OSD
 ```
 **Referencia:**
 * [Get-OSBuilder](https://www.osdeploy.com/osbuilder/docs/basics/get-started#get-osbuilder)
