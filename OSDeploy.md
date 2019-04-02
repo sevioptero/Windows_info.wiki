@@ -3,7 +3,8 @@
 Install-Module -Name OSDBuilder -Force
 Import-Module -Name OSDBuilder -Force
 ```
-Nota: Antes de poder ejecutar el módulo deberemos habilitar la ejecución de scripts.
+Nota:   
+Antes de poder ejecutar el módulo deberemos habilitar la ejecución de scripts.
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
