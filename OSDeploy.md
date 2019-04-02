@@ -17,7 +17,7 @@ Si ya lo tenemos instalado, para actualizar a la última versión del módulo:
 OSDBuilder -Update
 ```
 **Referencia:**
-* [Installation](https://www.osdeploy.com/osdbuilder/docs/basics/installation#update-to-latest-version)
+* [Update to latest version](https://www.osdeploy.com/osdbuilder/docs/basics/installation#update-to-latest-version)
 
 # Establecer ubicación de carpetas
 Podemos establecer la ubicación en la que se almacenarán todos los directorios y archivos generados por OSBuilder.
