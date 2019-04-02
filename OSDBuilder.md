@@ -10,6 +10,7 @@ Antes de poder ejecutar el módulo deberemos habilitar la ejecución de scripts.
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
+Después de instalarlo debemos cerrar PowerShell e iniciarlo de nuevo para que no dé errores.
 **Referencia:**
 
 * [Installation](https://www.osdeploy.com/osdbuilder/docs/basics/installation)
@@ -25,6 +26,7 @@ Si ya lo tenemos instalado, para actualizar a la última versión el módulo y l
 ```powershell
 OSDBuilder -Update
 ```
+Después de una actualización debemos cerrar PowerShell e iniciarlo de nuevo para que no dé errores.
 **Referencia:**
 * [Update to latest version](https://www.osdeploy.com/osdbuilder/docs/basics/installation#update-to-latest-version)
 * [OSDBuilder -Update](https://www.osdeploy.com/osdbuilder/docs/basics/update-osdbuilder#osdbuilder-update)
