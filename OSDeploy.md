@@ -25,7 +25,7 @@ Podemos establecer la ubicación en la que se almacenarán todos los directorios
 Get-OSDBuilder -SetPath C:\OSD
 ```
 **Referencia:**
-* [Get-OSBuilder](https://www.osdeploy.com/osbuilder/docs/basics/get-started#get-osbuilder)
+* [Get-OSDBuilder -SetPath C:\OSD](https://www.osdeploy.com/osdbuilder/docs/basics/get-started#get-osdbuilder-setpath-c-osd)
 
 # Comprobación
 Una vez instalado, para comprobar el estado (si hay nuevas versiones del módulo o de los catálogos).
