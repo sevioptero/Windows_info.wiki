@@ -86,6 +86,7 @@ Get-DownOSDBuilder -ContentDownload "OneDriveSetup Production"
 ```
 **Referencia:**
 * [OneDrive](https://www.osdeploy.com/osdbuilder/docs/basics/content/onedrive)
+* [Notas de la versión de OneDrive](https://support.office.com/es-es/article/notas-de-la-versión-de-onedrive-845dcf18-f921-435e-bf28-4e24b95e5fc0)
 
 ## Actualizar un OSMedia
 
