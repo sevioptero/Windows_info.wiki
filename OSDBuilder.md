@@ -80,6 +80,13 @@ Update-OSMedia -Download
 * [Automatic Download](https://www.osdeploy.com/osdbuilder/docs/basics/windows-updates/automatic-download)
 * [Update-OSMedia](https://www.osdeploy.com/osdbuilder/docs/basics/update-osmedia)
 
+## Añadir versión actualizada de OneDrive
+```powershell
+Get-DownOSDBuilder -ContentDownload "OneDriveSetup Production"
+```
+**Referencia:**
+* [OneDrive](https://www.osdeploy.com/osdbuilder/docs/basics/content/onedrive)
+
 ## Actualizar un OSMedia
 
 Cuando tenemos las actualizaciones descargadas podemos aplicarlas al OSMedia.
