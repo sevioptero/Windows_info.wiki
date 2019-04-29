@@ -4,7 +4,7 @@ Contenido:
 * [Desinstalar una aplicación conociendo su ProductCode](#desinstalar-una-aplicación-conociendo-su-productcode)
 * [Obtener la ruta del msi de instalación de una aplicación](#obtener-la-ruta-del-msi-de-instalación-de-una-aplicación)
 * [MSIX](#msix)
-* [Enlaces](@enlaces)
+* [Enlaces](#enlaces)
 
 
 ***
