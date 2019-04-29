@@ -1,0 +1,44 @@
+Contenido:
+* [Instalación de Windows Subsystem for Linux en Windows](#instalación-de-windows-subsystem-for-linux-en-windows)
+* [Notas](#notas)
+* [Cómo abrir archivos del filesystem Linux desde Windows](#cómo-abrir-archivos-del-filesystem-linux-desde-windows)
+* [How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10](#how-to-reset-user-password-in-windows-subsystem-for-linux-wsl-distro-in-windows-10)
+* [Referencia](#referencia)
+
+***
+
+
+# Instalación de Windows Subsystem for Linux en Windows
+1. En **Programas y características**, **Activar y desactivar características de Windows** activamos el **Subsistema de Windows para Linux**. Reiniciamos.
+1. Entramos en la **Microsoft Store**, buscamos **Ubuntu** (u otra distribución de las disponibles), le damos a **Instalar**.
+1. Cuando termine le damos a **Iniciar** y finalizará la instalación. La primera vez que abramos Ubuntu nos pedirá un usuario y contraseña.
+
+# Notas
+## Ubicación de los perfiles de usuario:
+```
+/mnt/c/Users/Username/
+```
+## La configuración del usuario de Ubuntu se almacena en:
+79rhkp1fndgsc puede variar de una versión a otra.
+```
+C:\Users\Username\AppData\Local\Packages\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\LocalState\rootfs\home\Username
+```
+
+# Cómo abrir archivos del filesystem Linux desde Windows
+Desde la consola Linux, ejecutamos:
+```bash
+explorer.exe .
+```
+
+# How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10
+* [How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10](https://www.tenforums.com/tutorials/127712-reset-password-windows-subsystem-linux-distro-windows-10-a.html)
+
+# Referencia
+## Microsoft Docs
+* [Windows Subsystem for Linux Documentation](https://docs.microsoft.com/es-es/windows/wsl/about)
+* [Release notes](https://docs.microsoft.com/es-es/windows/wsl/release-notes)
+
+## blogs msdn microsoft-com
+* [Automatically Configuring WSL](https://blogs.msdn.microsoft.com/commandline/2018/02/07/automatically-configuring-wsl/)
+* [What’s new for WSL in Windows 10 version 1903?](https://blogs.msdn.microsoft.com/commandline/2019/02/15/whats-new-for-wsl-in-windows-10-version-1903/)
+* [Do not change Linux files using Windows apps and tools](https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/)
