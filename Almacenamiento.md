@@ -1,9 +1,10 @@
-Contenido:
-* [Referencia](#referencia)
+# TRIM y SSD
+* [Windows: TRIM, SSD](https://www.sysadmit.com/2019/03/windows-trim-ssd.html)
 
-***
-
-## Referencia
-### Microsoft MSDN:
-* [Particiones de disco duro basadas en UEFI o GPT](https://msdn.microsoft.com/es-es/library/windows/hardware/dn898510(v=vs.85).aspx)
+# Referencia
+## Microsoft MSDN:
+* [Hard drives and partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/hard-drives-and-partitions).
+* [BIOS/MBR-based hard drive partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/configure-biosmbr-based-hard-drive-partitions).
+* [Particiones de disco duro basadas en UEFI o GPT](https://msdn.microsoft.com/es-es/library/windows/hardware/dn898510(v=vs.85).aspx).
+* [UEFI/GPT-based hard drive partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/configure-uefigpt-based-hard-drive-partitions).
 * [Sample: Configure UEFI/GPT-Based Hard Drive Partitions by Using Windows PE and DiskPart](https://docs.microsoft.com/es-es/previous-versions/windows/it-pro/windows-8.1-and-8/hh825686(v=win.10))
