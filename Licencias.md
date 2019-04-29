@@ -1,6 +1,6 @@
 Contenido:
 * [Obtener el Product Key de Windows](#obtener-el-product-key-de-windows)
-* [Obtener el nombre del servidor KMS (descubierto por dns)(#obtener-el-nombre-del-servidor-kms-descubierto-por-dns)
+* [Obtener el nombre del servidor KMS (descubierto por dns)](#obtener-el-nombre-del-servidor-kms-descubierto-por-dns)
 * [Referencia](#referencia)
 
 ***
