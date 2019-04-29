@@ -16,7 +16,7 @@ Contenido
 
 ## Creación de un Windows PE
 1. Descargar e instalar el **Windows Assessment and Deployment Kit (ADK)** para Windows 10. 
-	* Descarga: https://developer.microsoft.com/es-es/windows/hardware/windows-assessment-deployment-kit 
+	* Descarga: [Download and install the Windows ADK](https://docs.microsoft.com/es-es/windows-hardware/get-started/adk-install) 
 2. Se necesita seleccionar las siguientes opciones: 
 	* Entorno de preinstalación de Windows (Windows PE).
 	* Herramientas de implementación.
