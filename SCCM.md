@@ -1,0 +1,12 @@
+Contenido:
+* [Enlaces](#enlaces)
+
+***
+
+
+# Enlaces
+* [Client Center for Configuration Manager](https://github.com/rzander/sccmclictr)
+* [How can I install System Center Configuration Manager (Current Branch) version 1902 on Windows Server 2019 with SQL Server 2017](https://www.windows-noob.com/forums/topic/16614-how-can-i-install-system-center-configuration-manager-current-branch-version-1902-on-windows-server-2019-with-sql-server-2017-part-1/)
+* [SCCM OSD Task Sequence Steps by Step Ultimate Guide](https://www.anoopcnair.com/sccm-osd-task-sequence-ultimate-guide/)
+
+
