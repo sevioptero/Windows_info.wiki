@@ -1,5 +1,6 @@
 Contenido:
 * [Dynamics Update](#dynamics-update)
+* [Enlaces](#enlaces)
 * [Recursos](#recursos)
 
 ***
@@ -18,7 +19,11 @@ Sustituiremos `True` por `False` para deshabilitarla.
      <Enable>True</Enable>
 </DynamicUpdate>
 ```
-
+# Enlaces
+* [Solución de problemas de Windows Update](https://docs.microsoft.com/es-es/windows/deployment/update/windows-update-troubleshooting)
+* [Códigos de error de Windows Update por componente](https://docs.microsoft.com/es-es/windows/deployment/update/windows-update-error-reference)
+* [Mitigación y errores comunes de Windows Update](https://docs.microsoft.com/es-es/windows/deployment/update/windows-update-errors)
+* [Historial de actualizaciones de Windows 10](https://support.microsoft.com/es-es/help/4464619/windows-10-update-history)
 
 # Recursos
 ## Microsoft Docs
