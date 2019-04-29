@@ -1,6 +1,9 @@
 Contenido:
-
-[[_TOC_]]
+* [Crear un pendrive para instalar Windows desde él](#crear-un-pendrive-para-instalar-windows-desde-él)
+* [Reducir el tamaño de una partición/volumen](#reducir-el-tamaño-de-una-particiónvolumen)
+* [Aumentar el tamaño de una partición/volumen](#aumentar-el-tamaño-de-una-particiónvolumen)
+* [Convertir un disco duro MBR a GPT](#convertir-un-disco-duro-mbr-a-gpt)
+* [Referencia](#referencia)
 
 ***
 
