@@ -1,9 +1,31 @@
-* [Microsoft Security Compliance Toolkit 1.0](https://www.microsoft.com/en-us/download/details.aspx?id=55319).
+
 * [Administrative Templates (.admx) for Windows 10 Fall Creators Update (1709)](https://www.microsoft.com/es-es/download/details.aspx?id=56121).
 * [Windows Assessment and Deployment Kit (Windows ADK)](https://developer.microsoft.com/es-es/windows/hardware/windows-assessment-deployment-kit).
 * [Identificadores de seguridad conocidos en los sistemas operativos Windows](https://support.microsoft.com/es-es/help/243330/well-known-security-identifiers-in-windows-operating-systems).
-* [Administrar y actualizar Windows10](https://docs.microsoft.com/es-es/windows/deployment/)
+* [Administrar y actualizar Windows 10](https://docs.microsoft.com/es-es/windows/deployment/)
 * [Configurar un servidor PXE para cargar Windows PE](https://docs.microsoft.com/es-es/windows/deployment/configure-a-pxe-server-to-load-windows-pe)
 * [Windows Recovery Environment (Windows RE)](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference)
 * [Windows Commands](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands)
+* [Unattended Windows Setup Reference](https://docs.microsoft.com/es-es/windows-hardware/customize/desktop/unattend/)
+
+# KMS
+* [Claves de configuración de cliente KMS](https://docs.microsoft.com/es-es/windows-server/get-started/kmsclientkeys)
+* [KMS Emulator (vlmcsd)](https://github.com/Wind4/vlmcsd/)
+* [vlmcsd](https://hub.docker.com/r/mikolatero/vlmcsd/)
+* [CHEF-KOCH/kmskeys10.txt](https://gist.github.com/CHEF-KOCH/1273041f0eafd20f2219)
+* [How to Change Office Product Key From MAK to KMS](https://theitbros.com/how-to-change-office-product-key-from-mak-to-kms/)
 * [Activación de la suscripción de Windows 10](https://docs.microsoft.com/es-es/windows/deployment/windows-10-enterprise-subscription-activation)
+
+# Microsoft Store
+* [Reinstalar la Tienda de Windows en Windows 10](https://www.youtube.com/watch?v=FG6gsCTtNMk)
+
+# Perfiles de usuario
+* [How to automatically configure your default profile in Windows 10](https://www.joseespitia.com/2017/11/22/how-to-automatically-configure-your-default-profile/)
+* [Windows 10 – How to configure file associations for IT Pros](https://blogs.technet.microsoft.com/windowsinternals/2017/10/25/windows-10-how-to-configure-file-associations-for-it-pros/)
+
+# Security
+* [Latest Servicing Stack Updates](https://portal.msrc.microsoft.com/en-us/security-guidance/advisory/ADV990001)
+* [Microsoft Security Compliance Toolkit 1.0](https://www.microsoft.com/en-us/download/details.aspx?id=55319)
+* [Security baseline (DRAFT) for Windows 10 v1809 and Windows Server 2019](https://www.tenforums.com/windows-10-news/118962-security-baseline-draft-windows-10-v1809-windows-server-2019-a.html)
+* [Using Credential Manager in PowerShell](https://bitsofwater.com/2018/02/16/using-credential-manager-in-powershell/)
+* [Security baseline (DRAFT) for Windows 10 v1903 and Windows Server v1903](https://blogs.technet.microsoft.com/secguide/2019/04/24/security-baseline-draft-for-windows-10-v1903-and-windows-server-v1903/)
