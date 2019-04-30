@@ -2,8 +2,14 @@
 # .NET Framework
 * [Download .NET Framework](https://dotnet.microsoft.com/download/dotnet-framework)
 
+# Microsoft Baseline Security Analyzer
+* [Microsoft Baseline Security Analyzer](https://www.microsoft.com/en-us/download/details.aspx?id=19892)
+
 # Microsoft Silverlight
 * [Microsoft Silverlight](https://www.microsoft.com/silverlight/)
+
+# Remote Desktop Connection Manager
+* [Remote Desktop Connection Manager](https://www.microsoft.com/en-us/download/details.aspx?id=44989)
 
 # Visual Studio C++ Redistributable
 * [Descargas más recientes compatibles de Visual C++](https://support.microsoft.com/es-es/help/2977003/the-latest-supported-visual-c-downloads)
