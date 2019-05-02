@@ -29,3 +29,8 @@
 * [Security baseline (DRAFT) for Windows 10 v1809 and Windows Server 2019](https://www.tenforums.com/windows-10-news/118962-security-baseline-draft-windows-10-v1809-windows-server-2019-a.html)
 * [Using Credential Manager in PowerShell](https://bitsofwater.com/2018/02/16/using-credential-manager-in-powershell/)
 * [Security baseline (DRAFT) for Windows 10 v1903 and Windows Server v1903](https://blogs.technet.microsoft.com/secguide/2019/04/24/security-baseline-draft-for-windows-10-v1903-and-windows-server-v1903/)
+
+# Varios
+* [Información de versión de Windows 10](https://docs.microsoft.com/es-es/windows/release-information/)
+* [Hoja de datos del ciclo de vida de Windows](https://support.microsoft.com/es-es/help/13853/windows-lifecycle-fact-sheet)
+* [Windows 10 message center](https://docs.microsoft.com/es-es/windows/release-information/windows-message-center)
