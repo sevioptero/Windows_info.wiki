@@ -180,3 +180,4 @@ New-OSBMediaISO
 * [Offline Servicing vs Reference Image](https://www.osdeploy.com/blog/2019-02/offline-servicing-vs-reference-image)
 * [OSBuild Registry](https://www.osdeploy.com/osbuilder/docs/guides/registry)
 * [OSBuild Templates](https://www.osdeploy.com/osbuilder/docs/guides/templates)
+* [Quick Start Guide Windows 10 WaaS Servicing Updates via OSDBuilder](https://www.moderndeployment.com/quick-start-guide-windows-10-waas-servicing-updates-via-osdbuilder/)
