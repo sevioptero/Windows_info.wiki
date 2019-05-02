@@ -17,3 +17,4 @@ Contenido:
 # Enlaces
 
 * [Adding drivers using PnPutil](https://www.altrhomb.us/2019/04/24/quick-tip-adding-drivers-using-pnputil/)
+* [Apply Firmware and Driver Updates Using HP Image Assistant](https://ryandengstrom.com/2019/04/30/apply-firmware-and-driver-updates-using-hp-image-assistant/)
