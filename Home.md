@@ -34,3 +34,6 @@
 * [Información de versión de Windows 10](https://docs.microsoft.com/es-es/windows/release-information/)
 * [Hoja de datos del ciclo de vida de Windows](https://support.microsoft.com/es-es/help/13853/windows-lifecycle-fact-sheet)
 * [Windows 10 message center](https://docs.microsoft.com/es-es/windows/release-information/windows-message-center)
+
+# Lab Kit
+* [Kit de laboratorio de dispositivo con tecnología de Microsoft 365](https://www.microsoft.com/es-es/itpro/m365-powered-device-lab-kit)
