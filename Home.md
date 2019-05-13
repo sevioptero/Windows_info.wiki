@@ -15,6 +15,8 @@
 * [CHEF-KOCH/kmskeys10.txt](https://gist.github.com/CHEF-KOCH/1273041f0eafd20f2219)
 * [How to Change Office Product Key From MAK to KMS](https://theitbros.com/how-to-change-office-product-key-from-mak-to-kms/)
 * [Activación de la suscripción de Windows 10](https://docs.microsoft.com/es-es/windows/deployment/windows-10-enterprise-subscription-activation)
+* [Microsoft 365 licensing diagrams](https://github.com/AaronDinnage/Licensing)
+* [Unpacking Microsoft 365](https://www.linkedin.com/pulse/unpacking-microsoft-365-aaron-dinnage/)
 
 # Microsoft Store
 * [Reinstalar la Tienda de Windows en Windows 10](https://www.youtube.com/watch?v=FG6gsCTtNMk)
