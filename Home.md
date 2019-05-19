@@ -38,4 +38,4 @@
 * [Microsoft Learn](https://docs.microsoft.com/es-es/learn/)
 * [Microsoft Hands-on Labs](https://www.microsoft.com/handsonlabs/)
 * [Kit de laboratorio de dispositivo con tecnología de Microsoft 365](https://www.microsoft.com/es-es/itpro/m365-powered-device-lab-kit)
-
+* [Azure for Education](https://azure.microsoft.com/es-es/education/)
