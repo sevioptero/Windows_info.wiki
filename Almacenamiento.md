@@ -12,3 +12,6 @@
 ## Mike Terrill
 * [USB Flash Drives, UEFI and large WIMs](https://miketerrill.net/2016/10/16/usb-flash-drives-uefi-and-large-wims/)
 * [Create multiple partitions on ANY USB Flash Drive](https://miketerrill.net/2016/11/21/create-multiple-partitions-on-any-usb-flash-drive/)
+
+## Operating System Deployment Couture
+* [MDT : Solving the 4 GB file limitation of UEFI and USB Flash drives for good](http://www.osd-couture.com/2019/05/mdt-solving-4-gb-file-limitation-on.html)
