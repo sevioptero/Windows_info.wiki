@@ -56,6 +56,7 @@ Dism /Online /Import-DefaultAppAssociations:D:\AppAssoc.xml
 
 ## Win10-guru
 * [Windows FFU image – Faster capture & deployment](https://win10.guru/windows-ffu-image-faster-capture-deployment/)
+* [USB install media with WIM file larger than 4GB](https://win10.guru/usb-install-media-with-larger-than-4gb-wim-file/)
 
 ## TenForums
 * [DISM - Create Bootable ISO with Multiple Windows 10 Images](https://www.tenforums.com/tutorials/133098-dism-create-bootable-iso-multiple-windows-10-images.html)
