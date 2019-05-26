@@ -87,10 +87,13 @@ bcdedit /set {NewGUID} path \windows\system32\winload.exe
 bcdedit /set {NewGUID} osdevice ramdisk=[c:]\sources\boot.wim,{ramdiskoptions}
 bcdedit /set {NewGUID} systemroot \windows
 ```
-## Referencia
-### Microsoft Docs:
+# Referencia
+## Microsoft Docs:
 * [Tools for Changing Boot Options for Driver Testing and Debugging](https://docs.microsoft.com/es-es/windows-hardware/drivers/devtest/boot-options-for-driver-testing-and-debugging)
 * [Editing Boot Options](https://docs.microsoft.com/es-es/windows-hardware/drivers/devtest/editing-boot-options)
-### Microsoft MSDN:
+
+## Microsoft MSDN:
 * [BCDEdit Options Reference](https://msdn.microsoft.com/library/windows/hardware/ff542205)
 
+## Win10-guru
+* [Make Windows Boot menu work for you](https://win10.guru/make-windows-boot-menu-work-for-you/)
