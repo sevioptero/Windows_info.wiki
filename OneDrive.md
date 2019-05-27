@@ -1,5 +1,66 @@
 # Configurar las cuentas de usuario silenciosamente en OneDrive
-El TenantID debe sustituirse por el de la organzación
+## Desde PowerShell
+El TenantID debe sustituirse por el de la organización
+```powershell
+#
+# AutoConfiguracion de OneDrive para la Empresa
+#
+# Fecha: 27/05/2019
+# Version: 0.1
+#
+
+
+# TenantID 
+$TenantID = "1111-2222-3333-4444"
+
+# Habilitar inicio de sesion silencioso en OneDrive para la Empresa
+Write-Host "Habilitar inicio de sesion silencioso en OneDrive para la Empresa" -ForegroundColor Green
+$rutaRegistro = "HKLM:\SOFTWARE\Policies\Microsoft\OneDrive"
+$Name = "SilentAccountConfig"
+$Value = 1
+if (!(Test-Path $rutaRegistro)) {
+    New-Item -Path $rutaRegistro -Force | Out-Null
+    New-ItemProperty -Path $rutaRegistro -Name $Name -Value $Value -PropertyType DWORD -Force | Out-Null
+}
+else {
+    New-ItemProperty -Path $rutaRegistro -Name $Name -Value $Value -PropertyType DWORD -Force | Out-Null
+}
+
+# Habilitar Mover las carpetas conocidas de Windows a OneDrive
+Write-Host "Habilitar Mover las carpetas conocidas de Windows a OneDrive" -ForegroundColor Green
+$rutaRegistro = "HKLM:\SOFTWARE\Policies\Microsoft\OneDrive"
+$Name = "KFMSilentOptIn"
+$Name2 = "KFMSilentOptInWithNotification"
+$Value2 = 1  # 1 avisa de la redireccion, 0 no avisa
+
+if (!(Test-Path $rutaRegistro)) {
+    New-Item -Path $rutaRegistro -Force | Out-Null
+    New-ItemProperty -Path $rutaRegistro -Name $Name -Value $TenantID -PropertyType STRING -Force | Out-Null
+    New-ItemProperty -Path $rutaRegistro -Name $Name2 -Value $Value2 -PropertyType DWORD -Force | Out-Null
+}
+else {
+    New-ItemProperty -Path $rutaRegistro -Name $Name -Value $TenantID -PropertyType STRING -Force | Out-Null
+    New-ItemProperty -Path $rutaRegistro -Name $Name2 -Value $Value2 -PropertyType DWORD -Force | Out-Null
+}
+
+# Habilitar la sincronizacion bajo demanda
+Write-Host "Habilitar la sincronizacion bajo demanda" -ForegroundColor Green
+$rutaRegistro = "HKLM:\SOFTWARE\Policies\Microsoft\OneDrive"
+$Name = "FilesOnDemandEnabled"
+$Value = 1
+if (!(Test-Path $rutaRegistro)) {
+    New-Item -Path $rutaRegistro -Force | Out-Null
+    New-ItemProperty -Path $rutaRegistro -Name $Name -Value $Value -PropertyType DWORD -Force | Out-Null
+}
+else {
+    New-ItemProperty -Path $rutaRegistro -Name $Name -Value $Value -PropertyType DWORD -Force | Out-Null
+}
+
+
+```
+
+## Desde el Símbolo de sistema
+El TenantID debe sustituirse por el de la organización
 ```dosbatch
 @echo off
 :: TenantID 
