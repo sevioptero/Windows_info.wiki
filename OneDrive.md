@@ -86,3 +86,4 @@ echo Habilitar la sincronizacion bajo demanda
 * [Iniciar la sesión de los usuarios en modo silencioso en el cliente de sincronización de OneDrive con sus credenciales de Windows](https://docs.microsoft.com/es-es/onedrive/use-group-policy#silently-sign-in-users-to-the-onedrive-sync-client-with-their-windows-credentials)
 * [Mover en modo silencioso carpetas conocidas de Windows a OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy#silently-move-windows-known-folders-to-onedrive)
 * [Buscar el identificador de inquilino de Office 365](https://docs.microsoft.com/es-es/onedrive/find-your-office-365-tenant-id)
+* [Listado de directiva configurables en OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy#list-of-policies)
