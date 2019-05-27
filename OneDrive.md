@@ -69,6 +69,13 @@ else {
 ## Desde el Símbolo de sistema
 El TenantID debe sustituirse por el de la organización
 ```dosbatch
+::
+:: AutoConfiguracion de OneDrive para la Empresa
+::
+:: Fecha: 27/05/2019
+:: Version: 0.1
+::
+
 @echo off
 :: TenantID 
 set TenantID=1111-2222-3333-4444
