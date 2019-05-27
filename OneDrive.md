@@ -1,4 +1,5 @@
 # Configurar las cuentas de usuario silenciosamente en OneDrive
+El TenantID debe sustituirse por el de la organzación
 ```dosbatch
 @echo off
 :: TenantID 
