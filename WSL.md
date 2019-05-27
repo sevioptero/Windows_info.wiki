@@ -42,3 +42,6 @@ explorer.exe .
 * [Automatically Configuring WSL](https://blogs.msdn.microsoft.com/commandline/2018/02/07/automatically-configuring-wsl/)
 * [What’s new for WSL in Windows 10 version 1903?](https://blogs.msdn.microsoft.com/commandline/2019/02/15/whats-new-for-wsl-in-windows-10-version-1903/)
 * [Do not change Linux files using Windows apps and tools](https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/)
+
+## Windows7bugs
+* [Windows Subsystem for Linux | Backup & restore](https://windows7bugs.wordpress.com/2019/05/13/windows-subsystem-for-linux-backup-restore/)
