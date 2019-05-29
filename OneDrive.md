@@ -12,8 +12,8 @@ El TenantID debe sustituirse por el de la organización
 #
 # AutoConfiguracion de OneDrive para la Empresa
 #
-# Fecha: 27/05/2019
-# Version: 0.1
+# Fecha: 29/05/2019
+# Version: 0.2
 #
 
 
@@ -21,7 +21,7 @@ El TenantID debe sustituirse por el de la organización
 $TenantID = "1111-2222-3333-4444"
 
 # Habilitar inicio de sesion silencioso en OneDrive para la Empresa
-Write-Host "Habilitar inicio de sesion silencioso en OneDrive para la Empresa" -ForegroundColor Green
+Write-Host "[$env:COMPUTERNAME] Habilitar inicio de sesion silencioso en OneDrive para la Empresa" -ForegroundColor Green
 $rutaRegistro = "HKLM:\SOFTWARE\Policies\Microsoft\OneDrive"
 $Name = "SilentAccountConfig"
 $Value = 1
@@ -34,7 +34,7 @@ else {
 }
 
 # Habilitar Mover las carpetas conocidas de Windows a OneDrive
-Write-Host "Habilitar Mover las carpetas conocidas de Windows a OneDrive" -ForegroundColor Green
+Write-Host "[$env:COMPUTERNAME] Habilitar Mover las carpetas conocidas de Windows a OneDrive" -ForegroundColor Green
 $rutaRegistro = "HKLM:\SOFTWARE\Policies\Microsoft\OneDrive"
 $Name = "KFMSilentOptIn"
 $Name2 = "KFMSilentOptInWithNotification"
@@ -51,7 +51,7 @@ else {
 }
 
 # Habilitar la sincronizacion bajo demanda
-Write-Host "Habilitar la sincronizacion bajo demanda" -ForegroundColor Green
+Write-Host "[$env:COMPUTERNAME] Habilitar la sincronizacion bajo demanda" -ForegroundColor Green
 $rutaRegistro = "HKLM:\SOFTWARE\Policies\Microsoft\OneDrive"
 $Name = "FilesOnDemandEnabled"
 $Value = 1
@@ -62,8 +62,6 @@ if (!(Test-Path $rutaRegistro)) {
 else {
     New-ItemProperty -Path $rutaRegistro -Name $Name -Value $Value -PropertyType DWORD -Force | Out-Null
 }
-
-
 ```
 
 ## Desde el Símbolo de sistema
