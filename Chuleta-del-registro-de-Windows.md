@@ -1,6 +1,7 @@
 Contenido:
 
 * [Sobre el registro de Windows](#sobre-el-registro-de-windows)
+* [Ubicación de los hives](#ubicación-de-los-hives)
 * [Listar los valores dentro de una clave del registro](#listar-los-valores-dentro-de-una-clave-del-registro)
 * [Listar un valor concreto dentro de una clave del registro](#listar-un-valor-concreto-dentro-de-una-clave-del-registro)
 * [Buscar el valor de una clave en la raíz HKLM](#buscar-el-valor-de-clave-dontdisplaylastusername-en-la-raíz-hklm)
@@ -19,32 +20,45 @@ Contenido:
 # Sobre el registro de Windows
 Las posibles claves raíz son:
 
-| Abreviatura | Clave |
-| ----------- | ----- |
-| HKLM | HKEY_LOCAL_MACHINE | 
-| HKCU | HKEY_CURRENT_USER |
-| HKCR | HKEY_CLASSES_ROOT |
-| HKU  | HKEY_USERS |
-| HKCC | HKEY_CURRENT_CONFIG |
-|  | HKEY_PERFORMANCE_DATA |
-|  | HKEY_DYN_DATA |
+| Abreviatura | Clave                 |
+| ----------- | --------------------- |
+| HKLM        | HKEY_LOCAL_MACHINE    |
+| HKCU        | HKEY_CURRENT_USER     |
+| HKCR        | HKEY_CLASSES_ROOT     |
+| HKU         | HKEY_USERS            |
+| HKCC        | HKEY_CURRENT_CONFIG   |
+|             | HKEY_PERFORMANCE_DATA |
+|             | HKEY_DYN_DATA         |
 
 Los tipos de dato más comunes son:
 
-| Tipo | Descripción |
-| ---- | ----------- |
-| REG_SZ | Valor de cadena |
-| REG_MULTI_SZ | Valor de cadena múltiple |
-| REG_EXPAND_SZ | Valor de cadena "expandible" |
-| REG_DWORD |  Número entero no negativo de 32 bits |
-| REG_QWORD | Número entero de 64 bits |
-| REG_BINARY | Dato binario |
-| REG_NONE | Datos sin ningún tipo |
+| Tipo          | Descripción                          |
+| ------------- | ------------------------------------ |
+| REG_SZ        | Valor de cadena                      |
+| REG_MULTI_SZ  | Valor de cadena múltiple             |
+| REG_EXPAND_SZ | Valor de cadena "expandible"         |
+| REG_DWORD     | Número entero no negativo de 32 bits |
+| REG_QWORD     | Número entero de 64 bits             |
+| REG_BINARY    | Dato binario                         |
+| REG_NONE      | Datos sin ningún tipo                |
 
  Si se omite, se asume que el tipo es REG_SZ.
 
+# Ubicación de los hives
+
+| Registry hive               | Archivo                             |
+| --------------------------- | ----------------------------------- |
+| HKEY_CURRENT_CONFIG         | C:\Windows\System32\config\SYSTEM   |
+| HKEY_CURRENT_USER           | %USERPROFILE%\NTUSER.DAT            |
+| HKEY_LOCAL_MACHINE\SAM      | C:\Windows\System32\config\SAM      |
+| HKEY_LOCAL_MACHINE\Security | C:\Windows\System32\config\SECURITY |
+| HKEY_LOCAL_MACHINE\Software | C:\Windows\System32\config\SOFTWARE |
+| HKEY_LOCAL_MACHINE\System   | C:\Windows\System32\config\SYSTEM   |
+| HKEY_USERS\.DEFAULT         | C:\Users\Default\NTUSER.DAT         |
+
 
 # Consulta del registro
+
 ## Listar los valores dentro de una clave del registro
 ```
 reg query HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
