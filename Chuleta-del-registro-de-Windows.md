@@ -95,6 +95,8 @@ reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f
 ```
 
 # Recursos
+## Microsoft Docs
+* [Registry Hives](https://docs.microsoft.com/es-es/windows/desktop/sysinfo/registry-hives)
 ## Wikipedia:
 * [Registro de Windows](https://es.wikipedia.org/wiki/Registro_de_Windows)
 ## www-fwhibbit-es:
