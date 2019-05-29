@@ -1,4 +1,5 @@
 Contenido:
+
 * [Sobre el registro de Windows](#sobre-el-registro-de-windows)
 * [Listar los valores dentro de una clave del registro](#listar-los-valores-dentro-de-una-clave-del-registro)
 * [Listar un valor concreto dentro de una clave del registro](#listar-un-valor-concreto-dentro-de-una-clave-del-registro)
@@ -12,6 +13,7 @@ Contenido:
 * [Eliminar un valor de una clave del registro](#eliminar-un-valor-de-una-clave-del-registro)
 * [Eliminar un valor de una clave del registro sin confirmación](#eliminar-un-valor-de-una-clave-del-registro-sin-confirmación)
 * [Recursos](#recursos)
+
 ***
 
 # Sobre el registro de Windows
@@ -91,10 +93,13 @@ reg DELETE HKLM\SOFTWARE\MiClave /v MiValor3
 ```
 reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f
 ```
-## Recursos
-### Wikipedia:
+
+# Recursos
+## Wikipedia:
 * [Registro de Windows](https://es.wikipedia.org/wiki/Registro_de_Windows)
-### www-fwhibbit-es:
+## www-fwhibbit-es:
 * [Registro de Windows. Uso de RegRipper](https://www.fwhibbit.es/registro-de-windows-prepara-la-cafetera)
-### www-sysadmit-com
+## www-sysadmit-com
 * [Windows: Editar registro offline](http://www.sysadmit.com/2018/03/windows-editar-registro-offline.html)
+## Jose Espitia
+* [How to automatically configure your default profile in Windows 10](https://www.joseespitia.com/2017/11/22/how-to-automatically-configure-your-default-profile/)
