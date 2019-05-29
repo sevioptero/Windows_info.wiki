@@ -1,6 +1,7 @@
 Contenido:
 
 * [Configurar las cuentas de usuario silenciosamente en OneDrive](#configurar-las-cuentas-de-usuario-silenciosamente-en-onedrive)
+* [Eliminar la configuración de OneDrive](#eliminar-la-configuración-de-onedrive)
 * [Referencia](#referencia)
 
 ***
@@ -90,6 +91,33 @@ echo Habilitar que avise de la redireccion automatica de carpetas
 
 echo Habilitar la sincronizacion bajo demanda
 %systemroot%\system32\reg add "HKLM\SOFTWARE\Policies\Microsoft\OneDrive" /V "FilesOnDemandEnabled" /T REG_DWORD /D 1 /F
+```
+
+# Eliminar la configuración de OneDrive
+```powershell
+#
+# Elimina la autoConfiguracion de OneDrive para la Empresa
+#
+# Fecha: 29/05/2019
+# Version: 0.1
+#
+
+$rutaRegistro = "HKLM:\SOFTWARE\Policies\Microsoft\OneDrive"
+
+if (Test-Path ($rutaRegistro)) {
+    Write-Host "[$env:COMPUTERNAME] Eliminando configuración silenciosa de OneDrive para la Empresa" -ForegroundColor Green
+    $Property = "SilentAccountConfig"
+    Remove-ItemProperty -Path "$rutaRegistro" -Name $Property
+    $Property = "KFMSilentOptIn"
+    Remove-ItemProperty -Path "$rutaRegistro" -Name $Property
+    $Property = "KFMSilentOptInWithNotification"
+    Remove-ItemProperty -Path "$rutaRegistro" -Name $Property
+    $Property = "FilesOnDemandEnabled"
+    Remove-ItemProperty -Path "$rutaRegistro" -Name $Property
+}
+else {
+    Write-Host "[$env:COMPUTERNAME] No existe configuración silenciosa de OneDrive para la Empresa" -ForegroundColor Red -BackgroundColor Black
+}
 ```
 
 # Referencia
