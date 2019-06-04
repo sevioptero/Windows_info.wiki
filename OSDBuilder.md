@@ -130,7 +130,7 @@ Para crear una tarea que elimine todas o varias aplicaciones Appx que vienen apr
 
 Las dos tareas anteriores se pueden hacer en un solo paso.
 ```powershell
-New-OSBuildTask -TaskName 'Habilitar NetFx3' -EnableNetFX3 -RemoveAppxProvisionedPackage
+New-OSBuildTask -TaskName 'Habilitar NetFx3' -EnableNetFX3 -RemoveAppx
 ```
 
 **Referencia:**
