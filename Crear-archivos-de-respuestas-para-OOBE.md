@@ -39,14 +39,16 @@ Lo instalamos con las opciones por defecto.
    
     | Configuración             | Valor |
     | ------------------------- | ----- |
-    | HideEULAPage              | true  |
-    | HideLocalAccountScreen    | true  |
-    | HideOEMRegistrationScreen | true  |
-    | HideOnlineAccountScreens  | true  |
-    | HideWirelessSetupInOOBE   | true  |
-    | ProtectYourPC             | 1     |
-    | UnattendEnableRetailDemo  | false |
-    | UnattendEnableRetailDemo  | false |
+    | [HideEULAPage](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-hideeulapage)              | true  |
+    | [HideLocalAccountScreen](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-hidelocalaccountscreen)    | true  |
+    | [HideOEMRegistrationScreen](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-hideoemregistrationscreen) | true  |
+    | [HideOnlineAccountScreens](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-hideonlineaccountscreens)  | true  |
+    | [HideWirelessSetupInOOBE](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-hidewirelesssetupinoobe)   | true  |
+    | [ProtectYourPC](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-protectyourpc)             | 1     |
+    | [NetworkLocation](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-networklocation)  | false |
+    | [UnattendEnableRetailDemo](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-unattendenableretaildemo)  | false |
+    | SkipMachineOOBE  | Deprecated |
+    | SkipUserOOBE  | Deprecated |
     
 3. Si el archivo de respuestas no es para una máquina virtual podemos eliminar VMModeOptimizations.
 
