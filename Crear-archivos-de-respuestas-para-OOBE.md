@@ -21,31 +21,42 @@ Lo instalamos con las opciones por defecto.
 ## Añadir configuración del idioma y la configuración regional de entrada para el sistema y el usuario
 
 1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-International-Core_** y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
+
 2. Escribimos los siguientes valores:
 
-    - InputLocale: 0c0a:0000040a
-    - SystemLocale: es-ES
-    - UILanguage: es-ES
-    - UILanguageFallback: es-ES
-    - UserLocale: es-ES
+    | Configuración      | Valor         |
+    | ------------------ | ------------- |
+    | InputLocale        | 0c0a:0000040a |
+    | SystemLocale       | es-ES         |
+    | UILanguage         | es-ES         |
+    | UILanguageFallback | es-ES         |
+    | UserLocale         | es-ES         |
+
 
 ## Añadir configuración para eliminar pantallas de OOBE
 1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo + para desplegar las opciones, seleccionamos **OOBE**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
+
 2. Escribimos los siguientes valores:
-    - HideEULAPage: true
-    - HideLocalAccountScreen: true
-    - HideOEMRegistrationScreen: true
-    - HideOnlineAccountScreens: true
-    - HideWirelessSetupInOOBE: true
-    - ProtectYourPC: 1
-    - UnattendEnableRetailDemo: false
-    - UnattendEnableRetailDemo: false
+   
+    | Configuración             | Valor |
+    | ------------------------- | ----- |
+    | HideEULAPage              | true  |
+    | HideLocalAccountScreen    | true  |
+    | HideOEMRegistrationScreen | true  |
+    | HideOnlineAccountScreens  | true  |
+    | HideWirelessSetupInOOBE   | true  |
+    | ProtectYourPC             | 1     |
+    | UnattendEnableRetailDemo  | false |
+    | UnattendEnableRetailDemo  | false |
+    
 3. Si el archivo de respuestas no es para una máquina virtual podemos eliminar VMModeOptimizations.
 
 ## Añadir configuración para establecer contraseña de la cuenta Administrador local
 1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, AdministratorPassword**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
 2. Escribimos los siguientes valores:
-    - Value: Password
+   | Configuración | Valor    |
+   | ------------- | -------- |
+   | Value         | Password |
 
 ## Añadir configuración para crear una cuenta de usuario administrador local
 
@@ -53,25 +64,34 @@ Lo instalamos con las opciones por defecto.
 
 2. En la sección **Archivo de respuesta** nos situamos sobre **LocalAccounts**, hacemos clic con el botón derecho del ratón y seleccionamos **Insertar nuevo LocalAccount**. Para cada cuenta que creemos debemos rellenar los valores:
 
-   - Description: AdminDER
-   - DisplayName: AdminDER
-   - Group: Administradores
-   - Name: AdminDER
+   | Configuración | Valor           |
+   | ------------- | --------------- |
+   | Description   | AdminDER        |
+   | DisplayName   | AdminDER        |
+   | Group         | Administradores |
+   | Name          | AdminDER        |
 
 3. Dentro de **LocalAccount**, en **Password**, escribimos la contraseña de la cuenta.
 
-   - Value: Password
+   | Configuración | Valor    |
+   | ------------- | -------- |
+   | Value         | Password |
 
 ## Añadir un grupo de usuarios del dominio al grupo de administradores local
 
 1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, DomainAccounts**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
 2. En la sección **Archivo de respuesta** nos situamos sobre **DomainAccounts**, hacemos clic con el botón derecho del ratón y seleccionamos **Insertar nuevo DomainAccountList**. 
 3. Dentro de **DomainAccounts**, en **Domain**, escribimos el nombre del dominio al que pertenece el grupo o cuenta a añadir al grupo local.
-   - Domain: dominio.es
+   | Configuración | Valor    |
+   | ------------- | -------- |
+   | Domain        | dominio.es |
 4. En la sección **Archivo de respuesta** dentro de **DomainAccounts**, nos situamos sobre  **DomainAccountList[Domain="dominio.es"]**, hacemos clic con el botón derecho del ratón y seleccionamos **Insertar nuevo DomainAccount**. 
 5. Para el nuevo **DomainAccount** debemos proporcionar los valores:
-   - Group: Administradores
-   - Name: Usuarios.AdmEquipos.CR
+
+   | Configuración | Valor    |
+   | ------------- | -------- |
+   | Group         | Administradores |
+   | Name         | Grupo.De.Admins |
 
 ## Añadir la opción CopyProfile
 
@@ -82,12 +102,21 @@ Añadir la opción **CopyProfile** nos permite preconfigurar un perfil de usuari
 2. Eliminamos todos los contenedores que no vamos a usar que hay dentro de **Microsoft-Windows-Shell-Setup** en la sección **4 specialize**.
 
 3. En la zona de propiedades introducimos los siguientes valores:
-   - CopyProfile: true
-   - OEMName: UCLM
+   - : 
+   - : 
    - ComputerName: *
-   - RegisteredOrganization: UCLM
+   - : UCLM
    - RegisteredOwner: DER-CR
    - TimeZone: Romance Standard Time
+
+   | Configuración | Valor    |
+   | ------------- | -------- |
+   | CopyProfile         | true |
+   | OEMName         | Nombre Organización |
+   | ComputerName         | * |
+   | RegisteredOrganization         | Nombre Organización |
+   | RegisteredOwner         | Nombre Propietario |
+   | TimeZone         | Romance Standard Time |
 
 ## Grabación del archivo de respuestas
 Una vez finalizado el proceso de añadir y configurar las características que queremos que tenga el archivo de respuestas procedemos a validarlo pulsando en **Validar archivo de respuesta**. Cuando no nos muestre error o advertencias procedemos a guardarlo pulsando en **Guardar archivo de respuesta**.
