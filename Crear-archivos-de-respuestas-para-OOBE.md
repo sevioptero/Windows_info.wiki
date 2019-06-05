@@ -50,10 +50,10 @@ Lo instalamos con las opciones por defecto.
     | SkipMachineOOBE  | Deprecated |
     | SkipUserOOBE  | Deprecated |
     
-3. Si el archivo de respuestas no es para una máquina virtual podemos eliminar VMModeOptimizations.
+3. Si el archivo de respuestas no es para una máquina virtual podemos eliminar [VMModeOptimizations](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-vmmodeoptimizations).
 
 ## Añadir configuración para establecer contraseña de la cuenta Administrador local
-1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, AdministratorPassword**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
+1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, [AdministratorPassword](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-useraccounts-administratorpassword)**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
 2. Escribimos los siguientes valores:
 
    | Configuración | Valor    |
@@ -62,7 +62,7 @@ Lo instalamos con las opciones por defecto.
 
 ## Añadir configuración para crear una cuenta de usuario administrador local
 
-1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, LocalAccounts**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
+1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, [LocalAccounts](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-useraccounts-localaccounts)**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
 
 2. En la sección **Archivo de respuesta** nos situamos sobre **LocalAccounts**, hacemos clic con el botón derecho del ratón y seleccionamos **Insertar nuevo LocalAccount**. Para cada cuenta que creemos debemos rellenar los valores:
 
@@ -81,8 +81,8 @@ Lo instalamos con las opciones por defecto.
 
 ## Añadir un grupo de usuarios del dominio al grupo de administradores local
 
-1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, DomainAccounts**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
-2. En la sección **Archivo de respuesta** nos situamos sobre **DomainAccounts**, hacemos clic con el botón derecho del ratón y seleccionamos **Insertar nuevo DomainAccountList**. 
+1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, [DomainAccounts](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-useraccounts-domainaccounts)**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
+2. En la sección **Archivo de respuesta** nos situamos sobre **DomainAccounts**, hacemos clic con el botón derecho del ratón y seleccionamos **Insertar nuevo [DomainAccountList](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-useraccounts-domainaccounts-domainaccountlist)**. 
 3. Dentro de **DomainAccounts**, en **Domain**, escribimos el nombre del dominio al que pertenece el grupo o cuenta a añadir al grupo local.
 
    | Configuración | Valor    |
@@ -109,12 +109,14 @@ Añadir la opción **CopyProfile** nos permite preconfigurar un perfil de usuari
 
    | Configuración | Valor    |
    | ------------- | -------- |
-   | CopyProfile         | true |
-   | OEMName         | Nombre Organización |
-   | ComputerName         | * |
-   | RegisteredOrganization         | Nombre Organización |
-   | RegisteredOwner         | Nombre Propietario |
-   | TimeZone         | Romance Standard Time |
+   | [CopyProfile](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-copyprofile)         | true |
+   | [OEMName](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oemname)         | Nombre Organización |
+   | [ComputerName](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-computername)         | * |
+   | [RegisteredOrganization](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-registeredorganization)         | Nombre Organización |
+   | [RegisteredOwner](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-registeredowner)         | Nombre Propietario |
+   | [TimeZone](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-timezone)         | Romance Standard Time |
+
+* Windows [Default Time Zones](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/default-time-zones)
 
 ## Grabación del archivo de respuestas
 Una vez finalizado el proceso de añadir y configurar las características que queremos que tenga el archivo de respuestas procedemos a validarlo pulsando en **Validar archivo de respuesta**. Cuando no nos muestre error o advertencias procedemos a guardarlo pulsando en **Guardar archivo de respuesta**.
