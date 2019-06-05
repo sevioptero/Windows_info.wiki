@@ -26,11 +26,11 @@ Lo instalamos con las opciones por defecto.
 
     | Configuración      | Valor         |
     | ------------------ | ------------- |
-    | InputLocale        | 0c0a:0000040a |
-    | SystemLocale       | es-ES         |
-    | UILanguage         | es-ES         |
-    | UILanguageFallback | es-ES         |
-    | UserLocale         | es-ES         |
+    | [InputLocale](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-international-core-inputlocale)        | 0c0a:0000040a |
+    | [SystemLocale](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-international-core-systemlocale)       | es-ES         |
+    | [UILanguage](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-international-core-uilanguage)         | es-ES         |
+    | [UILanguageFallback](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-international-core-uilanguagefallback) | es-ES         |
+    | [UserLocale](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-international-core-userlocale)         | es-ES         |
 
 ## Añadir configuración para eliminar pantallas de OOBE
 1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo + para desplegar las opciones, seleccionamos **OOBE**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
