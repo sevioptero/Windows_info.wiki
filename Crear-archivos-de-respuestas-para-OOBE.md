@@ -32,7 +32,6 @@ Lo instalamos con las opciones por defecto.
     | UILanguageFallback | es-ES         |
     | UserLocale         | es-ES         |
 
-
 ## Añadir configuración para eliminar pantallas de OOBE
 1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo + para desplegar las opciones, seleccionamos **OOBE**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
 
@@ -54,6 +53,7 @@ Lo instalamos con las opciones por defecto.
 ## Añadir configuración para establecer contraseña de la cuenta Administrador local
 1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, AdministratorPassword**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
 2. Escribimos los siguientes valores:
+
    | Configuración | Valor    |
    | ------------- | -------- |
    | Value         | Password |
@@ -82,9 +82,11 @@ Lo instalamos con las opciones por defecto.
 1. En **Imagen de Windows**, **Componentes**, seleccionamos **amd64_Microsoft-Windows-Shell-Setup_**. Pulsamos en el signo **+** para desplegar las opciones, seleccionamos **UserAccounts, DomainAccounts**  y lo arrastramos a la sección **Archivo de respuesta**, **Components**, **7 oobeSystem**.
 2. En la sección **Archivo de respuesta** nos situamos sobre **DomainAccounts**, hacemos clic con el botón derecho del ratón y seleccionamos **Insertar nuevo DomainAccountList**. 
 3. Dentro de **DomainAccounts**, en **Domain**, escribimos el nombre del dominio al que pertenece el grupo o cuenta a añadir al grupo local.
+
    | Configuración | Valor    |
    | ------------- | -------- |
    | Domain        | dominio.es |
+
 4. En la sección **Archivo de respuesta** dentro de **DomainAccounts**, nos situamos sobre  **DomainAccountList[Domain="dominio.es"]**, hacemos clic con el botón derecho del ratón y seleccionamos **Insertar nuevo DomainAccount**. 
 5. Para el nuevo **DomainAccount** debemos proporcionar los valores:
 
@@ -102,12 +104,6 @@ Añadir la opción **CopyProfile** nos permite preconfigurar un perfil de usuari
 2. Eliminamos todos los contenedores que no vamos a usar que hay dentro de **Microsoft-Windows-Shell-Setup** en la sección **4 specialize**.
 
 3. En la zona de propiedades introducimos los siguientes valores:
-   - : 
-   - : 
-   - ComputerName: *
-   - : UCLM
-   - RegisteredOwner: DER-CR
-   - TimeZone: Romance Standard Time
 
    | Configuración | Valor    |
    | ------------- | -------- |
