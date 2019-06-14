@@ -47,12 +47,17 @@ Dism /Online /Import-DefaultAppAssociations:D:\AppAssoc.xml
 ```
 
 # Recursos
-## MSDN
-* [DISM: administración y mantenimiento de imágenes de implementación](https://msdn.microsoft.com/es-es/library/windows/hardware/dn898558(v=vs.85).aspx)
 ## Microsoft Docs
+* [WIM vs. VHD vs. FFU: comparing image file formats](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/wim-vs-ffu-image-file-formats)
+* [Capture and apply Windows Full Flash Update (FFU) images](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deploy-windows-using-full-flash-update--ffu)
+* [Capture and apply Windows, system, and recovery partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/capture-and-apply-windows-system-and-recovery-partitions)
 * [Windows 10 DISM Command-Line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deployment-image-servicing-and-management--dism--command-line-options)
 * [Windows Full Flash Update (FFU) images](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deploy-windows-using-full-flash-update--ffu)
 * [Export or Import Default Application Associations](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/export-or-import-default-application-associations)
+
+
+## MSDN
+* [DISM: administración y mantenimiento de imágenes de implementación](https://msdn.microsoft.com/es-es/library/windows/hardware/dn898558(v=vs.85).aspx)
 
 ## Win10-guru
 * [Windows FFU image – Faster capture & deployment](https://win10.guru/windows-ffu-image-faster-capture-deployment/)
