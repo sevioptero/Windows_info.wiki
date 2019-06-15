@@ -42,7 +42,7 @@ Contenido
    ```
 1. También podemos añadir todos los controladores de una carpeta de una sola vez:
    ```Batchfile
-   Dism /Add-Driver /Image:"WinPE\mount" /Driver:WinPE\Drivers\Red\PRO1000-NDIS65
+   Dism /Add-Driver /Image:"WinPE\mount" /Driver:WinPE\Drivers
    ```
 1. Comprobamos que los controladores se han agregado a la imagen:
    ```Batchfile
