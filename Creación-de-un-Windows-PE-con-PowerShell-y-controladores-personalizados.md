@@ -144,4 +144,5 @@ Windows Vista | 6.0
 ### Microsoft Docs
 * [Windows PE (WinPE)](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/winpe-intro)
 * [WinPE Optional Components (OC) Reference](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/winpe-add-packages--optional-components-reference)
+* [Wpeinit and Startnet.cmd: Using WinPE Startup Scripts](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/wpeinit-and-startnetcmd-using-winpe-startup-scripts)
 * [Windows Network Drivers -A WinPE, NDIS and OS Version Graphical Overview](https://www.symantec.com/connect/articles/windows-network-drivers-winpe-ndis-and-os-version-graphical-overview)
