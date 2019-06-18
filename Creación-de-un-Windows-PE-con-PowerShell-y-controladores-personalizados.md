@@ -119,13 +119,13 @@ Si al desmontar la imagen da error, eliminamos manualmente el contenido del dire
 ## Generar el medio de instalación en formato ISO
 1. Ejecutamos el comando:
    ```Batchfile
-   MakeWinPEMedia /ISO WinPE WinPE\WinPE.iso
+   MakeWinPEMedia /ISO C:\MyWinPE C:\MyWinPE\MyWinPE.iso
    ```
 
 ## Generar el medio de instalación en un pendrive
 1. Ejecutamos el comando:
    ```Batchfile
-   MakeWinPEMedia /UFD WinPE E:
+   MakeWinPEMedia /UFD C:\MyWinPE E:
    ```
 
 ## Versiones de NDIS a usar según la versión de Windows
