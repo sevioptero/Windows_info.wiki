@@ -5,6 +5,7 @@ Contenido:
 * [Eliminar una impresora](#eliminar-una-impresora)
 * [Consultar datos sobre la BIOS del sistema](#consultar-datos-sobre-la-bios-del-sistema)
 * [Consultar datos sobre la placa base](#consultar-datos-sobre-la-placa-base)
+* [Consultar el SKU de un equipo](#consultar-el-sku-de-un-equipo)
 * [Referencia](#referencia)
 
 ***
@@ -64,7 +65,7 @@ American Megatrends Inc.  1.90               ALASKA - 1072009
 ```
 
 ## Consultar datos sobre la placa base
-```
+```batch
 wmic baseboard get Manufacturer, Product, SerialNumber, Status
 ```
 Lo que nos da la salida:
@@ -73,6 +74,11 @@ Manufacturer                        Product                           SerialNumb
 Micro-Star International Co., Ltd.  X370 GAMING PRO CARBON (MS-7A32)  H211784422    OK
 ```
 
+# Consultar el SKU de un equipo
+Podemos consultar el SKU así:
+```batch
+wmic /namespace:\\root\CIMV2\ path Win32_ComputerSystemProduct get SKUNumber
+```
 
 ## Referencia
 ### ss64-com
