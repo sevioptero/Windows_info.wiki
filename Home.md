@@ -42,3 +42,4 @@
 * [Kit de laboratorio de dispositivo con tecnología de Microsoft 365](https://www.microsoft.com/es-es/itpro/m365-powered-device-lab-kit)
 * [Azure for Education](https://azure.microsoft.com/es-es/education/)
 * [In the SCCM Lab](https://sccmf12twice.com/2019/05/in-the-sccm-lab/)
+* [AutomatedLab](https://github.com/AutomatedLab/AutomatedLab)
