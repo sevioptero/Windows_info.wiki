@@ -53,10 +53,10 @@ Get-OSDBuilder
 # OSMedia
 ## Importar un OSMedia
 
-Hay que importar un sistema operativo para usarlo con OSDBuilder. Para ello montamos una ISO original de Windows y lanzamos el siguiente comando:
+Hay que importar un sistema operativo para usarlo con OSDBuilder. Para ello montamos una ISO original de Windows y lanzamos el siguiente comando (en este caso para importar la edición Education). Si no se indica el parámetro se nos pregunta cuál queremos importar.
 
 ```powershell
-Import-OSMedia
+Import-OSMedia -EditionId Education
 ```
 
 Se escanearán las unidades y nos mostrará una lista con los que haya encontrado. Seleccionamos el que queramos importar. Si una ISO tiene varias ediciones podemos seleccionar varias a la vez. Tras pulsar Ok se inicia el proceso de importación.
