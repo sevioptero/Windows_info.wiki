@@ -116,7 +116,7 @@ Para crear una tarea que elimine todas o varias aplicaciones Appx que vienen apr
 
 1. Ejecutamos el comando
     ```powershell
-    New-OSBuildTask -TaskName 'Eliminar Appx' -RemoveAppxProvisionedPackage
+    New-OSBuildTask -TaskName 'Eliminar Appx' -RemoveAppx
     ```
 1. Nos preguntará por el OSMedia al que se debe aplicar. Lo seleccionamos de la lista.
 1. Nos mostrará una lista de las aplicaciones aprovisionadas en la que seleccionaremos las que queremos que se eliminen.
