@@ -128,10 +128,20 @@ Para crear una tarea que elimine todas o varias aplicaciones Appx que vienen apr
     ```
 1. Nos preguntará por el OSMedia al que se debe aplicar. Lo seleccionamos de la lista.
 
+### Añadir controladores
+1. Ejecutamos el comando
+    ```powershell
+    New-OSBuildTask -TaskName 'Integrar controladores' -ContentDrivers
+    ```
+1. Nos preguntará por el OSMedia al que se debe aplicar. Lo seleccionamos de la lista.
+1. Luego nos preguntará la carpeta de controladores que deberá estar en `OSBuilder\Content\Drivers`.
+
 Las dos tareas anteriores se pueden hacer en un solo paso.
 ```powershell
-New-OSBuildTask -TaskName 'Habilitar NetFx3' -EnableNetFX3 -RemoveAppx
+New-OSBuildTask -TaskName 'Sin APPx. Habilitar NetFx3. Drivers' -EnableNetFX3 -RemoveAppx -ContentDrivers
 ```
+
+
 
 **Referencia:**
 * [New-OSBuildTask](https://www.osdeploy.com/osdbuilder/docs/basics/new-osbuildtask)
