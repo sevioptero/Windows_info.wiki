@@ -169,8 +169,15 @@ Una vez creado podemos crear una ISO.
 ```powershell
 New-OSBMediaISO
 ```
+
 **Referencia:**
 * [New-OSBMediaISO](https://www.osdeploy.com/osdbuilder/docs/basics/media-functions/create-an-iso)
+
+# Resolver problemas
+Si durante el proceso de los archivos se produce un error algún archivo WIM podría quedar montado y luego nos dará error al intentar lanzar otra vez el script. Se debería solucionar así:
+```powershell
+Get-WindowsImage -Mounted | Dismount-WindowsImage -Discard
+```
 
 # Enlaces
 * [Imágenes de Windows 10 siempre actualizadas con OSBuilder](http://www.manelrodero.com/blog/notas/imagenes-de-windows-10-siempre-actualizadas-con-osbuilder.html)
