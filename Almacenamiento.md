@@ -15,3 +15,6 @@
 
 ## Operating System Deployment Couture
 * [MDT : Solving the 4 GB file limitation of UEFI and USB Flash drives for good](http://www.osd-couture.com/2019/05/mdt-solving-4-gb-file-limitation-on.html)
+
+## Ten Forums
+* [Create bootable USB installer if install.wim is greater than 4GB](https://www.tenforums.com/tutorials/118137-create-bootable-usb-installer-if-install-wim-greater-than-4gb.html)
