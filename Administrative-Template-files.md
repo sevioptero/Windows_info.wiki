@@ -42,11 +42,11 @@ Contenido:
 # OneDrive
 Instalamos el cliente y copiamos los archivos a la carpeta C:\Windows\PolicyDefinitions.
 
-* Version es la versión de OneDrive.
+* `%Version%` es la versión de OneDrive.
 
-```
-copy /Y %localappdata%\Microsoft\OneDrive\Version\adm\OneDrive.admx %windir%\PolicyDefinitions
-copy /Y %localappdata%\Microsoft\OneDrive\Version\adm\es\OneDrive.adml %windir%\PolicyDefinitions\es-ES
+```batch
+copy /Y %localappdata%\Microsoft\OneDrive\%Version%\adm\OneDrive.admx %windir%\PolicyDefinitions
+copy /Y %localappdata%\Microsoft\OneDrive\%Version%\adm\es\OneDrive.adml %windir%\PolicyDefinitions\es-ES
 ```
 
 # Navegadores
