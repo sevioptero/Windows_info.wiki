@@ -69,7 +69,7 @@ copy /Y %localappdata%\Microsoft\OneDrive\Version\adm\es\OneDrive.adml %windir%\
 * [Receiver for Windows](https://www.citrix.com/downloads/citrix-receiver/windows/receiver-for-windows-latest.html).
 
 ## Adobe Acrobat
-* [Adobe Acrobat Group Policy-Active Directory](Group Policy-Active Directory).
+* [Adobe Acrobat Group Policy-Active Directory](https://www.adobe.com/devnet-docs/acrobatetk/tools/DesktopDeployment/gpo.html).
 * [Adobe adds Group Policy Administrative Templates to Adobe Acrobat and Reader DC](https://www.404techsupport.com/2015/07/15/adobeacrobat-readerdc-grouppolicy/).
 * [Adobe Acrobat ADM Template (ftp)](ftp://ftp.adobe.com/pub/adobe/acrobat/win/AcrobatDC/misc/AcrobatADMTemplate.zip).
 
