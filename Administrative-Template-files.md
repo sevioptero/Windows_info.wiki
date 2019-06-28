@@ -10,7 +10,7 @@ Contenido:
    * [Internet Explorer](#internet-explorer)
    * [Google Chrome](#google-chrome)
    * [Mozilla Firefox](#mozilla-firefox)
-* [Varios](#varios]
+* [Varios](#varios)
    * [Microsoft Desktop Optimization Pack](#microsoft-desktop-optimization-pack)
    * [Citrix Receiver](#citrix-receiver)
    * [Adobe Acrobat](#adobe-acrobat)
