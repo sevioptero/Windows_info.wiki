@@ -1,3 +1,18 @@
+Contenido:
+
+* [Windows](#windows)
+   * [Windows 10](#windows-10)
+   * [Windows 8/8.1](#windows-881)
+   * [Windows 7](#windows-7)
+* [Microsoft Office](#microsoft-office)
+* [OneDrive](#onedrive)
+* [Navegadores](#navegadores)
+   * [Internet Explorer](#internet-explorer)
+   * [Google Chrome](#google-chrome)
+   * [Mozilla Firefox](#mozilla-firefox)
+
+***
+
 # Windows
 ## Windows 10
 * [Administrative Templates (.admx) for Windows 10 October 2018 Update (1809)](https://www.microsoft.com/en-us/download/details.aspx?id=57576).
