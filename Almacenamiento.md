@@ -18,3 +18,7 @@
 
 ## Ten Forums
 * [Create bootable USB installer if install.wim is greater than 4GB](https://www.tenforums.com/tutorials/118137-create-bootable-usb-installer-if-install-wim-greater-than-4gb.html)
+
+## Pete Batard
+* [UEFI:NTFS - Boot NTFS partitions from UEFI](https://github.com/pbatard/uefi-ntfs)
+* [Adding a driver to a UEFI firmware](https://github.com/pbatard/efifs/wiki/Adding-a-driver-to-a-UEFI-firmware)
