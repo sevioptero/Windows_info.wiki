@@ -119,3 +119,6 @@ reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f
 * [Windows: Editar registro offline](http://www.sysadmit.com/2018/03/windows-editar-registro-offline.html)
 ## Jose Espitia
 * [How to automatically configure your default profile in Windows 10](https://www.joseespitia.com/2017/11/22/how-to-automatically-configure-your-default-profile/)
+
+## Microsoft Support
+* [El registro del sistema ya no tiene una copia en la carpeta RegBack a partir de 10 Windows versión 1803](https://support.microsoft.com/es-es/help/4509719/the-system-registry-is-no-longer-backed-up-to-the-regback-folder-start)
