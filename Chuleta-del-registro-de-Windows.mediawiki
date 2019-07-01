@@ -1,0 +1,151 @@
+__FORCETOC__
+
+= Sobre el registro de Windows =
+
+Las posibles claves raíz son:
+
+{|
+! Abreviatura
+! Clave
+|-
+| HKLM
+| HKEY''LOCAL''MACHINE
+|-
+| HKCU
+| HKEY''CURRENT''USER
+|-
+| HKCR
+| HKEY''CLASSES''ROOT
+|-
+| HKU
+| HKEY_USERS
+|-
+| HKCC
+| HKEY''CURRENT''CONFIG
+|-
+| 
+| HKEY''PERFORMANCE''DATA
+|-
+| 
+| HKEY''DYN''DATA
+|}
+
+Los tipos de dato más comunes son:
+
+{|
+! Tipo
+! Descripción
+|-
+| REG_SZ
+| Valor de cadena
+|-
+| REG''MULTI''SZ
+| Valor de cadena múltiple
+|-
+| REG''EXPAND''SZ
+| Valor de cadena &quot;expandible&quot;
+|-
+| REG_DWORD
+| Número entero no negativo de 32 bits
+|-
+| REG_QWORD
+| Número entero de 64 bits
+|-
+| REG_BINARY
+| Dato binario
+|-
+| REG_NONE
+| Datos sin ningún tipo
+|}
+
+ Si se omite, se asume que el tipo es REG_SZ.
+
+= Ubicación de los hives =
+
+{|
+! Registry hive
+! Archivo
+|-
+| HKEY''CURRENT''CONFIG
+| C:\Windows\System32\config\SYSTEM
+|-
+| HKEY''CURRENT''USER
+| %USERPROFILE%\NTUSER.DAT
+|-
+| HKEY''LOCAL''MACHINE\SAM
+| C:\Windows\System32\config\SAM
+|-
+| HKEY''LOCAL''MACHINE\Security
+| C:\Windows\System32\config\SECURITY
+|-
+| HKEY''LOCAL''MACHINE\Software
+| C:\Windows\System32\config\SOFTWARE
+|-
+| HKEY''LOCAL''MACHINE\System
+| C:\Windows\System32\config\SYSTEM
+|-
+| HKEY_USERS.DEFAULT
+| C:\Users\Default\NTUSER.DAT
+|}
+
+= Consulta del registro =
+
+== Listar los valores dentro de una clave del registro ==
+
+<source lang="batch">reg query HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System</source>
+== Listar un valor concreto dentro de una clave del registro ==
+
+<source lang="batch">reg query HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v dontdisplaylastusername</source>
+== Buscar el valor de clave “dontdisplaylastusername” en la raíz HKLM ==
+
+<source lang="batch">reg query hklm /f dontdisplaylastusername /s</source>
+= Modificación del registro =
+
+== Agregar una clave al registro ==
+
+<source lang="batch">reg ADD HKLM\SOFTWARE\MiClave</source>
+== Agregar un valor a una clave del registro ==
+
+<source lang="batch">reg ADD HKLM\SOFTWARE\MiClave /v MiValor /t REG_DWORD /d 1</source>
+<source lang="batch">reg ADD HKLM\SOFTWARE\MiClave /v MiValor2 /t REG_SZ /d "MiDato"</source>
+<source lang="batch">reg ADD HKLM\SOFTWARE\MiClave /v MiValor3 /t REG_BINARY /d 1</source>
+== Modificar un valor de una clave del registro ==
+
+<source lang="batch">reg ADD HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v dontdisplaylastusername /t REG_DWORD /d 1</source>
+== Modificar un valor de una clave del registro sin confirmación ==
+
+<source lang="batch">reg ADD HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v dontdisplaylastusername /t REG_DWORD /d 1 /f</source>
+== Eliminar una clave del registro y sus subclaves y valores ==
+
+<source lang="batch">reg DELETE HKLM\SOFTWARE\MiClave</source>
+== Eliminar un valor de una clave del registro ==
+
+<source lang="batch">reg DELETE HKLM\SOFTWARE\MiClave /v MiValor3</source>
+== Eliminar un valor de una clave del registro sin confirmación ==
+
+<source lang="batch">reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f</source>
+= Recursos =
+
+== Microsoft Docs ==
+
+* [https://docs.microsoft.com/es-es/windows/desktop/sysinfo/registry-hives Registry Hives]
+
+== Wikipedia: ==
+
+* [https://es.wikipedia.org/wiki/Registro_de_Windows Registro de Windows]
+
+== www-fwhibbit-es: ==
+
+* [https://www.fwhibbit.es/registro-de-windows-prepara-la-cafetera Registro de Windows. Uso de RegRipper]
+
+== www-sysadmit-com ==
+
+* [http://www.sysadmit.com/2018/03/windows-editar-registro-offline.html Windows: Editar registro offline]
+
+== Jose Espitia ==
+
+* [https://www.joseespitia.com/2017/11/22/how-to-automatically-configure-your-default-profile/ How to automatically configure your default profile in Windows 10]
+
+== Microsoft Support ==
+
+* [https://support.microsoft.com/es-es/help/4509719/the-system-registry-is-no-longer-backed-up-to-the-regback-folder-start El registro del sistema ya no tiene una copia en la carpeta RegBack a partir de 10 Windows versión 1803]
