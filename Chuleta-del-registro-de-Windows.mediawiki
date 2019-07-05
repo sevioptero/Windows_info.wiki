@@ -9,25 +9,25 @@ Las posibles claves raíz son:
 ! Clave
 |-
 | HKLM
-| HKEY''LOCAL''MACHINE
+| HKEY_LOCAL_MACHINE
 |-
 | HKCU
-| HKEY''CURRENT''USER
+| HKEY_CURRENT_USER
 |-
 | HKCR
-| HKEY''CLASSES''ROOT
+| HKEY_CLASSES_ROOT
 |-
 | HKU
 | HKEY_USERS
 |-
 | HKCC
-| HKEY''CURRENT''CONFIG
+| HKEY_CURRENT_CONFIG
 |-
 | 
-| HKEY''PERFORMANCE''DATA
+| HKEY_PERFORMANCE_DATA
 |-
 | 
-| HKEY''DYN''DATA
+| HKEY_DYN_DATA
 |}
 
 Los tipos de dato más comunes son:
@@ -39,10 +39,10 @@ Los tipos de dato más comunes son:
 | REG_SZ
 | Valor de cadena
 |-
-| REG''MULTI''SZ
+| REG_MULTI_SZ
 | Valor de cadena múltiple
 |-
-| REG''EXPAND''SZ
+| REG_EXPAND_SZ
 | Valor de cadena &quot;expandible&quot;
 |-
 | REG_DWORD
