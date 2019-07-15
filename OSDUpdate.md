@@ -1,9 +1,3 @@
-Contenido:
-
-[[_TOC_]]
-
-***
-
 # OSDUpdate
 * [OSDUpdate](https://www.osdeploy.com/osdupdate)
 
