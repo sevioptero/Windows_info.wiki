@@ -33,6 +33,29 @@ explorer.exe .
 # How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10
 * [How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10](https://www.tenforums.com/tutorials/127712-reset-password-windows-subsystem-linux-distro-windows-10-a.html)
 
+# Script para instalar las diferentes WSL vía PowerShell
+Visto en [Descargar e instalar todas las distribuciones Linux de WSL en Windows 10](https://www.youtube.com/watch?v=Ym-Y8TcQauw).
+```powershell
+$URLs = "https://aka.ms/wsl-ubuntu-1804" ,"https://aka.ms/wsl-ubuntu-1604" ,"https://aka.ms/wsl-debian-gnulinux" ,"https://aka.ms/wsl-kali-linux" ,"https://aka.ms/wsl-opensuse-42" ,"https://aka.ms/wsl-sles-12"
+
+$ProgressPreference = 'SilentlyContinue'
+$ErrorActionPreference = 'Stop'
+Foreach($URL in $URLs){
+    $Filename = "$(Split-Path $URL -Leaf).appx"
+    Write-Host "Downloading: $Filename" -Foreground Yellow -NoNewline
+    try{
+        Invoke-WebRequest -Uri $URL -OutFile $Filename -UseBasicParsing
+        Add-AppxPackage -Path $Filename
+        if($?){
+            Write-Host " Done" -Foreground Green
+        }
+    }
+    catch{
+        Write-Host " Failed" -Foreground Red
+    }
+}
+```
+
 # Referencia
 ## Microsoft Docs
 * [Windows Subsystem for Linux Documentation](https://docs.microsoft.com/es-es/windows/wsl/about)
