@@ -168,6 +168,11 @@ New-OSBuild -Execute
 ```
 Una vez creado se copiará en `OSBuilder\OSBuilds`.
 
+Podemos hacer que cree una imagen ISO una vez finalizado el proceso añadiendo el parámetro -OSDISO.
+```powershell
+New-OSBuild -Execute -Download -OSDISO
+```
+
 **Refrencia:**
 * [OSBuild Validate](https://www.osdeploy.com/osdbuilder/docs/basics/new-osbuild/osbuild-validate)
 * [OSBuild Download](https://www.osdeploy.com/osdbuilder/docs/basics/new-osbuild/osbuild-download)
