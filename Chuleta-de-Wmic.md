@@ -6,6 +6,7 @@ Contenido:
 * [Consultar datos sobre la BIOS del sistema](#consultar-datos-sobre-la-bios-del-sistema)
 * [Consultar datos sobre la placa base](#consultar-datos-sobre-la-placa-base)
 * [Consultar el SKU de un equipo](#consultar-el-sku-de-un-equipo)
+* [Utilidades](#utilidades)
 * [Referencia](#referencia)
 
 ***
@@ -80,13 +81,15 @@ Podemos consultar el SKU así:
 wmic /namespace:\\root\CIMV2\ path Win32_ComputerSystemProduct get SKUNumber
 ```
 
-## Referencia
-### ss64-com
+# Utilidades
+* [WMI Explorer](https://github.com/vinaypamnani/wmie2/)
+
+# Referencia
+## ss64-com
 * [WMIC.exe](https://ss64.com/nt/wmic.html)
-### Microsoft TechNet
+## Microsoft TechNet
 * [Wmic](https://technet.microsoft.com/es-es/library/aa394531.aspx)
-### Microsoft Docs
+## Microsoft Docs
 * [WMI Classes](https://docs.microsoft.com/es-es/windows/desktop/wmisdk/wmi-classes)
 * [Win32 Provider](https://docs.microsoft.com/es-es/windows/desktop/cimwin32prov/win32-provider)
-### github-com
-* [WMI Explorer](https://github.com/vinaypamnani/wmie2/)
+
