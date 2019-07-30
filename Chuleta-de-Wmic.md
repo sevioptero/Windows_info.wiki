@@ -88,3 +88,5 @@ wmic /namespace:\\root\CIMV2\ path Win32_ComputerSystemProduct get SKUNumber
 ### Microsoft Docs
 * [WMI Classes](https://docs.microsoft.com/es-es/windows/desktop/wmisdk/wmi-classes)
 * [Win32 Provider](https://docs.microsoft.com/es-es/windows/desktop/cimwin32prov/win32-provider)
+### github-com
+* [WMI Explorer](https://github.com/vinaypamnani/wmie2/)
