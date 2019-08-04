@@ -14,6 +14,7 @@ Contenido:
 # Gestión de la BIOS en Lenovo
 * [Lenovo BIOS Password Management](https://www.configjon.com/lenovo-bios-password-management/)
 * [Modern BIOS Management – Lenovo Systems](https://www.scconfigmgr.com/2017/07/13/modern-bios-management-lenovo-systems/)
+* [Lenovo BIOS Settings Management](https://www.configjon.com/lenovo-bios-settings-management/)
 
 # Enlaces
 * [List and change BIOS settings with PowerShell](http://www.systanddeploy.com/2019/03/list-and-change-bios-settings-with.html)
