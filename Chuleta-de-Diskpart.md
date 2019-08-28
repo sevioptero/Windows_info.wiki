@@ -137,5 +137,6 @@ Contenido:
 * [Opciones de línea de comandos de DiskPart](https://technet.microsoft.com/es-es/library/cc766465(v=ws.10).aspx)
 
 ## Microsoft Docs:
+* [Windows commands - Diskpart](https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/diskpart)
 * [Diskpart Scripts and Examples](https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/diskpart-scripts-and-examples)
 
