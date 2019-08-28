@@ -5,6 +5,7 @@
 ## Microsoft Docs:
 * [Hard drives and partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/hard-drives-and-partitions).
 * [BIOS/MBR-based hard drive partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/configure-biosmbr-based-hard-drive-partitions).
+* [UEFI/GPT-based hard drive partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/configure-uefigpt-based-hard-drive-partitions)
 * [Sample: Configure UEFI/GPT-Based Hard Drive Partitions by Using Windows PE and DiskPart](https://docs.microsoft.com/es-es/previous-versions/windows/it-pro/windows-8.1-and-8/hh825686(v=win.10))
 
 ## Mike Terrill
