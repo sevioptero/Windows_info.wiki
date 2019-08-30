@@ -137,6 +137,7 @@ Contenido:
 * [DiskPart command-line options](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-vista/cc766465(v=ws.10))
 * [Windows commands - Diskpart](https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/diskpart)
 * [Diskpart Scripts and Examples](https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/diskpart-scripts-and-examples)
+* [UEFI/GPT-based hard drive partitions](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/configure-uefigpt-based-hard-drive-partitions)
 * [Sample: Configure BIOS/MBR-Based Hard Disk Partitions by Using Windows PE and DiskPart](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-8.1-and-8/hh825677(v=win.10))
 * [Sample: Configure UEFI/GPT-Based Hard Drive Partitions by Using Windows PE and DiskPart](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-8.1-and-8/hh825686(v=win.10))
 
