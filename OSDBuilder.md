@@ -13,7 +13,7 @@ Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 Después de instalarlo debemos cerrar PowerShell e iniciarlo de nuevo para que no dé errores.   
 **Referencia:**
 
-* [Installation](https://www.osdeploy.com/osdbuilder/docs/basics/installation)
+* [Installation](https://osdbuilder.osdeploy.com/docs/basics/installation)
 
 ## Desinstalación
 Para desinstalar el módulo.
@@ -28,8 +28,8 @@ OSDBuilder -Update
 ```
 Después de una actualización debemos cerrar PowerShell e iniciarlo de nuevo para que no dé errores.   
 **Referencia:**
-* [Update to latest version](https://www.osdeploy.com/osdbuilder/docs/basics/installation#update-to-latest-version)
-* [OSDBuilder -Update](https://www.osdeploy.com/osdbuilder/docs/basics/update-osdbuilder#osdbuilder-update)
+* [Update OSDBuilder](https://osdbuilder.osdeploy.com/docs/basics/update-osdbuilder)
+
 
 ## Establecer ubicación de carpetas
 Podemos establecer la ubicación en la que se almacenarán todos los directorios y archivos generados por OSBuilder.   
@@ -47,7 +47,7 @@ Si tenemos la última versión esta nos aparecerá en color verde.
 Get-OSDBuilder
 ```
 **Referencia:**
-* [Check OSDBuilder for Updates](https://www.osdeploy.com/osdbuilder/docs/basics/update-osdbuilder#check-osdbuilder-for-updates)
+* [Check OSDBuilder for Updates](https://osdbuilder.osdeploy.com/docs/basics/update-osdbuilder)
 
 
 # OSMedia
@@ -78,7 +78,7 @@ Update-OSMedia -Download
 **Referencia:**
 
 * [Automatic Download](https://www.osdeploy.com/osdbuilder/docs/basics/windows-updates/automatic-download)
-* [Update-OSMedia](https://www.osdeploy.com/osdbuilder/docs/basics/update-osmedia)
+* [Update-OSMedia](https://osdbuilder.osdeploy.com/#update-osmedia)
 
 ## Añadir versión actualizada de OneDrive
 ```powershell
@@ -144,7 +144,7 @@ New-OSBuildTask -TaskName 'Sin APPx. Habilitar NetFx3. Drivers' -EnableNetFX3 -R
 
 
 **Referencia:**
-* [New-OSBuildTask](https://www.osdeploy.com/osdbuilder/docs/basics/new-osbuildtask)
+* [New-OSBuildTask](https://osdbuilder.osdeploy.com/#new-osbuildtask)
 
 # Crear un nuevo "sistema operativo"
 Una vez tenemos todo a nuestro gusto creamos el sistema operativo, que incluirá todas nuestras personalizaciones.   
