@@ -9,3 +9,6 @@
 * [UEFI:NTFS - Boot NTFS partitions from UEFI](https://github.com/pbatard/uefi-ntfs)
 * [Adding a driver to a UEFI firmware](https://github.com/pbatard/efifs/wiki/Adding-a-driver-to-a-UEFI-firmware)
 * [Why do I need to disable Secure Boot to use UEFI:NTFS?](https://github.com/pbatard/rufus/wiki/FAQ#why-do-i-need-to-disable-secure-boot-to-use-uefintfs)
+
+# Out of Office Hours (Michael Niehaus)
+* [Geeking con UEFI](https://oofhours.com/2019/09/02/geeking-out-with-uefi/)
