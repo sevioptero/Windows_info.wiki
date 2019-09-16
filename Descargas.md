@@ -18,6 +18,9 @@
 # Windows ADK
 * [Windows ADK - Download and install](https://docs.microsoft.com/es-es/windows-hardware/get-started/adk-install)
 
+# Windows Admin Center
+* [Windows Admin Center](https://www.microsoft.com/es-es/cloud-platform/windows-admin-center)
+
 # Windows Management Framework
 * [Windows Management Framework](https://docs.microsoft.com/es-es/powershell/wmf/overview)
 * [Instalación y configuración de WMF 5.1](https://docs.microsoft.com/es-es/powershell/wmf/5.1/install-configure)
