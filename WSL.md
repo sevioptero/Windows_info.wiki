@@ -4,6 +4,7 @@ Contenido:
 * [Cómo abrir archivos del filesystem Linux desde Windows](#cómo-abrir-archivos-del-filesystem-linux-desde-windows)
 * [How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10](#how-to-reset-user-password-in-windows-subsystem-for-linux-wsl-distro-in-windows-10)
 * [Script para instalar las diferentes WSL vía PowerShell](#script-para-instalar-las-diferentes-wsl-vía-powershell)
+* [Actualizar WSL](#actualizar-wsl)
 * [Referencia](#referencia)
 
 ***
@@ -56,6 +57,9 @@ Foreach($URL in $URLs){
     }
 }
 ```
+
+# Actualizar WSL
+* [WSL: cómo actualizar nuestro Ubuntu en Windows a Disco Dingo](https://ubunlog.com/wsl-como-actualizar-nuestro-ubuntu-en-windows-a-disco-dingo/)
 
 # Referencia
 ## Microsoft Docs
