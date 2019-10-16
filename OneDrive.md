@@ -127,3 +127,4 @@ else {
 * [Mover en modo silencioso carpetas conocidas de Windows a OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy#silently-move-windows-known-folders-to-onedrive)
 * [Buscar el identificador de inquilino de Office 365](https://docs.microsoft.com/es-es/onedrive/find-your-office-365-tenant-id)
 * [Listado de directivas configurables en OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy#list-of-policies)
+* [Top 5 tips for efficiently deploying and configuring OneDrive](https://techcommunity.microsoft.com/t5/Microsoft-OneDrive-Blog/Top-5-tips-for-efficiently-deploying-and-configuring-OneDrive/ba-p/913188)
