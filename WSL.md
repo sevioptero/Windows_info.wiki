@@ -73,3 +73,6 @@ Foreach($URL in $URLs){
 
 ## Windows7bugs
 * [Windows Subsystem for Linux | Backup & restore](https://windows7bugs.wordpress.com/2019/05/13/windows-subsystem-for-linux-backup-restore/)
+
+## adamtheautomator
+* [Windows Subsystem for Linux (WSL): The Ultimate Guide](https://adamtheautomator.com/windows-subsystem-for-linux/)
