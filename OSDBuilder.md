@@ -144,6 +144,18 @@ Las dos tareas anteriores se pueden hacer en un solo paso.
 ```powershell
 New-OSBuildTask -TaskName 'Sin APPx. Habilitar NetFx3. Drivers' -EnableNetFX3 -RemoveAppx -ContentDrivers
 ```
+
+## Añadir un diseño de Menú inicio personalizado
+Creamos un layout personalizado.
+* [Enable or Disable Changing Start Layout in Windows 10](https://www.tenforums.com/tutorials/105056-enable-disable-changing-start-layout-windows-10-a.html)
+* [Set Default Start Layout for Users in Windows 10](https://www.tenforums.com/tutorials/105001-set-default-start-layout-users-windows-10-a.html)
+* [Personalizar y exportar el diseño de la pantalla Inicio](https://docs.microsoft.com/es-es/windows/configuration/customize-and-export-start-layout)
+* [Administrar el diseño del menú Inicio y la barra de tareas de Windows 10](https://docs.microsoft.com/es-es/windows/configuration/windows-10-start-layout-options-and-policies)
+```powershell
+New-OSBuildTask -TaskName 'Nombre de la tarea' -ContentStartLayout
+```
+Al crear el SO nos preguntará por el archivo de la tarea.
+
 **Referencia:**
 * [New-OSBuildTask](https://osdbuilder.osdeploy.com/#new-osbuildtask)
 
