@@ -10,35 +10,60 @@ Contenido:
 ***
 
 # WSL 2
-* [Microsoft Docs - WSL 2](https://docs.microsoft.com/es-es/windows/wsl/wsl2-index)
+## Instalación
+1. Lo primero es instalar WSL 1 (instrucciones de [instalación](https://docs.microsoft.com/es-es/windows/wsl/install-win10)).
+1. En **Activar o desactivar las características de Windows** habilitamos el componente opcional **Plataforma de máquina virtual**
+```powershell
+Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform
+Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
+```
+1. Reiniciamos el equipo.
+1. Establecemos la versión de WSL a 2 en la distribución deseada. Primero averiguamos el nombre de la distribución con `wsl -l`. Si por ejemplo nos da **Ubuntu-18.04** pondríamos:
+```powershell
+wsl --set-version Ubuntu-18.04 2
+```
 
+* También podemos establecer que por defecto todas las distribuciones que instalemos lo hagan como WSL 2 con:
+```powershell
+wsl --set-default-version 2
+```
+* O podemos cambiar una distribución de WSL 2 a WSL 1 con:
+```powershell
+wsl --set-version Ubuntu-18.04 1
+```
 
-# Instalación de Windows Subsystem for Linux en Windows
+Para ver qué versión de WSL usa cada distribución instalada usaremos:
+```powershell
+wsl -l -v
+```
+
+# WSL 1
+## Instalación de Windows Subsystem for Linux en Windows
 1. En **Programas y características**, **Activar y desactivar características de Windows** activamos el **Subsistema de Windows para Linux**. Reiniciamos.
 1. Entramos en la **Microsoft Store**, buscamos **Ubuntu** (u otra distribución de las disponibles), le damos a **Instalar**.
 1. Cuando termine le damos a **Iniciar** y finalizará la instalación. La primera vez que abramos Ubuntu nos pedirá un usuario y contraseña.
 
-# Notas
-## Ubicación de los perfiles de usuario:
+## Notas
+### Ubicación de los perfiles de usuario:
 ```
 /mnt/c/Users/Username/
 ```
-## La configuración del usuario de Ubuntu se almacena en:
+### La configuración del usuario de Ubuntu se almacena en:
 79rhkp1fndgsc puede variar de una versión a otra.
 ```
 C:\Users\Username\AppData\Local\Packages\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\LocalState\rootfs\home\Username
 ```
 
-# Cómo abrir archivos del filesystem Linux desde Windows
+## Cómo abrir archivos del filesystem Linux desde Windows
 Desde la consola Linux, ejecutamos:
 ```bash
 explorer.exe .
 ```
 
-# How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10
+## How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10
 * [How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10](https://www.tenforums.com/tutorials/127712-reset-password-windows-subsystem-linux-distro-windows-10-a.html)
 
-# Script para instalar las diferentes WSL vía PowerShell
+## Script para instalar las diferentes WSL vía PowerShell
 Visto en [Descargar e instalar todas las distribuciones Linux de WSL en Windows 10](https://www.youtube.com/watch?v=Ym-Y8TcQauw).
 ```powershell
 $URLs = "https://aka.ms/wsl-ubuntu-1804" ,"https://aka.ms/wsl-ubuntu-1604" ,"https://aka.ms/wsl-debian-gnulinux" ,"https://aka.ms/wsl-kali-linux" ,"https://aka.ms/wsl-opensuse-42" ,"https://aka.ms/wsl-sles-12"
@@ -61,12 +86,13 @@ Foreach($URL in $URLs){
 }
 ```
 
-# Actualizar WSL
+## Actualizar WSL
 * [WSL: cómo actualizar nuestro Ubuntu en Windows a Disco Dingo](https://ubunlog.com/wsl-como-actualizar-nuestro-ubuntu-en-windows-a-disco-dingo/)
 
 # Referencia
 ## Microsoft Docs
 * [Windows Subsystem for Linux Documentation](https://docs.microsoft.com/es-es/windows/wsl/about)
+* [WSL 2](https://docs.microsoft.com/es-es/windows/wsl/wsl2-index)
 * [Release notes](https://docs.microsoft.com/es-es/windows/wsl/release-notes)
 
 ## blogs msdn microsoft-com
