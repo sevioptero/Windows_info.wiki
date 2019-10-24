@@ -1,4 +1,11 @@
-# Instalación y mantenimiento
+
+# Actualización de catálogos
+OSDBuilder utiliza a [OSDSUS](https://osdsus.osdeploy.com/) para gestionar los catálogos, por lo que antes de empezar a trabajar lo actualizaremos con:
+```powershell
+Update-OSDSUS
+```
+
+# Instalación y mantenimiento de OSDBuilder
 ## Instalación
 ```powershell
 Install-Module -Name OSDBuilder -Force
@@ -29,7 +36,6 @@ OSDBuilder -Update
 Después de una actualización debemos cerrar PowerShell e iniciarlo de nuevo para que no dé errores.   
 **Referencia:**
 * [Update OSDBuilder](https://osdbuilder.osdeploy.com/docs/basics/update-osdbuilder)
-
 
 ## Establecer ubicación de carpetas
 Podemos establecer la ubicación en la que se almacenarán todos los directorios y archivos generados por OSBuilder.   
@@ -82,7 +88,7 @@ Update-OSMedia -Download
 
 ## Añadir versión actualizada de OneDrive
 ```powershell
-Get-DownOSDBuilder -ContentDownload "OneDriveSetup Production"
+OSDBuilder -Download OneDrive
 ```
 **Referencia:**
 * [OneDrive](https://www.osdeploy.com/osdbuilder/docs/basics/content/onedrive)
@@ -102,8 +108,6 @@ Si añadimos el parámetro `-Download` se descargarán todas las actualizaciones
 ```powershell
 Update-OSMedia -Download -Execute
 ```
-
-
 
 # Tareas
 ## Creación de una nueva tarea
@@ -140,9 +144,6 @@ Las dos tareas anteriores se pueden hacer en un solo paso.
 ```powershell
 New-OSBuildTask -TaskName 'Sin APPx. Habilitar NetFx3. Drivers' -EnableNetFX3 -RemoveAppx -ContentDrivers
 ```
-
-
-
 **Referencia:**
 * [New-OSBuildTask](https://osdbuilder.osdeploy.com/#new-osbuildtask)
 
