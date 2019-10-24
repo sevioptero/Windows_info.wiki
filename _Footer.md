@@ -1,1 +1,0 @@
-Ir a [OSDeploy.com](https://www.osdeploy.com/)
