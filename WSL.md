@@ -1,10 +1,16 @@
-Contenido:
-* [Instalación de Windows Subsystem for Linux en Windows](#instalación-de-windows-subsystem-for-linux-en-windows)
-* [Notas](#notas)
-* [Cómo abrir archivos del filesystem Linux desde Windows](#cómo-abrir-archivos-del-filesystem-linux-desde-windows)
-* [How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10](#how-to-reset-user-password-in-windows-subsystem-for-linux-wsl-distro-in-windows-10)
-* [Script para instalar las diferentes WSL vía PowerShell](#script-para-instalar-las-diferentes-wsl-vía-powershell)
-* [Actualizar WSL](#actualizar-wsl)
+Contenido: 
+
+***
+
+* [WSL 2](#wsl-2)
+   * [Instalación](#instalación).
+* [WSL 1](#wsl-1)
+   * [Instalación de Windows Subsystem for Linux en Windows](#instalación-de-windows-subsystem-for-linux-en-windows)
+   * [Notas](#notas)
+   * [Cómo abrir archivos del filesystem Linux desde Windows](#cómo-abrir-archivos-del-filesystem-linux-desde-windows)
+   * [How to Reset User Password in Windows Subsystem for Linux (WSL) Distro in Windows 10](#how-to-reset-user-password-in-windows-subsystem-for-linux-wsl-distro-in-windows-10)
+   * [Script para instalar las diferentes WSL vía PowerShell](#script-para-instalar-las-diferentes-wsl-vía-powershell)
+   * [Actualizar WSL](#actualizar-wsl)
 * [Referencia](#referencia)
 
 ***
