@@ -9,6 +9,9 @@ Contenido:
 
 ***
 
+# WSL 2
+* [Microsoft Docs - WSL 2](https://docs.microsoft.com/es-es/windows/wsl/wsl2-index)
+
 
 # Instalación de Windows Subsystem for Linux en Windows
 1. En **Programas y características**, **Activar y desactivar características de Windows** activamos el **Subsistema de Windows para Linux**. Reiniciamos.
