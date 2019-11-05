@@ -5,6 +5,7 @@
 * [Reparar arranque UEFI en Windows 10](https://es.easeus.com/partition-manager-tips/fix-uefi-boot-in-windows-10.html)
 * [Secure Boot](https://docs.microsoft.com/es-es/windows-hardware/design/device-experiences/oem-secure-boot)
 * [Solución avanzada de problemas de arranque de Windows](https://docs.microsoft.com/es-es/windows/client-management/advanced-troubleshooting-boot-problems)
+* [Plop - Boot manager para equipos antiguos](https://www.plop.at/)
 
 # Pete Batard
 * [UEFI:NTFS - Boot NTFS partitions from UEFI](https://github.com/pbatard/uefi-ntfs)
