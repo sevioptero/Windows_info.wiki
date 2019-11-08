@@ -26,10 +26,14 @@ Sustituiremos `True` por `False` para deshabilitarla.
 * [Historial de actualizaciones de Windows 10](https://support.microsoft.com/es-es/help/4464619/windows-10-update-history)
 
 # Recursos
+
 ## Microsoft Docs
 * [DynamicUpdate](https://docs.microsoft.com/es-es/windows-hardware/customize/desktop/unattend/microsoft-windows-setup-dynamicupdate)
 * [Dynamic Update and Resulting Internet Communication in Windows 7 and Windows Server 2008 R2](https://docs.microsoft.com/es-es/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/ee126093(v=ws.10))
+
 ## Microsoft Techcommunity
 * [The benefits of Windows 10 Dynamic Update](https://techcommunity.microsoft.com/t5/Windows-IT-Pro-Blog/The-benefits-of-Windows-10-Dynamic-Update/ba-p/467847)
+* [Updating Windows 10 media with Dynamic Update packages](https://techcommunity.microsoft.com/t5/Windows-IT-Pro-Blog/Updating-Windows-10-media-with-Dynamic-Update-packages/ba-p/982477)
+
 ## GitHub
 * [Registry keys for configuring Automatic Updates & WSUS](https://github.com/vFense/vFenseAgent-win/wiki/Registry-keys-for-configuring-Automatic-Updates-&-WSUS)
