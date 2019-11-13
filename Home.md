@@ -44,3 +44,6 @@
 * [Azure for Education](https://azure.microsoft.com/es-es/education/)
 * [In the SCCM Lab](https://sccmf12twice.com/2019/05/in-the-sccm-lab/)
 * [AutomatedLab](https://github.com/AutomatedLab/AutomatedLab)
+
+# Archivos de MSDN
+* [MSDN - Contenido archivado](https://docs.microsoft.com/es-es/archive/)
