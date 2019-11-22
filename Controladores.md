@@ -1,6 +1,7 @@
 Contenido:
 * [HP](#hp)
 * [Dell](#dell)
+* [Lenovo](#lenovo)
 * [Enlaces](#enlaces)
 
 ***
@@ -18,6 +19,8 @@ Contenido:
 * [Dell Command | Deploy Driver Packs for Enterprise Client OS Deployment](https://www.dell.com/support/article/es/es/esdhs1/sln312414/dell-command-deploy-driver-packs-for-enterprise-client-os-deployment)
 * [Dell Client Command Suite](https://Dell.com/Command)
 
+# Lenovo
+* [Set Lenovo BIOS settings through Intune and PowerShell](http://www.systanddeploy.com/2019/11/set-lenovo-bios-settings-through-intune.html)
 
 # Enlaces
 * [Adding drivers using PnPutil](https://www.altrhomb.us/2019/04/24/quick-tip-adding-drivers-using-pnputil/)
