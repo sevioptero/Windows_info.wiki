@@ -7,7 +7,7 @@ Contenido:
 # Eliminar manualmente el Historial de protección de Windows Defender
 Si tras eliminar las amenazas detectadas nos siguen apareciendo en el **Historial de protección** podemos eliminarlas manualmente:
 1. Vamos a **Inicio**, **Configuración**, **Actualización y seguridad**, **Seguridad de Windows**, **Protección contra virus y amenazas**.
-1. En **Configuración de antivirus y protección contra amenazas*, **Administrar la configuración**.
+1. En **Configuración de antivirus y protección contra amenazas**, **Administrar la configuración**.
 1. Deshabilitamos **Protección en tiempo real** y **Protección basada en la nube**.
 1. Ahora eliminamos todo el contenido del siguiente directorio:
    ```
