@@ -1,7 +1,8 @@
 Contenido:
+
 * [Microsoft Deployment Toolkit documentation](#microsoft-deployment-toolkit-documentation)
 * [Windows Deployment with MDT](#windows-deployment-with-mdt)
-* [Microsoft Deployment Toolkit - Easy and Fast Windows Deployment](#microsoft-deployment-toolkit-easy-and-fast-windows-deployment)
+* [Enlaces](#enlaces)
 
 ***
 
@@ -15,5 +16,6 @@ Contenido:
 * [Windows Deployment with MDT – Part 4: Capturing WIM, In-place Upgrade](https://win10.guru/windows-deployment-with-mdt-part-4-capturing-wim-in-place-upgrade/)
 * [Windows Deployment with MDT – Part 5: Add Disks and Partitions](https://win10.guru/windows-deployment-with-mdt-part-5-add-disks-and-partitions/)
 
-# Microsoft Deployment Toolkit - Easy and Fast Windows Deployment
+# Enlaces
 * [Microsoft Deployment Toolkit - Easy and Fast Windows Deployment](https://www.tenforums.com/tutorials/129521-microsoft-deployment-toolkit-easy-fast-windows-deployment.html)
+* [Installing Microsoft Deployment Toolkit and Deploying Windows 10 – From Scratch!](https://gal.vin/2019/11/25/installing-microsoft-deployment-toolkit-and-deploying-windows-10-from-scratch/)
