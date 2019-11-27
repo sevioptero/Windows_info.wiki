@@ -17,5 +17,10 @@ Contenido:
 * [Windows Deployment with MDT – Part 5: Add Disks and Partitions](https://win10.guru/windows-deployment-with-mdt-part-5-add-disks-and-partitions/)
 
 # Enlaces
+## TenForums
 * [Microsoft Deployment Toolkit - Easy and Fast Windows Deployment](https://www.tenforums.com/tutorials/129521-microsoft-deployment-toolkit-easy-fast-windows-deployment.html)
+
+## Mike Galvin
 * [Installing Microsoft Deployment Toolkit and Deploying Windows 10 – From Scratch!](https://gal.vin/2019/11/25/installing-microsoft-deployment-toolkit-and-deploying-windows-10-from-scratch/)
+* [Microsoft Deployment Toolkit & Deploying Windows 10 - From Scratch!
+](https://www.youtube.com/watch?v=IRBOqPEPmLw)
