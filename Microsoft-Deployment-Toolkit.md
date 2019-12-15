@@ -16,6 +16,19 @@ Contenido:
 * [Windows Deployment with MDT – Part 4: Capturing WIM, In-place Upgrade](https://win10.guru/windows-deployment-with-mdt-part-4-capturing-wim-in-place-upgrade/)
 * [Windows Deployment with MDT – Part 5: Add Disks and Partitions](https://win10.guru/windows-deployment-with-mdt-part-5-add-disks-and-partitions/)
 
+# Automatización de despliegues de imágenes Windows con Microsoft Deployment Toolkit y Windows Deployment Services
+* [Instalación Windows Assessment and Deployment Kit (Windows ADK) y Windows PE para ADK](https://blog.ragasys.es/instalacion-windows-assessment-and-deployment-kit-windows-adk-y-windows-pe-para-adk)
+* [Instalación Microsoft Deployment Toolkit (MDT) y Servidor DHCP](https://blog.ragasys.es/instalacion-microsoft-deployment-toolkit-mdt-y-servidor-dhcp)
+* [Instalación y configuración del rol Windows Deployment Services (WDS)](#)
+* [MDT – Crear Deployment Share y Configuraciones iniciales](#)
+* [WDS – Importar imágenes MDT BOOT](#)
+* [MDT – Importar Sistemas Operativos](#)
+* [MDT – Crear Task Sequences](#)
+* [MDT – Añadir aplicaciones](#)
+* [Desplegar un nuevo equipo con WDS-MDT](#)
+* [MDT – Capturar imágenes](#)
+* [MDT – Habilitar Logs](#)
+
 # Enlaces
 ## TenForums
 * [Microsoft Deployment Toolkit - Easy and Fast Windows Deployment](https://www.tenforums.com/tutorials/129521-microsoft-deployment-toolkit-easy-fast-windows-deployment.html)
