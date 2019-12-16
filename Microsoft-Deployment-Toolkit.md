@@ -19,7 +19,7 @@ Contenido:
 # Automatización de despliegues de imágenes Windows con Microsoft Deployment Toolkit y Windows Deployment Services
 * [Instalación Windows Assessment and Deployment Kit (Windows ADK) y Windows PE para ADK](https://blog.ragasys.es/instalacion-windows-assessment-and-deployment-kit-windows-adk-y-windows-pe-para-adk)
 * [Instalación Microsoft Deployment Toolkit (MDT) y Servidor DHCP](https://blog.ragasys.es/instalacion-microsoft-deployment-toolkit-mdt-y-servidor-dhcp)
-* [Instalación y configuración del rol Windows Deployment Services (WDS)](#)
+* [Instalación y configuración del rol Windows Deployment Services (WDS)](https://blog.ragasys.es/instalacion-y-configuracion-del-rol-windows-deployment-services-wds)
 * [MDT – Crear Deployment Share y Configuraciones iniciales](#)
 * [WDS – Importar imágenes MDT BOOT](#)
 * [MDT – Importar Sistemas Operativos](#)
