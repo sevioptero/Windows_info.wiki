@@ -216,3 +216,4 @@ Get-WindowsImage -Mounted | Dismount-WindowsImage -Discard
 * [OSBuild Registry](https://www.osdeploy.com/osbuilder/docs/guides/registry)
 * [OSBuild Templates](https://www.osdeploy.com/osbuilder/docs/guides/templates)
 * [Quick Start Guide Windows 10 WaaS Servicing Updates via OSDBuilder](https://www.moderndeployment.com/quick-start-guide-windows-10-waas-servicing-updates-via-osdbuilder/)
+* [Using OSD Builder to Create a Multi-Language Windows 10 Image](https://deploymentresearch.com/using-osd-builder-to-create-a-multi-language-windows-10-image/)
