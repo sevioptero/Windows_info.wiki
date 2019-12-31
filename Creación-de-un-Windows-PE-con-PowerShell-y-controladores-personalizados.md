@@ -149,3 +149,6 @@ Windows Vista | 6.0
 
 ## SCConfigMgr
 * [Build a WinPE with wireless support](https://www.scconfigmgr.com/2018/03/06/build-a-winpe-with-wireless-support/)
+
+## Syst & Deploy
+* [Add keyboard shortcuts in Windows PE](http://www.systanddeploy.com/2019/12/add-keyboard-shortcuts-in-windows-pe.html)
