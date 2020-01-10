@@ -45,7 +45,7 @@ Lo instalamos con las opciones por defecto.
     | [HideOnlineAccountScreens](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-hideonlineaccountscreens)  | true  |
     | [HideWirelessSetupInOOBE](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-hidewirelesssetupinoobe)   | true  |
     | [ProtectYourPC](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-protectyourpc)             | 1     |
-    | [NetworkLocation](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-networklocation)  | false |
+    | [NetworkLocation](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-networklocation)  | Deprecated |
     | [UnattendEnableRetailDemo](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-oobe-unattendenableretaildemo)  | false |
     | SkipMachineOOBE  | Deprecated |
     | SkipUserOOBE  | Deprecated |
