@@ -25,9 +25,9 @@ Contenido:
 * [WDS – Importar imágenes MDT BOOT](https://blog.ragasys.es/wds-importar-imagenes-mdt-boot)
 * [MDT – Importar Sistemas Operativos](https://blog.ragasys.es/mdt-importar-sistemas-operativos)
 * [MDT – Crear Task Sequences](https://blog.ragasys.es/mdt-crear-task-sequences)
-* [MDT – Añadir aplicaciones](#)
-* [Desplegar un nuevo equipo con WDS-MDT](#)
-* [MDT – Capturar imágenes](#)
+* [MDT – Añadir aplicaciones](https://blog.ragasys.es/mdt-anadir-aplicaciones)
+* [Desplegar un nuevo equipo con WDS-MDT](https://blog.ragasys.es/desplegar-un-nuevo-equipo-con-wds-mdt)
+* [MDT – Capturar imágenes](https://blog.ragasys.es/mdt-capturar-imagenes)
 * [MDT – Habilitar Logs](#)
 
 # Enlaces
