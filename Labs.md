@@ -1,5 +1,7 @@
 Contenido:
 
+* [ConfigMgr: Building a Basic LAB Environment (Sune Thomsen)](#configmgr-building-a-basic-lab-environment-sune-thomsen)
+* [NET-101 : Create a Basic Lab Network – Design](https://sysmansquad.com/2019/12/17/net-101-create-a-basic-lab-network-design/)
 
 ***
 
@@ -8,3 +10,6 @@ Contenido:
 * [2. The Host and Hyper-V Configuration](https://www.osdsune.com/home/blog/2020/configmgr-lab/part-2)
 * [3. Setting up the Domain Controller](https://www.osdsune.com/home/blog/2020/configmgr-lab/part-3)
 * [4. Setting up Microsoft Endpoint Configuration Manager](https://www.osdsune.com/home/blog/2020/configmgr-lab/part-4)
+
+# NET-101 : Create a Basic Lab Network – Design
+* [NET-101 : Create a Basic Lab Network – Design](https://sysmansquad.com/2019/12/17/net-101-create-a-basic-lab-network-design/)
