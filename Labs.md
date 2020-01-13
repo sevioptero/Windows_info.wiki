@@ -1,7 +1,7 @@
 Contenido:
 
 * [ConfigMgr: Building a Basic LAB Environment (Sune Thomsen)](#configmgr-building-a-basic-lab-environment-sune-thomsen)
-* [NET-101 : Create a Basic Lab Network – Design](https://sysmansquad.com/2019/12/17/net-101-create-a-basic-lab-network-design/)
+* [NET-101 : Create a Basic Lab Network – Design](#net-101--create-a-basic-lab-network--design)
 
 ***
 
