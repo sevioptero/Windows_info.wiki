@@ -128,9 +128,19 @@ Para crear una tarea que elimine todas o varias aplicaciones Appx que vienen apr
 ### Habilitar .Net Framework 3.5
 1. Ejecutamos el comando
     ```powershell
-    New-OSBuildTask -TaskName 'Habilitar NetFx3' -EnableNetFX3 
+    New-OSBuildTask -TaskName 'Habilitar NetFx3' -EnableNetFX3
     ```
 1. Nos preguntará por el OSMedia al que se debe aplicar. Lo seleccionamos de la lista.
+
+### Eliminar aplicaciones Appx y habilitar .Net Framework 3.5
+Para crear una tarea que elimine todas o varias aplicaciones Appx que vienen aprovisionadas en la imagen de Windows y habilitar .Net Framework 3.5.
+
+1. Ejecutamos el comando
+    ```powershell
+    New-OSBuildTask -TaskName 'Eliminar Appx y habilita NetFX' -RemoveAppx -EnableNetFX3
+    ```
+1. Nos preguntará por el OSMedia al que se debe aplicar. Lo seleccionamos de la lista.
+1. Nos mostrará una lista de las aplicaciones aprovisionadas en la que seleccionaremos las que queremos que se eliminen.
 
 ### Añadir controladores
 1. Ejecutamos el comando
