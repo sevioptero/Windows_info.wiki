@@ -28,7 +28,7 @@ Contenido:
 * [MDT – Añadir aplicaciones](https://blog.ragasys.es/mdt-anadir-aplicaciones)
 * [Desplegar un nuevo equipo con WDS-MDT](https://blog.ragasys.es/desplegar-un-nuevo-equipo-con-wds-mdt)
 * [MDT – Capturar imágenes](https://blog.ragasys.es/mdt-capturar-imagenes)
-* [MDT – Habilitar Logs](#)
+* [MDT – Habilitar Logs](https://blog.ragasys.es/mdt-habilitar-logs)
 
 # Enlaces
 ## TenForums
