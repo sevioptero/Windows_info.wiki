@@ -152,3 +152,6 @@ Windows Vista | 6.0
 
 ## Syst & Deploy
 * [Add keyboard shortcuts in Windows PE](http://www.systanddeploy.com/2019/12/add-keyboard-shortcuts-in-windows-pe.html)
+
+## Deployment Research
+* [A Good ISO File is a Quiet ISO File](https://deploymentresearch.com/a-good-iso-file-is-a-quiet-iso-file/)
