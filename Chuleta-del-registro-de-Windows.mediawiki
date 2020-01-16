@@ -140,3 +140,6 @@ Los tipos de dato más comunes son:
 
 == Microsoft Support ==
 * [https://support.microsoft.com/es-es/help/4509719/the-system-registry-is-no-longer-backed-up-to-the-regback-folder-start El registro del sistema ya no tiene una copia en la carpeta RegBack a partir de 10 Windows versión 1803]
+
+== Group Policy Search ==
+* [https://gpsearch.azurewebsites.net/ Group Policy Search]
