@@ -30,6 +30,7 @@ Contenido:
 * [MDT – Capturar imágenes](https://blog.ragasys.es/mdt-capturar-imagenes)
 * [MDT – Habilitar Logs](https://blog.ragasys.es/mdt-habilitar-logs)
 
+
 # Enlaces
 ## TenForums
 * [Microsoft Deployment Toolkit - Easy and Fast Windows Deployment](https://www.tenforums.com/tutorials/129521-microsoft-deployment-toolkit-easy-fast-windows-deployment.html)
