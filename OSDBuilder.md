@@ -1,3 +1,22 @@
+Contenido:
+
+* [Actualización de catálogos](#actualización-de-catálogos)
+* [Instalación y mantenimiento de OSDBuilder](#instalación-y-mantenimiento-de-osdbuilder)
+* [Desinstalación](#desinstalación)
+* [Actualización](#actualización)
+* [Establecer ubicación de carpetas](#establecer-ubicación-de-carpetas)
+* [Comprobación](#comprobación)
+* [Importar un OSMedia](#importar-un-osmedia)
+* [Descarga de actualizaciones](#descarga-de-actualizaciones)
+* [Añadir versión actualizada de OneDrive](#añadir-versión-actualizada-de-onedrive)
+* [Actualizar un OSMedia](#actualizar-un-osmedia)
+* [Creación de una nueva tarea](#creación-de-una-nueva-tarea)
+* [Añadir un diseño de Menú inicio personalizado](#añadir-un-diseño-de-menú-inicio-personalizado)
+* [Crear un nuevo sistema operativo](#crear-un-nuevo-sistema-operativo)
+* [Resolver problemas](#resolver-problemas)
+* [Enlaces](#enlaces)
+
+***
 
 # Actualización de catálogos
 OSDBuilder utiliza a [OSDSUS](https://osdsus.osdeploy.com/) para gestionar los catálogos, por lo que antes de empezar a trabajar lo actualizaremos con:
@@ -175,12 +194,12 @@ Al crear el SO nos preguntará por el archivo de la tarea.
 **Referencia:**
 * [New-OSBuildTask](https://osdbuilder.osdeploy.com/#new-osbuildtask)
 
-# Crear un nuevo "sistema operativo"
+# Crear un nuevo sistema operativo
 Una vez tenemos todo a nuestro gusto creamos el sistema operativo, que incluirá todas nuestras personalizaciones.   
 Si queremos que se añadan controladores a la imagen de Windows (por ejemplo de tarjetas de red no soportadas por Windows) debemos copiarlos en la carpeta `OSBuilder\Content\Drivers`.
 
 ## Validación
-Primero validamos tod mediante el comando:
+Primero validamos todo mediante el comando:
 ```powershell
 New-OSBuild
 ```
@@ -190,6 +209,7 @@ Lo solucionamos con el comando:
 ```powershell
 New-OSBuild -Download
 ```
+
 ## Creación
 Cuando ya tenemos todo listo iniciamos la creación.
 ```powershell
