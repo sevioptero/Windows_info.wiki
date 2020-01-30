@@ -8,3 +8,6 @@ Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en 
    sysdm.cpl ,5
    ```
 1. Pulsamos Aceptar.
+
+# Recopilación de trucos y atajos en Windows
+* [Did you know that …? – Some Cool Windows Tips](https://win10.guru/did-you-know-that-some-cool-windows-tips/)
