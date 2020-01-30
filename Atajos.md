@@ -10,4 +10,4 @@ Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en 
 1. Pulsamos Aceptar.
 
 # Recopilación de trucos y atajos en Windows
-* [Did you know that …? – Some Cool Windows Tips](https://win10.guru/did-you-know-that-some-cool-windows-tips/)
+* [What's a computer tip/trick that you think everyone should know?](https://twitter.com/JenMsft/status/1218526323271823360)
