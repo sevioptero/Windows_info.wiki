@@ -13,6 +13,7 @@ Contenido:
 * [Creación de una nueva tarea](#creación-de-una-nueva-tarea)
 * [Añadir un diseño de Menú inicio personalizado](#añadir-un-diseño-de-menú-inicio-personalizado)
 * [Crear un nuevo sistema operativo](#crear-un-nuevo-sistema-operativo)
+* [Creación de medios de instalación](#creación-de-medios-de-instalación)
 * [Resolver problemas](#resolver-problemas)
 * [Enlaces](#enlaces)
 
