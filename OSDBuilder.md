@@ -81,6 +81,12 @@ Si añadimos el parámetro `-Download` se descargarán las actualizaciones, pero
 Update-OSMedia -Download
 ```
 
+Si además añadimos el parámetro `-Execute` se descargarán las actualizaciones y se instalarán.
+
+```powershell
+Update-OSMedia -Download -Execute
+```
+
 **Referencia:**
 
 * [Automatic Download](https://www.osdeploy.com/osdbuilder/docs/basics/windows-updates/automatic-download)
