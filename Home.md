@@ -6,7 +6,7 @@
 * [Unattended Windows Setup Reference](https://docs.microsoft.com/es-es/windows-hardware/customize/desktop/unattend/)
 * [Remove Built-in apps for Windows 10 version 1903](https://www.scconfigmgr.com/2019/05/03/remove-built-in-apps-for-windows-10-version-1903/)
 
-# KMS
+# KMS y licencias
 * [Claves de configuración de cliente KMS](https://docs.microsoft.com/es-es/windows-server/get-started/kmsclientkeys)
 * [KMS Emulator (vlmcsd)](https://github.com/Wind4/vlmcsd/)
 * [vlmcsd](https://hub.docker.com/r/mikolatero/vlmcsd/)
@@ -15,6 +15,7 @@
 * [Activación de la suscripción de Windows 10](https://docs.microsoft.com/es-es/windows/deployment/windows-10-enterprise-subscription-activation)
 * [Microsoft 365 licensing diagrams](https://github.com/AaronDinnage/Licensing)
 * [Unpacking Microsoft 365](https://www.linkedin.com/pulse/unpacking-microsoft-365-aaron-dinnage/)
+* [Windows 10 Digital License explained](https://win10.guru/windows-10-digital-license-explained/)
 
 # Microsoft Store
 * [Reinstalar la Tienda de Windows en Windows 10](https://www.youtube.com/watch?v=FG6gsCTtNMk)
