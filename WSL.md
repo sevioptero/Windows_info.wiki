@@ -118,3 +118,6 @@ Foreach($URL in $URLs){
 
 ## 4sysops
 * [Install Subsystem for Linux 2 (WSL 2) on Windows 10 2004](https://4sysops.com/archives/install-subsystem-for-linux-2-wsl-2-on-windows-10-2004/)
+
+## ubunlog
+* [VcXsrv nos permite usar apps de Linux con interfaz de usuario en Windows 10](https://ubunlog.com/vcxsrv-nos-permite-usar-apps-de-linux-con-interfaz-de-usuario-en-windows-10/)
