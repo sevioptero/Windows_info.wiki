@@ -83,6 +83,7 @@ wmic /namespace:\\root\CIMV2\ path Win32_ComputerSystemProduct get SKUNumber
 
 # Utilidades
 * [WMI Explorer](https://github.com/vinaypamnani/wmie2/)
+* [Windows 10 WMI Explorer Details for Configuration Manager|Intune](https://www.anoopcnair.com/wmi-explorer-sccm-configuration-manager/)
 
 # Referencia
 ## ss64-com
