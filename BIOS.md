@@ -19,3 +19,4 @@ Contenido:
 
 # Enlaces
 * [List and change BIOS settings with PowerShell](http://www.systanddeploy.com/2019/03/list-and-change-bios-settings-with.html)
+* [Firmware and BIOS management scripts](https://github.com/ConfigJon/Firmware-Management)
