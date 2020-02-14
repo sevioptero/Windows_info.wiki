@@ -42,6 +42,7 @@
 * [System Error Codes](https://docs.microsoft.com/es-es/windows/win32/debug/system-error-codes)
 * [Microsoft Error Lookup Tool](https://www.microsoft.com/en-us/download/details.aspx?id=100432)
 * [Microsoft KB Archive Search](https://mskb.pkisolutions.com/kb/search)
+* [Windows Red Team Cheat Sheet](https://morph3sec.com/2019/07/16/Windows-Red-Team-Cheat-Sheet/)
 
 # Formación
 * [Microsoft Learn](https://docs.microsoft.com/es-es/learn/)
