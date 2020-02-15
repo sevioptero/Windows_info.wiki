@@ -1,4 +1,6 @@
 Contenido:
+
+* [Varios](#varios)
 * [Dynamics Update](#dynamics-update)
 * [Enlaces](#enlaces)
 * [Recursos](#recursos)
