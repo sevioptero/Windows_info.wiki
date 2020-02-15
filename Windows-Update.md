@@ -5,6 +5,18 @@ Contenido:
 
 ***
 
+# Varios
+## Consultar el punto de distribución de Windows Update
+Clave:
+```
+HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate
+```
+Nombre:
+```
+WUServer
+```
+
+
 # Dynamics Update
 ## Habilitar Dynamic Update en instalación manual
 Sustituiremos `enable` por `disable` para deshabilitarla.
