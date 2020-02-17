@@ -39,6 +39,7 @@ Sustituiremos `True` por `False` para deshabilitarla.
 * [Mitigación y errores comunes de Windows Update](https://docs.microsoft.com/es-es/windows/deployment/update/windows-update-errors)
 * [Historial de actualizaciones de Windows 10](https://support.microsoft.com/es-es/help/4464619/windows-10-update-history)
 * [Update and Configure the Automatic Updates Client Computer](https://docs.microsoft.com/es-es/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd939900(v=ws.10))
+* [Ocultar actualizaciones de Windows o de controladores](https://support.microsoft.com/es-es/help/4026726/windows-10-hide-updates-or-driver-updates)
 
 # Recursos
 
