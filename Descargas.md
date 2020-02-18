@@ -1,3 +1,5 @@
+# Herramientas de administración remota del servidor para Windows 10
+* [Herramientas de administración remota del servidor para Windows 10](https://www.microsoft.com/es-es/download/details.aspx?id=45520)
 
 # .NET Framework
 * [Download .NET Framework](https://dotnet.microsoft.com/download/dotnet-framework)
