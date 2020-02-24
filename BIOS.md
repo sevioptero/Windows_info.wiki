@@ -5,6 +5,7 @@ Contenido:
    * [Consultar versión de la BIOS del equipo](#consultar-versión-de-la-bios-del-equipo)
    * [Consultar la última versión de la BIOS disponible para el equipo](#consultar-la-última-versión-de-la-bios-disponible-para-el-equipo)
    * [Consultar el modo de inicio del equipo](#consultar-el-modo-de-inicio-del-equipo)
+   * [Descargar el último archivo de BIOS disponible](#descargar-el-último-archivo-de-bios-disponible)
    * [Documentación](#documentación)
 * [Gestión de la BIOS en Lenovo](#gestión-de-la-bios-en-lenovo)
 * [Enlaces](#enlaces)
@@ -32,6 +33,25 @@ Para consultar si el equipo ha iniciado en modo UEFI o en modo Legacy (BIOS):
 ```powershell
 (Get-HPDeviceBootInformation).Mode
 ```
+
+## Descargar el último archivo de BIOS disponible
+```powershell
+Get-HPBIOSUpdates -Download
+```
+El archivo se descargará en `$env:USERPROFILE\Documents`.
+
+También podemos especificar la ruta completa del archivo descargado así:
+```powershell
+Get-HPBIOSUpdates -Download -SaveAs C:\swsetup\BIOS\Bios.BIN
+```
+
+## Aplicar la actualización de la BIOS
+Una vez descargado el archivo de actualización, podemos aplicarlo así:
+```powershell
+Update-HPFirmware -File "C:\swsetup\BIOS\Bios.BIN" -Quiet
+```
+
+El proceso de actualización no se inicia hasta que no se reinicia el equipo.
 
 ## Documentación
 * [PowerShell Gallery - HPCMSL](https://www.powershellgallery.com/packages/HPCMSL)
