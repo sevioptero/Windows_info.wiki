@@ -1,12 +1,28 @@
 Contenido:
 
-* [Gestión de la BIOS en HP](#gestión-de-la-bios-en-hp)
+* [Gestión de la BIOS en HP](#gestión-de-la-bios-en-hp-con-hp-client-management-script-library)
+   * [Consultar versión de la BIOS del equipo](#consultar-versión-de-la-bios-del-equipo)
+   * [Consultar la última versión de la BIOS disponible para el equipo](#consultar-la-última-versión-de-la-bios-disponible-para-el-equipo)
+   * [Documentación](#documentación)
 * [Gestión de la BIOS en Lenovo](#gestión-de-la-bios-en-lenovo)
 * [Enlaces](#enlaces)
 
 ***
 
-# Gestión de la BIOS en HP
+# Gestión de la BIOS en HP con HP Client Management Script Library
+## Consultar versión de la BIOS del equipo
+```powershell
+Get-HPBIOSVersion
+```
+
+## Consultar la última versión de la BIOS disponible para el equipo
+```powershell
+Get-HPBIOSUpdates -Latest
+```
+## Documentación
+* [BIOS and Device](https://developers.hp.com/hp-client-management/doc/bios-and-device)
+
+## Enlaces
 * [HP BIOS Password Management](https://www.configjon.com/hp-bios-password-management/)
 * [Configuring HP BIOS Settings During OSD/IPU](https://ryandengstrom.com/2019/04/22/configuring-hp-bios-settings-during-osd-ipu/)
 * [HP Client Management Script Library](https://ftp.hp.com/pub/caps-softpaq/cmit/hp-cmsl.html)
