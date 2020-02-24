@@ -1,6 +1,7 @@
 Contenido:
 
 * [Gestión de la BIOS en HP](#gestión-de-la-bios-en-hp-con-hp-client-management-script-library)
+   * [Instalar el módulo HPCMSL](#Instalar-el-módulo-hpcmsl)
    * [Consultar versión de la BIOS del equipo](#consultar-versión-de-la-bios-del-equipo)
    * [Consultar la última versión de la BIOS disponible para el equipo](#consultar-la-última-versión-de-la-bios-disponible-para-el-equipo)
    * [Consultar el modo de inicio del equipo](#consultar-el-modo-de-inicio-del-equipo)
@@ -11,6 +12,11 @@ Contenido:
 ***
 
 # Gestión de la BIOS en HP con HP Client Management Script Library
+## Instalar el módulo HPCMSL
+```powershell
+Install-Module -Name HPCMSL
+```
+
 ## Consultar versión de la BIOS del equipo
 ```powershell
 Get-HPBIOSVersion
