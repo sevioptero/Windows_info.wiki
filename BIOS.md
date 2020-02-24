@@ -9,7 +9,7 @@ Contenido:
    * [Aplicar la actualización de la BIOS](#aplicar-la-actualización-de-la-bios)
    * [Documentación](#documentación)
 * [Gestión de la BIOS en Lenovo](#gestión-de-la-bios-en-lenovo)
-* [Gestión de la BIOS en Dell](#-gestión-de-la-biosen-dell)
+* [Gestión de la BIOS en Dell](#gestión-de-la-bios-en-dell)
 * [Enlaces](#enlaces)
 
 ***
