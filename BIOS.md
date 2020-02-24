@@ -54,7 +54,7 @@ Update-HPFirmware -File "C:\swsetup\BIOS\Bios.BIN" -Quiet
 
 El proceso de actualización no se inicia hasta que no se reinicia el equipo.
 
-## Enlaces
+## Documentación
 * [PowerShell Gallery - HPCMSL](https://www.powershellgallery.com/packages/HPCMSL)
 * [BIOS and Device](https://developers.hp.com/hp-client-management/doc/bios-and-device)
 * [HP BIOS Password Management](https://www.configjon.com/hp-bios-password-management/)
