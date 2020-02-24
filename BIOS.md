@@ -3,6 +3,7 @@ Contenido:
 * [Gestión de la BIOS en HP](#gestión-de-la-bios-en-hp-con-hp-client-management-script-library)
    * [Consultar versión de la BIOS del equipo](#consultar-versión-de-la-bios-del-equipo)
    * [Consultar la última versión de la BIOS disponible para el equipo](#consultar-la-última-versión-de-la-bios-disponible-para-el-equipo)
+   * [Consultar el modo de inicio del equipo](#consultar-el-modo-de-inicio-del-equipo)
    * [Documentación](#documentación)
 * [Gestión de la BIOS en Lenovo](#gestión-de-la-bios-en-lenovo)
 * [Enlaces](#enlaces)
@@ -19,6 +20,13 @@ Get-HPBIOSVersion
 ```powershell
 Get-HPBIOSUpdates -Latest
 ```
+
+## Consultar el modo de inicio del equipo
+Para consultar si el equipo ha iniciado en modo UEFI o en modo Legacy (BIOS):
+```powershell
+(Get-HPDeviceBootInformation).Mode
+```
+
 ## Documentación
 * [BIOS and Device](https://developers.hp.com/hp-client-management/doc/bios-and-device)
 
