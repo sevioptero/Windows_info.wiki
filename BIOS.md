@@ -34,7 +34,9 @@ Para consultar si el equipo ha iniciado en modo UEFI o en modo Legacy (BIOS):
 ```
 
 ## Documentación
+* [PowerShell Gallery - HPCMSL](https://www.powershellgallery.com/packages/HPCMSL)
 * [BIOS and Device](https://developers.hp.com/hp-client-management/doc/bios-and-device)
+
 
 ## Enlaces
 * [HP BIOS Password Management](https://www.configjon.com/hp-bios-password-management/)
