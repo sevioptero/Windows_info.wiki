@@ -6,6 +6,7 @@ Contenido:
    * [Consultar la última versión de la BIOS disponible para el equipo](#consultar-la-última-versión-de-la-bios-disponible-para-el-equipo)
    * [Consultar el modo de inicio del equipo](#consultar-el-modo-de-inicio-del-equipo)
    * [Descargar el último archivo de BIOS disponible](#descargar-el-último-archivo-de-bios-disponible)
+   * [Aplicar la actualización de la BIOS](#aplicar-la-actualización-de-la-bios)
    * [Documentación](#documentación)
 * [Gestión de la BIOS en Lenovo](#gestión-de-la-bios-en-lenovo)
 * [Enlaces](#enlaces)
