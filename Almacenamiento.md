@@ -1,6 +1,9 @@
 # TRIM y SSD
 * [Windows: TRIM, SSD](https://www.sysadmit.com/2019/03/windows-trim-ssd.html)
 
+# REAgentC
+* [REAgentC command-line options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/reagentc-command-line-options)
+
 # Referencia
 ## Microsoft Docs:
 * [Hard drives and partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/hard-drives-and-partitions).
