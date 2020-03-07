@@ -34,6 +34,7 @@
 * [Security baseline (FINAL) for Windows 10 v1909 and Windows Server v1909](https://techcommunity.microsoft.com/t5/Microsoft-Security-Baselines/Security-baseline-FINAL-for-Windows-10-v1909-and-Windows-Server/ba-p/1023093)
 * [Global threat activity](https://www.microsoft.com/en-us/wdsi/threats)
 * [Microsoft Security Baselines](https://techcommunity.microsoft.com/t5/microsoft-security-baselines/bd-p/Security-Baselines)
+* [Local Administrator Password Solution (LAPS)](https://www.microsoft.com/en-us/download/details.aspx?id=46899)
 
 # Varios
 * [Información de versión de Windows 10](https://docs.microsoft.com/es-es/windows/release-information/)
