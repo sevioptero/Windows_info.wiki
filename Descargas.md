@@ -25,7 +25,7 @@
 
 # Windows Management Framework
 * [Windows Management Framework](https://docs.microsoft.com/es-es/powershell/wmf/overview)
-* [Instalación y configuración de WMF 5.1](https://docs.microsoft.com/es-es/powershell/wmf/5.1/install-configure)
+* [Instalación y configuración de WMF 5.1](https://docs.microsoft.com/es-es/powershell/scripting/wmf/setup/install-configure)
 
 # Windows Update
 * [Catálogo de Microsoft Update](https://www.catalog.update.microsoft.com)
