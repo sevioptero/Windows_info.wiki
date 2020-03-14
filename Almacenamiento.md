@@ -4,6 +4,11 @@
 # REAgentC
 * [REAgentC command-line options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/reagentc-command-line-options)
 
+# Almacenamiento reservado de Windows
+* [DISM Reserved Storage Command-line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/dism-storage-reserve)
+* [Windows 10 and reserved storage](https://techcommunity.microsoft.com/t5/storage-at-microsoft/windows-10-and-reserved-storage/ba-p/428327)
+* [How to Check Reserved Storage Size in Windows 10](https://www.tenforums.com/tutorials/124859-check-reserved-storage-size-windows-10-a.html)
+
 # Referencia
 ## Microsoft Docs:
 * [Hard drives and partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/hard-drives-and-partitions).
