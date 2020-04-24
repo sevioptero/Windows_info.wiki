@@ -145,3 +145,6 @@ Hecho esto, eliminamos el archivo install.wim del directorio sources del medio d
 
 ## Mike's Tech Blog
 * [Optimizing Win10 OS Upgrade WIM Sizes](https://miketerrill.net/2018/06/23/optimizing-win10-os-upgrade-wim-sizes/)
+
+## 4sysops
+* [Create a customized Windows 10 image using PowerShell and Hyper-V](https://4sysops.com/archives/create-a-customized-windows-10-image-using-powershell-and-hyper-v/)
