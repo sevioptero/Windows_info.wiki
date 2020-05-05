@@ -35,3 +35,4 @@
 Permite crear un USB que inicia desde archivos ISO.
 * [Ventoy](https://www.ventoy.net/)
 * [GitHub - Ventoy](https://github.com/ventoy/Ventoy)
+* [GitHub - Ventoy (Releases)](https://github.com/ventoy/Ventoy/releases)
