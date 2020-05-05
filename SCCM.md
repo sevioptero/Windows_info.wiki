@@ -12,3 +12,4 @@ Contenido:
 * [SCCM 1902 Install Guide Using Baseline Media](https://www.prajwaldesai.com/sccm-1902-install-guide-using-baseline-media/)
 * [Complete SCCM Installation Guide and Configuration](https://www.systemcenterdudes.com/complete-sccm-installation-guide-and-configuration/)
 * [Justin Chalfant's SCCM Guides](https://setupconfigmgr.com/)
+* [Upgrade Windows devices to a new edition with Configuration Manager](https://docs.microsoft.com/es-es/mem/configmgr/compliance/deploy-use/upgrade-windows-version)
