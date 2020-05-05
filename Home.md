@@ -50,6 +50,7 @@
 * [Microsoft Learn](https://docs.microsoft.com/es-es/learn/)
 * [Microsoft Hands-on Labs](https://www.microsoft.com/handsonlabs/)
 * [Kit de laboratorio de dispositivo con tecnología de Microsoft 365](https://www.microsoft.com/es-es/itpro/m365-powered-device-lab-kit)
+* [Kit de laboratorio de implementación para Windows y Office](https://docs.microsoft.com/es-es/microsoft-365/enterprise/modern-desktop-deployment-and-management-lab)
 * [Azure for Education](https://azure.microsoft.com/es-es/education/)
 * [In the SCCM Lab](https://sccmf12twice.com/2019/05/in-the-sccm-lab/)
 * [AutomatedLab](https://github.com/AutomatedLab/AutomatedLab)
