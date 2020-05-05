@@ -12,6 +12,7 @@ Contenido:
 * [HP Client Management Solutions - Downloads](https://www8.hp.com/us/en/ads/clientmanagement/download.html)
 * [HP Client Management Docs](https://developers.hp.com/hp-client-management/doc/client-management-script-library)
 * [Automating HP SoftPaq Repository Updates Using PowerShell](https://ryandengstrom.com/2019/04/09/automating-hp-softpaq-repository-updates-using-powershell/)
+* [Packaging UWP drivers for deployment in SCCM](https://developers.hp.com/hp-client-management/blog/packaging-uwp-drivers-deployment-sccm)
 
 
 # Dell
