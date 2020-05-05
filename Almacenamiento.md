@@ -30,3 +30,8 @@
 ## Pete Batard
 * [UEFI:NTFS - Boot NTFS partitions from UEFI](https://github.com/pbatard/uefi-ntfs)
 * [Adding a driver to a UEFI firmware](https://github.com/pbatard/efifs/wiki/Adding-a-driver-to-a-UEFI-firmware)
+
+## Ventoy
+Permite crear un USB que inicia desde archivos ISO.
+* [Ventoy](https://www.ventoy.net/)
+* [GitHub - Ventoy](https://github.com/ventoy/Ventoy)
