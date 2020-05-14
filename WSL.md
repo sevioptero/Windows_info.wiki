@@ -97,7 +97,7 @@ Foreach($URL in $URLs){
 
 # Referencia
 ## Microsoft Docs
-* [Windows Subsystem for Linux Documentation](https://docs.microsoft.com/es-es/windows/wsl/about)
+* [Documentación del subsistema de Windows para Linux](https://docs.microsoft.com/es-es/windows/wsl/)
 * [WSL 2](https://docs.microsoft.com/es-es/windows/wsl/wsl2-index)
 * [Release notes](https://docs.microsoft.com/es-es/windows/wsl/release-notes)
 
