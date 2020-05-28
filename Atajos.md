@@ -1,6 +1,10 @@
 # Lanzar el Administrador de tareas
 [Ctrl] + [Shift] + [Esc]
 
+# Reiniciar driver gráfico de Windows
+[WIN] + [Ctrl] + [Shift] + [B]
+
+
 # Abrir un applet de Windows en una pestaña determinada
 Podemos abrir un applet de Windows (archivos con extensión CPL) en una determinada pestaña si pulsamos `Windows` + `R`, escribimos el nombre del applet, un espacio, una coma y el número de la pestaña que queremos ver.
 
