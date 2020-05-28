@@ -54,6 +54,7 @@ Dism /Online /Import-DefaultAppAssociations:D:\AppAssoc.xml
 * [Windows 10 DISM Command-Line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deployment-image-servicing-and-management--dism--command-line-options)
 * [Windows Full Flash Update (FFU) images](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/deploy-windows-using-full-flash-update--ffu)
 * [Export or Import Default Application Associations](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/export-or-import-default-application-associations)
+* [DISM Reserved Storage Command-line Options](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/dism-storage-reserve)
 
 
 ## MSDN
