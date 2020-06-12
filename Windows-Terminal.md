@@ -9,3 +9,4 @@
 ## Microsoft Docs
 * [¿Qué es Terminal Windows?](https://docs.microsoft.com/es-es/windows/terminal/)
 * [Paneles de Terminal Windows](https://docs.microsoft.com/es-es/windows/terminal/panes)
+* [Configuración global de Terminal Windows](https://docs.microsoft.com/es-es/windows/terminal/customize-settings/global-settings)
