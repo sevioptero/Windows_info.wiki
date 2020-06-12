@@ -20,6 +20,7 @@ Contenido:
 * [Dell Command | Deploy Driver Packs for Enterprise Client OS Deployment](https://www.dell.com/support/article/es/es/esdhs1/sln312414/dell-command-deploy-driver-packs-for-enterprise-client-os-deployment)
 * [Dell Client Command Suite](https://Dell.com/Command)
 * [Dell Command | Update](https://www.dell.com/support/home/es/es/esbsdt1/drivers/driversdetails?driverid=x79n4)
+* [Dell CatalogPC.cab](http://downloads.dell.com/catalog/)
 
 # Lenovo
 * [Set Lenovo BIOS settings through Intune and PowerShell](http://www.systanddeploy.com/2019/11/set-lenovo-bios-settings-through-intune.html)
