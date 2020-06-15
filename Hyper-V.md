@@ -1,6 +1,7 @@
 Contenido:
 * [Ubicaciones de archivos por defecto en Hyper-V Desktop](#ubicaciones-de-archivos-por-defecto-en-hyper-v-desktop)
 * [Cambiar ubicaciones](#cambiar-ubicaciones)
+* [Create a customized Windows 10 image using PowerShell and Hyper-V](https://4sysops.com/archives/create-a-customized-windows-10-image-using-powershell-and-hyper-v/)
 
 ***
 
