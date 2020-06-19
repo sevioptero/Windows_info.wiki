@@ -1,10 +1,21 @@
 Contenido:
 
+* [Ubicación de las plantillas .adml y .admx](#ubicación-de-las-plantillas-adml-y-admx)
 * [Configurar las cuentas de usuario silenciosamente en OneDrive](#configurar-las-cuentas-de-usuario-silenciosamente-en-onedrive)
 * [Eliminar la configuración de OneDrive](#eliminar-la-configuración-de-onedrive)
 * [Referencia](#referencia)
 
 ***
+
+# Ubicación de las plantillas .adml y .admx
+En una instalación por usuario (opción por defecto):
+```batch
+%localappdata%\Microsoft\OneDrive\VERSION\adm
+```
+En una instalación por equipo:
+```batch
+"%ProgramFiles(x86)%\Microsoft OneDrive\VERSION\adm"
+```
 
 # Configurar las cuentas de usuario silenciosamente en OneDrive
 ## Desde PowerShell
@@ -127,4 +138,5 @@ else {
 * [Mover en modo silencioso carpetas conocidas de Windows a OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy#silently-move-windows-known-folders-to-onedrive)
 * [Buscar el identificador de inquilino de Office 365](https://docs.microsoft.com/es-es/onedrive/find-your-office-365-tenant-id)
 * [Listado de directivas configurables en OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy#list-of-policies)
+* [Usar la directiva de grupo para controlar la configuración de sincronización de OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy)
 * [Top 5 tips for efficiently deploying and configuring OneDrive](https://techcommunity.microsoft.com/t5/Microsoft-OneDrive-Blog/Top-5-tips-for-efficiently-deploying-and-configuring-OneDrive/ba-p/913188)
