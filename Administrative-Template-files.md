@@ -20,6 +20,7 @@ Contenido:
 
 # Windows
 ## Windows 10
+* [Administrative Templates (.admx) for Windows 10 May 2020 Update (2004)](https://www.microsoft.com/en-us/download/101445)
 * [Administrative Templates (.admx) for Windows 10 November 2019 Update (1909)](https://www.microsoft.com/en-us/download/100591)
 * [Administrative Templates (.admx) for Windows 10 May 2019 Update (1903)](https://www.microsoft.com/es-es/download/details.aspx?id=58495).
 * [Administrative Templates (.admx) for Windows 10 October 2018 Update (1809)](https://www.microsoft.com/en-us/download/details.aspx?id=57576).
