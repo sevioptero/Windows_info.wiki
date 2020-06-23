@@ -6,6 +6,7 @@
 * [Windows Protocols](https://docs.microsoft.com/es-es/openspecs/windows_protocols/ms-winprotlp/)
 * [Unattended Windows Setup Reference](https://docs.microsoft.com/es-es/windows-hardware/customize/desktop/unattend/)
 * [Remove Built-in apps for Windows 10 version 1903](https://www.scconfigmgr.com/2019/05/03/remove-built-in-apps-for-windows-10-version-1903/)
+* [Entorno de desarrollo de Windows](https://docs.microsoft.com/es-es/windows/dev-environment/)
 
 # KMS y licencias
 * [Claves de configuración de cliente KMS](https://docs.microsoft.com/es-es/windows-server/get-started/kmsclientkeys)
