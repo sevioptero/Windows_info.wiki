@@ -45,6 +45,7 @@
 * [Microsoft Error Lookup Tool](https://www.microsoft.com/en-us/download/details.aspx?id=100432)
 * [Microsoft KB Archive Search](https://mskb.pkisolutions.com/kb/search)
 * [Windows Red Team Cheat Sheet](https://morph3sec.com/2019/07/16/Windows-Red-Team-Cheat-Sheet/)
+* [Pósteres del proceso de implementación de Windows 10](https://docs.microsoft.com/es-es/windows/deployment/windows-10-deployment-posters)
 
 # Formación
 * [Microsoft Learn](https://docs.microsoft.com/es-es/learn/)
