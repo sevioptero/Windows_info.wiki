@@ -4,6 +4,7 @@
 # .NET Framework
 * [Download .NET Framework](https://dotnet.microsoft.com/download/dotnet-framework)
 * [How to Install .NET Framework 3.5 in Windows 10](https://www.tenforums.com/tutorials/140142-install-net-framework-3-5-windows-10-a.html)
+* [Download .NET Core](https://dotnet.microsoft.com/download/dotnet-core/)
 
 # Microsoft Baseline Security Analyzer
 * [Microsoft Baseline Security Analyzer](https://www.microsoft.com/en-us/download/details.aspx?id=19892)
