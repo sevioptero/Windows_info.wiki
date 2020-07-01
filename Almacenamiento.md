@@ -17,6 +17,10 @@
 * [Windows and GPT FAQ](https://docs.microsoft.com/es-es/previous-versions/windows/hardware/design/dn640535(v=vs.85))
 * [Sample: Configure UEFI/GPT-Based Hard Drive Partitions by Using Windows PE and DiskPart](https://docs.microsoft.com/es-es/previous-versions/windows/it-pro/windows-8.1-and-8/hh825686(v=win.10))
 
+## Windows File Recovery
+* [Microsoft Store - Windows File Recovery](https://www.microsoft.com/es-es/p/app/9n26s50ln705)
+* [Recover lost files on Windows 10](https://support.microsoft.com/es-es/help/4538642/windows-10-restore-lost-files)
+
 ## Mike Terrill
 * [USB Flash Drives, UEFI and large WIMs](https://miketerrill.net/2016/10/16/usb-flash-drives-uefi-and-large-wims/)
 * [Create multiple partitions on ANY USB Flash Drive](https://miketerrill.net/2016/11/21/create-multiple-partitions-on-any-usb-flash-drive/)
