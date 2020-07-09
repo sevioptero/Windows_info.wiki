@@ -14,6 +14,8 @@ Contenido:
    * [Microsoft Desktop Optimization Pack](#microsoft-desktop-optimization-pack)
    * [Citrix Receiver](#citrix-receiver)
    * [Adobe Acrobat](#adobe-acrobat)
+* [Notas sobre las políticas](#notas-sobre-las-políticas)
+   * [Ubicación](#ubicación)
 * [Enlaces](#enlaces)
 
 ***
