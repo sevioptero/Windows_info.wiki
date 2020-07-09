@@ -76,6 +76,10 @@ copy /Y %localappdata%\Microsoft\OneDrive\%Version%\adm\es\OneDrive.adml %windir
 * [Adobe adds Group Policy Administrative Templates to Adobe Acrobat and Reader DC](https://www.404techsupport.com/2015/07/15/adobeacrobat-readerdc-grouppolicy/).
 * [Adobe Acrobat ADM Template (ftp)](ftp://ftp.adobe.com/pub/adobe/acrobat/win/AcrobatDC/misc/AcrobatADMTemplate.zip).
 
+# Notas sobre las políticas
+## Ubicación
+Cuando se configura una política desde GPEDIT.MSC se modifica el registro de Windows. Además se crea dentro de `C:\Windows\System32\GroupPolicy\Machine\' o de `C:\Windows\System32\GroupPolicy\User\' los archivos `comment.cmtx` y `Registry.pol` que contienen información de las políticas aplicadas. Si eliminamos esos directorios se eliminan las políticas aplicadas.
+
 # Enlaces
 * [GetADMX - Group Policy Administrative Templates Catalog](https://getadmx.com/).
 
