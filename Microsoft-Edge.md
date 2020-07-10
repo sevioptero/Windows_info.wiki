@@ -9,6 +9,19 @@ Contenido:
 * [Download New Microsoft Edge](https://www.microsoft.com/en-us/edge)
 * [Download and deploy the new Microsoft Edge for business](https://www.microsoft.com/en-us/edge/business/download)
 
+## Descargador de la última versión estable
+```powershell
+Invoke-WebRequest -Uri "https://edgeupdates.microsoft.com/api/products?view=enterprise" -OutFile "EdgeReleases.json"
+
+$Platform = ((Get-Content -Path .\EdgeReleases.json | ConvertFrom-Json)[2]).Releases[1].Platform
+$Architecture = ((Get-Content -Path .\EdgeReleases.json | ConvertFrom-Json)[2]).Releases[1].Architecture
+$ProductVersion = ((Get-Content -Path .\EdgeReleases.json | ConvertFrom-Json)[2]).Releases[1].ProductVersion
+$URL = ((Get-Content -Path .\EdgeReleases.json | ConvertFrom-Json)[2]).Releases[1].Artifacts[0].Location
+
+Write-Host "Descargando Microsoft Edge para $Platform $Architecture version $ProductVersion"
+Invoke-WebRequest -Uri $URL -OutFile "MicrosoftEdgeEnterpriseX64.msi"
+```
+
 # Documentación
 ## Microsoft Docs
 * [Microsoft Edge documentation](https://docs.microsoft.com/es-es/deployedge/)
