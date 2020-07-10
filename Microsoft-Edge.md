@@ -21,6 +21,9 @@ $URL = ((Get-Content -Path .\EdgeReleases.json | ConvertFrom-Json)[2]).Releases[
 Write-Host "Descargando Microsoft Edge para $Platform $Architecture version $ProductVersion"
 Invoke-WebRequest -Uri $URL -OutFile "MicrosoftEdgeEnterpriseX64.msi"
 ```
+Fuente:
+* [Using PowerShell to download Edge Chromium for Business](https://deploymentresearch.com/using-powershell-to-download-edge-chromium-for-business/)
+
 
 # Documentación
 ## Microsoft Docs
