@@ -43,6 +43,9 @@ Para ver qué versión de WSL usa cada distribución instalada usaremos:
 wsl -l -v
 ```
 
+# Interfaz gráfica en Ubunto sobre WSL2
+* [WSL2 Ubuntu GUI](https://www.youtube.com/watch?v=IL7Jd9rjgrM)
+
 # WSL 1
 ## Instalación de Windows Subsystem for Linux en Windows
 1. En **Programas y características**, **Activar y desactivar características de Windows** activamos el **Subsistema de Windows para Linux**. Reiniciamos.
