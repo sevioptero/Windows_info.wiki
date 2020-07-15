@@ -74,3 +74,4 @@ El proceso de actualización no se inicia hasta que no se reinicia el equipo.
 # Enlaces
 * [List and change BIOS settings with PowerShell](http://www.systanddeploy.com/2019/03/list-and-change-bios-settings-with.html)
 * [Firmware and BIOS management scripts](https://github.com/ConfigJon/Firmware-Management)
+* [GetBIOS module new version - List BIOS Settings from local or remote computer](http://www.systanddeploy.com/2020/07/getbios-module-new-version-list-bios.html)
