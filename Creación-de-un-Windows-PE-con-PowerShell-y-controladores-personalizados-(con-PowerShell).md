@@ -25,7 +25,7 @@ Contenido
    ```Batchfile
    CopyPE AMD64 C:\WinPE
    ```
-1. Si queremos, podemos comprobar la imagen de inicio:
+1. Si queremos, podemos comprobar la imagen de inicio desde una consola de PowerShell:
    ```powershell
    Get-WindowsImage -ImagePath "C:\WinPE\media\sources\boot.wim"
    ```
