@@ -101,7 +101,7 @@ Contenido
    X:\Windows\system32\WindowsPowerShell\v1.0\powershell
    ```
 
-## Añadir Dism e ImageX.
+## Añadir Dism e ImageX
 1. Montamos la imagen de inicio:
    ```powershell
    Mount-WindowsImage -ImagePath "C:\WinPE\media\sources\boot.wim" -Path "C:\WinPE\mount" -Index 1
