@@ -126,13 +126,13 @@ Si al desmontar la imagen da error, eliminamos manualmente el contenido del dire
    ```
 
 ## Generar el medio de instalación en formato ISO
-1. Ejecutamos el comando:
+1. Iniciamos como **Administrador** el programa **Deployment and Imaging Tools** o **Entorno de herramientas de implementación y creación de imágenes**:
    ```Batchfile
    MakeWinPEMedia /ISO C:\WinPE C:\WinPE\MyWinPE.iso
    ```
 
 ## Generar el medio de instalación en un pendrive
-1. Ejecutamos el comando:
+1. Iniciamos como **Administrador** el programa **Deployment and Imaging Tools** o **Entorno de herramientas de implementación y creación de imágenes**:
    ```Batchfile
    MakeWinPEMedia /UFD C:\WinPE E:
    ```
