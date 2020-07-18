@@ -96,7 +96,7 @@ Contenido
    Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\es-es\WinPE-DismCmdlets_es-es.cab"
    Dismount-WindowsImage -Path "$PEDir\mount" -Save
    ```
-1. Iniciamos PowerShell con el siguiente comando:
+1. Para iniciar PowerShell desde el entorno de Windows PE lo haremos con el siguiente comando:
    ```Batchfile
    X:\Windows\system32\WindowsPowerShell\v1.0\powershell
    ```
