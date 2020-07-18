@@ -112,15 +112,7 @@ Contenido
    New-Item -Path "C:\WinPE\mount\Windows\DISM" -ItemType Directory -Force
    robocopy "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" "C:\WinPE\mount\Windows\DISM"
    ```
-   
-1. Añadimos ImageX.exe.
-   
-   ```
-   xcopy "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" WinPE\mount\DISM /E /I
-   ```
-   
-   
-   
+     
 1. Una vez hayamos terminado, y si no queremos seguir modificando la imagen, la desmontamos confirmando los cambios.
    
    ```powershell
