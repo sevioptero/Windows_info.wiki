@@ -3,6 +3,7 @@ Contenido:
 * [Ubicación de las plantillas .adml y .admx](#ubicación-de-las-plantillas-adml-y-admx)
 * [Configurar las cuentas de usuario silenciosamente en OneDrive](#configurar-las-cuentas-de-usuario-silenciosamente-en-onedrive)
 * [Eliminar la configuración de OneDrive](#eliminar-la-configuración-de-onedrive)
+* [Deshabilitar las notificaciones de OneDrive](#deshabilitar-las-notificaciones-de-onedrive)
 * [Referencia](#referencia)
 
 ***
@@ -129,6 +130,11 @@ if (Test-Path ($rutaRegistro)) {
 else {
     Write-Host "[$env:COMPUTERNAME] No existe configuración silenciosa de OneDrive para la Empresa" -ForegroundColor Red -BackgroundColor Black
 }
+```
+
+# Deshabilitar las notificaciones de OneDrive
+```
+HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Notifications\Settings\Microsoft.SkyDrive.Desktop\Enabled = 0 (DWORD)
 ```
 
 # Referencia
