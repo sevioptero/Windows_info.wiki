@@ -122,6 +122,7 @@ Los tipos de dato más comunes son:
 == Eliminar un valor de una clave del registro sin confirmación ==
 <source lang="batch">reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f</source>
 
+= Trabajar con hives externos =
 == Consultar el registro de otro equipo ==
 Si queremos leer el registro de otro equipo, o de un equipo que no inicia Windows, podemos hacerlo montando el hive. Para ello debemos conocer la ruta del archivo del hive.
 Cargamos el archivo del registro en HKLM\WINPE.
