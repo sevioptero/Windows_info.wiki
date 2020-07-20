@@ -122,6 +122,19 @@ Los tipos de dato más comunes son:
 == Eliminar un valor de una clave del registro sin confirmación ==
 <source lang="batch">reg DELETE HKLM\SOFTWARE\MiClave /v MiValor2 /f</source>
 
+== Consultar el registro de otro equipo ==
+Si queremos leer el registro de otro equipo, o de un equipo que no inicia Windows, podemos hacerlo montando el hive. Para ello debemos conocer la ruta del archivo del hive.
+Cargamos el archivo del registro en HKLM\WINPE.
+<source lang="batch">
+reg load HKLM\WINPE\ "C:\WinPE\mount\Windows\System32\config\SOFTWARE"
+</source>
+
+Hacemos las consultas que queramos al registro montado:
+<source lang="batch">reg query "HKLM\WINPE\Microsoft\Windows NT\CurrentVersion" /v "CurrentBuild"</source>
+
+Una vez hechas las consultas descargamos el archivo de registro:
+<source lang="batch">reg unload HKLM\WINPE</source>
+
 = Recursos =
 == Microsoft Docs ==
 * [https://docs.microsoft.com/es-es/windows/desktop/sysinfo/registry-hives Registry Hives]
