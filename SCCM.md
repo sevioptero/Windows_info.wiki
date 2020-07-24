@@ -1,12 +1,10 @@
 Contenido:
 
-* [Azure](#azure)
+
 * [Enlaces](#enlaces)
 
 ***
 
-# Azure
-* [Iconos de la arquitectura de Azure](https://docs.microsoft.com/es-es/azure/architecture/icons/)
 
 # Enlaces
 * [System Center Configuration Manager](https://docs.microsoft.com/es-es/sccm/)
