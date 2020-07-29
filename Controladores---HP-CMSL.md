@@ -17,6 +17,20 @@ Install-Module -Name HPCMSL -Force -AcceptLicense -SkipPublisherCheck -AllowClob
 ```
 
 # Gestión de la BIOS y del dispositivo
+## Comprobar la versión de la BIOS del sistema
+```powershell
+Get-HPBIOSVersion
+```
+
+## Comprobar si la versión de la BIOS del sistema es la última disponible
+Devuelve True si está actualizada y False si no lo está.
+```powershell
+Get-HPBIOSUpdates -Check
+```
+# Comprobar la última versión de BIOS disponible para el sistema
+```powershell
+Get-HPBIOSUpdates -Latest
+```
 
 * [BIOS and Device](https://developers.hp.com/hp-client-management/doc/bios-and-device)
 
