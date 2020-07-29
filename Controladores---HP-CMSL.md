@@ -13,7 +13,7 @@ Se descarga desde la [Download Library](https://www8.hp.com/us/en/ads/clientmana
 También está disponible en la [PowerShell Gallery](https://www.powershellgallery.com/packages/HPCMSL/), aunque puede que esté menos actualizado.
 
 ```powershell
-Install-Module -Name HPCMSL -Force -AcceptLicense
+Install-Module -Name HPCMSL -Force -AcceptLicense -SkipPublisherCheck -AllowClobber
 ```
 
 # Gestión de la BIOS y del dispositivo
