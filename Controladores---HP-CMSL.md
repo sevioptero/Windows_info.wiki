@@ -27,10 +27,16 @@ Devuelve True si está actualizada y False si no lo está.
 ```powershell
 Get-HPBIOSUpdates -Check
 ```
-# Comprobar la última versión de BIOS disponible para el sistema
+## Comprobar la última versión de BIOS disponible para el sistema
 ```powershell
 Get-HPBIOSUpdates -Latest
 ```
+
+## Actualizar la BIOS a la última versión disponible para ese equipo
+```powershell
+Get-HPBIOSUpdates -Flash -Force
+```
+
 
 * [BIOS and Device](https://developers.hp.com/hp-client-management/doc/bios-and-device)
 
