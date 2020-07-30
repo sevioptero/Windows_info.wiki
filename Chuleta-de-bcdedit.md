@@ -97,3 +97,4 @@ bcdedit /set {NewGUID} systemroot \windows
 
 ## Win10-guru
 * [Make Windows Boot menu work for you](https://win10.guru/make-windows-boot-menu-work-for-you/)
+* [Native Boot VHD – One-Click Deployment](https://win10.guru/native-boot-vhd-one-click-deployment/)
