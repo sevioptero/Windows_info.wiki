@@ -17,6 +17,7 @@
 
 # Visual Studio C++ Redistributable
 * [Descargas más recientes compatibles de Visual C++](https://support.microsoft.com/es-es/help/2977003/the-latest-supported-visual-c-downloads)
+* [VcRedist](https://docs.stealthpuppy.com/docs/vcredist)
 
 # Windows ADK
 * [Windows ADK - Download and install](https://docs.microsoft.com/es-es/windows-hardware/get-started/adk-install)
