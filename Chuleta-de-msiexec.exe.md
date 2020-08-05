@@ -55,5 +55,8 @@ Get-CimInstance -ClassName Win32_Product -Filter "Name Like '%IBM SPSS%'" | Sele
 # MSIX
 * [MSIX Commander V1.0.0 released](https://blog.basevision.ch/2019/03/msix-commander-v1-0-0-released-get-it-for-free/)
 
+# Empaquetadores de MSI
+* [Master Packager](https://www.masterpackager.com/)
+
 # Enlaces
 * [Deploy Win32 Application in Intune](https://configgirl.com/2018/12/23/deploy-win32-application-in-intune/).
