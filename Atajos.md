@@ -16,5 +16,13 @@ Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en 
    ```
 1. Pulsamos Aceptar.
 
+# Acceso rápido a Obtener acceso a trabajo o escuela
+1. Pulsamos `Windows` + `R`.
+1. Escribimos:
+   ```
+   ms-settings:workplace
+   ```
+1. Pulsamos Aceptar.
+
 # Recopilación de trucos y atajos en Windows
 * [What's a computer tip/trick that you think everyone should know?](https://twitter.com/JenMsft/status/1218526323271823360)
