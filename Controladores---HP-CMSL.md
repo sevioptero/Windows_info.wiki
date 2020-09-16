@@ -44,3 +44,4 @@ Get-HPBIOSUpdates -Flash -Force
 
 * [HP Client Management Script Library](https://developers.hp.com/hp-client-management/doc/client-management-script-library)
 * [HP Client Management Script Library - FAQ](https://developers.hp.com/hp-client-management/doc/FAQ)
+* [Installing the HP Client Management Script Library](https://www.configjon.com/installing-the-hp-client-management-script-library/)
