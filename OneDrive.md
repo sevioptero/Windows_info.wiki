@@ -139,6 +139,7 @@ HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Notifications\Settings\Microsoft.
 
 # Referencia
 ## Microsoft Docs
+* [Guía de OneDrive para empresas](https://docs.microsoft.com/es-es/onedrive/plan-onedrive-enterprise)
 * [Configurar las cuentas de usuario silenciosamente](https://docs.microsoft.com/es-es/onedrive/use-silent-account-configuration)
 * [Iniciar la sesión de los usuarios en modo silencioso en el cliente de sincronización de OneDrive con sus credenciales de Windows](https://docs.microsoft.com/es-es/onedrive/use-group-policy#silently-sign-in-users-to-the-onedrive-sync-client-with-their-windows-credentials)
 * [Mover en modo silencioso carpetas conocidas de Windows a OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy#silently-move-windows-known-folders-to-onedrive)
