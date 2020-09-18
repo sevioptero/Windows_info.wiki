@@ -20,6 +20,7 @@
 ## Windows File Recovery
 * [Microsoft Store - Windows File Recovery](https://www.microsoft.com/es-es/p/app/9n26s50ln705)
 * [Recover lost files on Windows 10](https://support.microsoft.com/es-es/help/4538642/windows-10-restore-lost-files)
+* [Exploring File Recovery in Windows 10](https://adamtheautomator.com/exploring-file-recovery-in-windows-10/)
 
 ## Mike Terrill
 * [USB Flash Drives, UEFI and large WIMs](https://miketerrill.net/2016/10/16/usb-flash-drives-uefi-and-large-wims/)
