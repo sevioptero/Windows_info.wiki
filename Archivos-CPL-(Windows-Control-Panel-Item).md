@@ -2,7 +2,7 @@ Contenido:
 * [Ubicados en C:\WINDOWS\System32](#ubicados-en-cwindowssystem32)
 * [Ubicados en C:\WINDOWS\System32\Speech\SpeechUX](#ubicados-en-cwindowssystem32speechspeechux)
 * [Ubicados en C:\WINDOWS\SysWOW64](#ubicados-en-cwindowssyswow64)
-* [Ubicados C:\Windows\CCM](#ubicados-cwindowsccm)
+* [Ubicados en C:\Windows\CCM](#ubicados-en-cwindowsccm)
 * [Ubicados en C:\Program Files (x86)\Java\jre1.N.0_xyz\bin](#ubicados-en-cprogram-files-x86javajre1n0_xyzbin)
 
 
@@ -41,7 +41,7 @@ Contenido:
 | ------- | ----------- |
 | FlashPlayerCPLApp.cpl | Administrador de configuración de Flash Player |
 
-## Ubicados C:\Windows\CCM
+## Ubicados en C:\Windows\CCM
 | Archivo | Descripción |
 | ------- | ----------- |
 | SMSCFGRC.cpl | Propiedades de Configuration Manager |
