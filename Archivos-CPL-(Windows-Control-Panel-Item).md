@@ -43,3 +43,9 @@ Contenido:
 | Archivo | Descripción |
 | ------- | ----------- |
 | javacpl.cpl | Panel de Control de Java |
+
+## Ubicados C:\Windows\CCM
+
+| Archivo | Descripción |
+| ------- | ----------- |
+| SMSCFGRC.cpl | Propiedades de Configuration Manager |
