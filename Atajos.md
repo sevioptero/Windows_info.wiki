@@ -26,3 +26,6 @@ Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en 
 
 # Recopilación de trucos y atajos en Windows
 * [What's a computer tip/trick that you think everyone should know?](https://twitter.com/JenMsft/status/1218526323271823360)
+
+# Microsoft Mouse and Keyboard Center
+* [Microsoft Mouse and Keyboard Center](https://support.microsoft.com/es-es/help/4051843/accessories-mouse-keyboard-center-download)
