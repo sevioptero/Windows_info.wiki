@@ -46,6 +46,7 @@ Sustituiremos `True` por `False` para deshabilitarla.
 * [Patchfluent](https://github.com/builtbybel/patchfluent)
 * [WuMgr](https://github.com/DavidXanatos/wumgr)
 * [Windows Update MiniTool](https://www.majorgeeks.com/files/details/windows_update_minitool.html)
+* [Módulo PS PSWindowsUpdate](https://www.powershellgallery.com/packages/PSWindowsUpdate/)
 
 
 # Recursos
