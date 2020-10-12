@@ -47,6 +47,7 @@ Sustituiremos `True` por `False` para deshabilitarla.
 * [WuMgr](https://github.com/DavidXanatos/wumgr)
 * [Windows Update MiniTool](https://www.majorgeeks.com/files/details/windows_update_minitool.html)
 * [Módulo PS PSWindowsUpdate](https://www.powershellgallery.com/packages/PSWindowsUpdate/)
+* [UUP dump](https://uupdump.ml/)
 
 
 # Recursos
