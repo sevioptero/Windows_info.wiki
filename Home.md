@@ -1,3 +1,4 @@
+* [Windows 10 Enterprise y Education - Fechas de soporte técnico](https://docs.microsoft.com/es-es/lifecycle/products/windows-10-enterprise-and-education)
 * [Identificadores de seguridad conocidos en los sistemas operativos Windows](https://support.microsoft.com/es-es/help/243330/well-known-security-identifiers-in-windows-operating-systems).
 * [Administrar y actualizar Windows 10](https://docs.microsoft.com/es-es/windows/deployment/)
 * [Configurar un servidor PXE para cargar Windows PE](https://docs.microsoft.com/es-es/windows/deployment/configure-a-pxe-server-to-load-windows-pe)
