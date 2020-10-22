@@ -19,6 +19,9 @@
 * [Descargas más recientes compatibles de Visual C++](https://support.microsoft.com/es-es/help/2977003/the-latest-supported-visual-c-downloads)
 * [VcRedist](https://docs.stealthpuppy.com/docs/vcredist)
 
+# Microsoft Visual C++ UWP Desktop Runtime Package
+* [Microsoft Visual C++ UWP Desktop Runtime Package](https://www.microsoft.com/en-us/download/details.aspx?id=102159)
+
 # Windows ADK
 * [Windows ADK - Download and install](https://docs.microsoft.com/es-es/windows-hardware/get-started/adk-install)
 
