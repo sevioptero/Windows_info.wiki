@@ -43,6 +43,7 @@
 
 # Varios
 * [Información de versión de Windows 10](https://docs.microsoft.com/es-es/windows/release-information/)
+* [Buscar información sobre el ciclo de vida de los productos y servicios](https://docs.microsoft.com/es-es/lifecycle/products/)
 * [Hoja de datos del ciclo de vida de Windows](https://support.microsoft.com/es-es/help/13853/windows-lifecycle-fact-sheet)
 * [Windows 10 message center](https://docs.microsoft.com/es-es/windows/release-information/windows-message-center)
 * [System Error Codes](https://docs.microsoft.com/es-es/windows/win32/debug/system-error-codes)
