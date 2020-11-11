@@ -2,9 +2,9 @@
 * [Herramientas de administración remota del servidor para Windows 10](https://www.microsoft.com/es-es/download/details.aspx?id=45520)
 
 # .NET Framework
+* [Download .NET 5.0](https://dotnet.microsoft.com/download/dotnet/5.0)
 * [Download .NET Framework](https://dotnet.microsoft.com/download/dotnet-framework)
-* [How to Install .NET Framework 3.5 in Windows 10](https://www.tenforums.com/tutorials/140142-install-net-framework-3-5-windows-10-a.html)
-* [Download .NET Core](https://dotnet.microsoft.com/download/dotnet-core/)
+* [Download .NET](https://dotnet.microsoft.com/download/)
 
 # Microsoft Baseline Security Analyzer
 * [Microsoft Baseline Security Analyzer](https://www.microsoft.com/en-us/download/details.aspx?id=19892)
