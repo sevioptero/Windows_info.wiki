@@ -14,6 +14,7 @@ Contenido:
 * [Automating HP SoftPaq Repository Updates Using PowerShell](https://ryandengstrom.com/2019/04/09/automating-hp-softpaq-repository-updates-using-powershell/)
 * [Packaging UWP drivers for deployment in SCCM](https://developers.hp.com/hp-client-management/blog/packaging-uwp-drivers-deployment-sccm)
 * [Automatically install the latest HP drivers during Autopilot provisioning](https://msendpointmgr.com/2020/09/10/automatically-install-the-latest-hp-drivers-during-autopilot-provisioning/)
+* [BIOS Sledgehammer](https://github.com/texhex/BiosSledgehammer)
 
 
 # Dell
