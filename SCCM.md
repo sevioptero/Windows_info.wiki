@@ -15,3 +15,4 @@ Contenido:
 * [Complete SCCM Installation Guide and Configuration](https://www.systemcenterdudes.com/complete-sccm-installation-guide-and-configuration/)
 * [Justin Chalfant's SCCM Guides](https://setupconfigmgr.com/)
 * [Upgrade Windows devices to a new edition with Configuration Manager](https://docs.microsoft.com/es-es/mem/configmgr/compliance/deploy-use/upgrade-windows-version)
+* [Scripts para SCCM de Nickolaj Andersen](https://github.com/MSEndpointMgr/ConfigMgr)
