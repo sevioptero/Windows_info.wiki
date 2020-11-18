@@ -31,3 +31,4 @@ Contenido:
 * [Apply Firmware and Driver Updates Using HP Image Assistant](https://ryandengstrom.com/2019/04/30/apply-firmware-and-driver-updates-using-hp-image-assistant/)
 * [Almost Modern Driver Management with ConfigMgr and Powershell](https://www.imab.dk/almost-modern-driver-management-with-configmgr-and-powershell/)
 * [Universal Windows Drivers for ITPros](https://github.com/mikkojarvinen/UWD)
+* [Manufacturer Tools (Lenovo, HP, Dell, Microsoft Surface)](https://docs.recastsoftware.com/ConfigMgr-Docs/Manufacturer-Tools.html)
