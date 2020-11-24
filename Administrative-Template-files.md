@@ -16,6 +16,7 @@ Contenido:
    * [Adobe Acrobat](#adobe-acrobat)
 * [Notas sobre las políticas](#notas-sobre-las-políticas)
    * [Ubicación](#ubicación)
+   * [Restablecer las directivas de grupo](#restablecer-las-directivas-de-grupo)
 * [Enlaces](#enlaces)
 
 ***
@@ -81,7 +82,23 @@ copy /Y %localappdata%\Microsoft\OneDrive\%Version%\adm\es\OneDrive.adml %windir
 
 # Notas sobre las políticas
 ## Ubicación
-Cuando se configura una política desde GPEDIT.MSC se modifica el registro de Windows. Además se crea dentro de `C:\Windows\System32\GroupPolicy\Machine\` o de `C:\Windows\System32\GroupPolicy\User\` los archivos `comment.cmtx` y `Registry.pol` que contienen información de las políticas aplicadas. Si eliminamos esos directorios se eliminan las políticas aplicadas.
+Cuando se configura una política desde GPEDIT.MSC se modifica el registro de Windows. Además se crea dentro de `C:\Windows\System32\GroupPolicy\Machine\` o de `C:\Windows\System32\GroupPolicy\User\` los archivos `comment.cmtx` y `Registry.pol` que contienen información de las políticas aplicadas. 
+
+## Restablecer las directivas de grupo
+Si eliminamos esos directorios se eliminan las políticas aplicadas.
+
+## Habilitar GPEDIT.msc en Windows 10 Home
+Crear y ejecutar el siguiente archivo BAT.
+```dosbatch
+@echo off 
+pushd "%~dp0" 
+
+dir /b %SystemRoot%\servicing\Packages\Microsoft-Windows-GroupPolicy-ClientExtensions-Package~3*.mum >List.txt 
+dir /b %SystemRoot%\servicing\Packages\Microsoft-Windows-GroupPolicy-ClientTools-Package~3*.mum >>List.txt 
+
+for /f %%i in ('findstr /i . List.txt 2^>nul') do dism /online /norestart /add-package:"%SystemRoot%\servicing\Packages\%%i" 
+pause
+```
 
 # Enlaces
 * [GetADMX - Group Policy Administrative Templates Catalog](https://getadmx.com/).
