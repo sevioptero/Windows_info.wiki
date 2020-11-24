@@ -17,6 +17,7 @@ Contenido:
 * [Notas sobre las políticas](#notas-sobre-las-políticas)
    * [Ubicación](#ubicación)
    * [Restablecer las directivas de grupo](#restablecer-las-directivas-de-grupo)
+   * [Habilitar GPEDIT en Windows 10 Home](#habilitar-gpedit-en-windows-10-home)
 * [Enlaces](#enlaces)
 
 ***
@@ -87,7 +88,7 @@ Cuando se configura una política desde GPEDIT.MSC se modifica el registro de Wi
 ## Restablecer las directivas de grupo
 Si eliminamos esos directorios se eliminan las políticas aplicadas.
 
-## Habilitar GPEDIT.msc en Windows 10 Home
+## Habilitar GPEDIT en Windows 10 Home
 Crear y ejecutar el siguiente archivo BAT.
 ```dosbatch
 @echo off 
