@@ -155,6 +155,8 @@ Windows Vista | 6.0
 
 ## Deployment Research
 * [A Good ISO File is a Quiet ISO File](https://deploymentresearch.com/a-good-iso-file-is-a-quiet-iso-file/)
+* [Adding Useful Tools to Your WinPE Boot Image](https://deploymentresearch.com/adding-useful-tools-to-your-winpe-boot-image/)
 
 ## Out of Office Hours
 * [Windows PE startup, revisited](https://oofhours.com/2020/12/03/windows-pe-startup-revisited/)
+
