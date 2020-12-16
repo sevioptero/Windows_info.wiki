@@ -136,6 +136,19 @@ Hacemos las consultas que queramos al registro montado:
 Una vez hechas las consultas descargamos el archivo de registro:
 <source lang="batch">reg unload HKLM\WINPE</source>
 
+== Obtener el nombre de un equipo ==
+Si tenemos el disco duro de un equipo y queremos ver el nombre de equipo.
+Cargamos el archivo del registro en HKLM\Mount:
+<source lang="batch">
+reg load HKLM\Mount\ "H:\Windows\System32\config\SYSTEM"
+</source>
+
+Consultamos el nombre de equipo:
+<source lang="batch">
+reg query "HKLM\Mount\ControlSet001\Control\ComputerName\ComputerName" /v "ComputerName"
+</source>
+
+
 = Recursos =
 == Microsoft Docs ==
 * [https://docs.microsoft.com/es-es/windows/desktop/sysinfo/registry-hives Registry Hives]
