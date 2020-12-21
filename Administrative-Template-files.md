@@ -103,6 +103,8 @@ pause
 
 # Enlaces
 * [GetADMX - Group Policy Administrative Templates Catalog](https://getadmx.com/).
+* [Group Policy Administrative Templates Catalog](https://admx.help/)
+* [Group Policy Search](https://gpsearch.azurewebsites.net/)
 
 Original de:
 
