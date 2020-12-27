@@ -99,3 +99,6 @@ wmic /namespace:\\root\CIMV2\ path Win32_ComputerSystemProduct get SKUNumber
 
 ## Annop
 * [Windows 10 WMI Explorer Details for Configuration Manager|Intune](https://www.anoopcnair.com/wmi-explorer-sccm-configuration-manager/)
+
+## Powershell One
+* [WMI Reference for PowerShell](https://powershell.one/wmi/)
