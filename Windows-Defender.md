@@ -20,3 +20,4 @@ Si tras eliminar las amenazas detectadas nos siguen apareciendo en el **Historia
 * [Configurar y administrar el Antivirus de Windows Defender con la herramienta de línea de comandos mpcmdrun.exe](https://docs.microsoft.com/es-es/windows/security/threat-protection/windows-defender-antivirus/command-line-arguments-windows-defender-antivirus)
 * [Definition updates for Windows Defender Antivirus and other Microsoft antimalware](https://www.microsoft.com/en-us/wdsi/definitions)
 * [Set method of the MSFT_MpPreference class](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/defender/set-msft-mppreference)
+* [How to manage Microsoft Defender Antivirus with PowerShell on Windows 10](https://www.windowscentral.com/how-manage-microsoft-defender-antivirus-powershell-windows-10)
