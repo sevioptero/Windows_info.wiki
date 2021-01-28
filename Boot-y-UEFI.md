@@ -14,3 +14,5 @@
 
 # Out of Office Hours (Michael Niehaus)
 * [Geeking con UEFI](https://oofhours.com/2019/09/02/geeking-out-with-uefi/)
+* [UEFI Secure Boot: Who controls what can run?](https://oofhours.com/2021/01/19/uefi-secure-boot-who-controls-what-can-run/)
+* [UEFI Secure Boot: Yes, again](https://oofhours.com/2021/01/27/uefi-secure-boot-yes-again/)
