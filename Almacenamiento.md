@@ -9,6 +9,9 @@
 * [Windows 10 and reserved storage](https://techcommunity.microsoft.com/t5/storage-at-microsoft/windows-10-and-reserved-storage/ba-p/428327)
 * [How to Check Reserved Storage Size in Windows 10](https://www.tenforums.com/tutorials/124859-check-reserved-storage-size-windows-10-a.html)
 
+# Tamaño máximo de ruta
+* [Maximum Path Length Limitation](https://docs.microsoft.com/es-es/windows/win32/fileio/maximum-file-path-limitation)
+
 # Referencia
 ## Microsoft Docs:
 * [Hard drives and partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/hard-drives-and-partitions).
