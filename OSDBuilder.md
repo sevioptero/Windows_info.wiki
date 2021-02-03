@@ -87,6 +87,11 @@ Import-OSMedia -EditionId Education
 
 Se escanearán las unidades y nos mostrará una lista con los que haya encontrado. Seleccionamos el que queramos importar. Si una ISO tiene varias ediciones podemos seleccionar varias a la vez. Tras pulsar Ok se inicia el proceso de importación.
 
+Importar una edición concreta sin que pregunte cuál.
+```powershell
+Import-OSMedia -EditionId Education -SkipGrid
+```
+
 ## Descarga de actualizaciones
 Para ver las actualizaciones disponibles para un OSMedia:
 ```powershell
