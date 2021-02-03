@@ -64,7 +64,7 @@ Con el parámetro `-CreatePaths` se crearán tambien los directorios.
 Get-OSDBuilder -SetPath E:\OSBuilder -CreatePaths
 ```
 **Referencia:**
-* [Get-OSDBuilder -SetPath C:\OSD](https://www.osdeploy.com/osdbuilder/docs/basics/get-started#get-osdbuilder-setpath-c-osd)
+* [Get-OSDBuilder -SetPath C:\OSD](https://osdbuilder.osdeploy.com/docs/basics/get-osdbuilder#osdbuilder-setpath)
 
 ## Comprobación
 Una vez instalado, para comprobar el estado (si hay nuevas versiones del módulo o de los catálogos).   
