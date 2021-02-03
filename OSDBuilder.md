@@ -113,16 +113,14 @@ Update-OSMedia -Download -Execute
 ```
 
 **Referencia:**
-
-* [Automatic Download](https://www.osdeploy.com/osdbuilder/docs/basics/windows-updates/automatic-download)
-* [Update-OSMedia](https://osdbuilder.osdeploy.com/#update-osmedia)
+* [Update-OSMedia](https://osdbuilder.osdeploy.com/docs/osmedia/update-osmedia)
 
 ## Añadir versión actualizada de OneDrive
 ```powershell
 OSDBuilder -Download OneDrive
 ```
 **Referencia:**
-* [OneDrive](https://www.osdeploy.com/osdbuilder/docs/basics/content/onedrive)
+* [OneDrive](https://osdbuilder.osdeploy.com/docs/osmedia/download-onedrive)
 * [Notas de la versión de OneDrive](https://support.office.com/es-es/article/notas-de-la-versión-de-onedrive-845dcf18-f921-435e-bf28-4e24b95e5fc0)
 
 ## Actualizar un OSMedia
@@ -198,7 +196,7 @@ New-OSBuildTask -TaskName 'Nombre de la tarea' -ContentStartLayout
 Al crear el SO nos preguntará por el archivo de la tarea.
 
 **Referencia:**
-* [New-OSBuildTask](https://osdbuilder.osdeploy.com/#new-osbuildtask)
+* [New-OSBuildTask](https://osdbuilder.osdeploy.com/docs/osbuild/new-osbuildtask)
 
 # Crear un nuevo sistema operativo
 Una vez tenemos todo a nuestro gusto creamos el sistema operativo, que incluirá todas nuestras personalizaciones.   
