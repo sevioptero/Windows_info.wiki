@@ -4,6 +4,7 @@ Contenido:
 * [Dynamics Update](#dynamics-update)
 * [Enlaces](#enlaces)
 * [Alternativas](#alternativas)
+* [HP](#hp)
 * [Recursos](#recursos)
 
 ***
@@ -50,6 +51,8 @@ Sustituiremos `True` por `False` para deshabilitarla.
 * [Módulo PS PSWindowsUpdate](https://www.powershellgallery.com/packages/PSWindowsUpdate/)
 * [UUP dump](https://uupdump.ml/)
 
+# HP
+* [HP Commercial Systems Automatic BIOS Update Through Windows Update Whitepaper](https://t.co/hd3eBNFmRG)
 
 # Recursos
 
