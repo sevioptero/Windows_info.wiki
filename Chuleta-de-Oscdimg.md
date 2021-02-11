@@ -1,4 +1,4 @@
-# Ejemplo de creación de un archivo con arranque múltiple para BIOS y UEFI
+# Ejemplo de creación de una ISO con arranque múltiple para BIOS y UEFI
 
 ```dosbatch
 oscdimg.exe -m -h "-lEtiqueta_De_Volumen" -u2 -udfver102  -bootdata:2#p0,e,b"C:\BootFiles\etfsboot.com"#pEF,e,b"C:\BootFiles\efisys.bin" "C:\WinPE\Mount" "C:\WinPE\Output\New_WinPE.iso"
