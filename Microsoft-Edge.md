@@ -25,6 +25,11 @@ Invoke-WebRequest -Uri $URL -OutFile "MicrosoftEdgeEnterpriseX64.msi"
 Fuente:
 * [Using PowerShell to download Edge Chromium for Business](https://deploymentresearch.com/using-powershell-to-download-edge-chromium-for-business/)
 
+# Consulta de directivas aplicadas
+```
+edge://policy/
+```
+
 
 # Documentación
 ## Microsoft Docs
