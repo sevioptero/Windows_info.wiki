@@ -1,6 +1,7 @@
 Contenido:
 
 * [Descarga](#descarga)
+* [Consulta de directivas aplicadas](#consulta-de-directivas-aplicadas)
 * [Documentación](#documentación)
 
 ***
