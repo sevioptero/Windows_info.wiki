@@ -81,6 +81,12 @@ Podemos consultar el SKU así:
 wmic /namespace:\\root\CIMV2\ path Win32_ComputerSystemProduct get SKUNumber
 ```
 
+# Consultar el UUID de un equipo
+Podemos consultar el UUID así:
+```batch
+wmic csproduct get uuid
+```
+
 # Utilidades
 * [WMI Explorer](https://github.com/vinaypamnani/wmie2/)
 
