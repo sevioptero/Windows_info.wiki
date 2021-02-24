@@ -6,6 +6,7 @@ Contenido:
 * [Consultar datos sobre la BIOS del sistema](#consultar-datos-sobre-la-bios-del-sistema)
 * [Consultar datos sobre la placa base](#consultar-datos-sobre-la-placa-base)
 * [Consultar el SKU de un equipo](#consultar-el-sku-de-un-equipo)
+* [Consultar el UUID de un equipo](#consultar-el-uuid-de-un-equipo)
 * [Utilidades](#utilidades)
 * [Referencia](#referencia)
 
