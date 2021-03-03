@@ -33,3 +33,4 @@ Contenido:
 * [Almost Modern Driver Management with ConfigMgr and Powershell](https://www.imab.dk/almost-modern-driver-management-with-configmgr-and-powershell/)
 * [Universal Windows Drivers for ITPros](https://github.com/mikkojarvinen/UWD)
 * [Manufacturer Tools (Lenovo, HP, Dell, Microsoft Surface)](https://docs.recastsoftware.com/ConfigMgr-Docs/Manufacturer-Tools.html)
+* [Hardware ID](https://docs.microsoft.com/es-es/windows-hardware/drivers/install/hardware-ids)
