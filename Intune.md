@@ -2,6 +2,10 @@
 # Azure
 * [Iconos de la arquitectura de Azure](https://docs.microsoft.com/es-es/azure/architecture/icons/)
 
+# Autopilot
+* [Windows Autopilot FAQ Clarifying the General Misconceptions Part 1](https://www.anoopcnair.com/windows-autopilot-faq-general-misconceptions/)
+* [Windows Autopilot Behind The Scenes Secrets – Admin Side – Part 2](https://www.anoopcnair.com/windows-autopilot-behind-the-scenes-secrets/)
+* [Windows Autopilot In-Depth Processes from Device Side – Part 3](https://www.anoopcnair.com/windows-autopilot-in-depth-processes-part-3/)
 
 # Enlaces
 * [Centro de administración de Microsoft Endpoint Manager](https://endpoint.microsoft.com/#home)
