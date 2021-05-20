@@ -24,7 +24,8 @@ Contenido:
 
 # Windows
 ## Windows 10
-* [ Administrative Templates (.admx) for Windows 10 October 2020 Update (20H2) - v2.0 ](https://www.microsoft.com/en-us/download/details.aspx?id=103060)
+* [Group Policy Settings Reference Spreadsheet for Windows 10 May 2021 Update (21H1)](https://www.microsoft.com/en-us/download/details.aspx?id=103125)
+* [Administrative Templates (.admx) for Windows 10 October 2020 Update (20H2) - v2.0](https://www.microsoft.com/en-us/download/details.aspx?id=103060)
 * [Administrative Templates (.admx) for Windows 10 October 2020 Update (20H2)](https://www.microsoft.com/en-us/download/details.aspx?id=102157)
 * [Administrative Templates (.admx) for Windows 10 May 2020 Update (2004)](https://www.microsoft.com/en-us/download/101445)
 * [Administrative Templates (.admx) for Windows 10 November 2019 Update (1909)](https://www.microsoft.com/en-us/download/100591)
