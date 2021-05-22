@@ -10,3 +10,4 @@
 # Enlaces
 * [Centro de administración de Microsoft Endpoint Manager](https://endpoint.microsoft.com/#home)
 * [What is a “Dev Tenant” and why would you want one?](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/what-is-a-dev-tenant-and-why-would-you-want-one/ba-p/2036610)
+* [Únase al programa de desarrolladores de Microsoft 365 hoy](https://developer.microsoft.com/es-es/microsoft-365/dev-program). [Info](https://twitter.com/NathanMcNulty/status/1394904334438002690) 
