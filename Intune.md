@@ -2,6 +2,9 @@
 # Azure
 * [Iconos de la arquitectura de Azure](https://docs.microsoft.com/es-es/azure/architecture/icons/)
 
+# Azure AD
+* [Bulk join a Windows device to Azure AD and Microsoft Endpoint Manager using a provisioning package](https://techcommunity.microsoft.com/t5/intune-customer-success/bulk-join-a-windows-device-to-azure-ad-and-microsoft-endpoint/ba-p/2381400)
+
 # Autopilot
 * [Windows Autopilot FAQ Clarifying the General Misconceptions Part 1](https://www.anoopcnair.com/windows-autopilot-faq-general-misconceptions/)
 * [Windows Autopilot Behind The Scenes Secrets – Admin Side – Part 2](https://www.anoopcnair.com/windows-autopilot-behind-the-scenes-secrets/)
