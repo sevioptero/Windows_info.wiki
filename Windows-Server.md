@@ -1,6 +1,6 @@
 # Microsoft Learn
 ## Windows Server
-* [Implementación, configuración y administración de Windows Server(https://docs.microsoft.com/es-es/learn/paths/windows-server-deployment-configuration-administration/)
+* [Implementación, configuración y administración de Windows Server](https://docs.microsoft.com/es-es/learn/paths/windows-server-deployment-configuration-administration/)
 * [Servidores de archivos y administración de almacenamiento de Windows Server](https://docs.microsoft.com/es-es/learn/paths/windows-server-file-servers-storage-management/)
 * [Alta disponibilidad de Windows Server](https://docs.microsoft.com/es-es/learn/paths/windows-server-high-availability/)
 * [Servicios de dominio de Active Directory](https://docs.microsoft.com/es-es/learn/paths/active-directory-domain-services/)
