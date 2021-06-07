@@ -1,3 +1,10 @@
+# Pasos
+1. Ejecutar **New-OSDCloud.template**, lo que crea un WinPE modificado en `$env:ProgramData\OSDCloud`.
+
+```powershell
+New-OSDCloud.template -Language es-es
+```
+
 # Enlaces
 * [OSDCloud - Overview](https://osdcloud.osdeploy.com/)
 * [Trying out Windows 10 Deployment with OSDCloud](https://joymalya.com/windows-10-deployment-with-osdcloud/)
