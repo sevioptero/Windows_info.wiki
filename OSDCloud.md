@@ -2,7 +2,7 @@
 1. Ejecutar **New-OSDCloud.template**, lo que crea un WinPE modificado en `$env:ProgramData\OSDCloud`.
 
 ```powershell
-New-OSDCloud.template -Language es-es
+New-OSDCloud.template -Language es-es -SetInputLocale es-es
 ```
 
 # Enlaces
