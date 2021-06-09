@@ -10,6 +10,9 @@
 * [Windows Autopilot Behind The Scenes Secrets – Admin Side – Part 2](https://www.anoopcnair.com/windows-autopilot-behind-the-scenes-secrets/)
 * [Windows Autopilot In-Depth Processes from Device Side – Part 3](https://www.anoopcnair.com/windows-autopilot-in-depth-processes-part-3/)
 
+# Intune
+* [Administración de aplicaciones Win32 en Microsoft Intune](https://docs.microsoft.com/es-es/mem/intune/apps/apps-win32-app-management)
+
 # PowerShell
 * [PowerShell Intune Samples](https://github.com/microsoftgraph/powershell-intune-samples)
 
