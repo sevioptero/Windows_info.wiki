@@ -68,6 +68,8 @@
 * [Windows 10 Enterprise Evaluación](https://www.microsoft.com/es-es/evalcenter/evaluate-windows-10-enterprise)
 * [Windows Server Evaluaciones](https://www.microsoft.com/es-es/evalcenter/evaluate-windows-server)
 
+# WOW64
+* [File System Redirector](https://docs.microsoft.com/en-us/windows/win32/winprog64/file-system-redirector)
 
 # Archivos de MSDN
 * [MSDN - Contenido archivado](https://docs.microsoft.com/es-es/archive/)
