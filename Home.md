@@ -44,6 +44,7 @@
 # Varios
 * [Información de versión de Windows 10](https://docs.microsoft.com/es-es/windows/release-information/)
 * [Buscar información sobre el ciclo de vida de los productos y servicios](https://docs.microsoft.com/es-es/lifecycle/products/)
+* [Fechas de soporte técnico de Windows 10 Enterprise y Education](https://docs.microsoft.com/es-es/lifecycle/products/windows-10-enterprise-and-education)
 * [Hoja de datos del ciclo de vida de Windows](https://support.microsoft.com/es-es/help/13853/windows-lifecycle-fact-sheet)
 * [Productos cuyo soporte finaliza en 2020](https://docs.microsoft.com/es-es/lifecycle/end-of-support/end-of-support-2020)
 * [Windows 10 message center](https://docs.microsoft.com/es-es/windows/release-information/windows-message-center)
