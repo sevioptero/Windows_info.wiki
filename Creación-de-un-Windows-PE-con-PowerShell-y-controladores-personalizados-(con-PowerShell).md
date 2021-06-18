@@ -30,6 +30,11 @@ Contenido
    Get-WindowsImage -ImagePath "C:\WinPE\media\sources\boot.wim"
    ```
 
+1. También podemos ver más información, como la versión:
+   ```Batchfile
+   Dism /Get-WimInfo /WimFile:WinPE\media\sources\boot.wim /index:1
+   ```
+
 ## Cómo añadir controladores de dispositivo adicionales
 1. Montamos la imagen de inicio:
    ```powershell
