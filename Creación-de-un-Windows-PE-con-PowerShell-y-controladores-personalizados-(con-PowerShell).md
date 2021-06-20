@@ -35,6 +35,34 @@ Contenido
    Dism /Get-WimInfo /WimFile:WinPE\media\sources\boot.wim /index:1
    ```
 
+## Cómo actualizar la imagen de Windows
+Primero se aplica la última [SSU](https://docs.microsoft.com/es-es/windows/deployment/update/servicing-stack-updates) y después la última LCU (Latest cumulative Update). Después de aplicar la SSU hay que desmontar y aplicar los cambios en la imagen.
+1. Montamos la imagen de inicio:
+   ```powershell
+   Mount-WindowsImage -ImagePath "C:\WinPE\media\sources\boot.wim" -Path "C:\WinPE\mount" -Index 1
+   ```
+1. Aplicamos la última SSU:
+   ```powershell
+   Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE\Updates\windows10.0-kb4598481-x64_749fe79fd2e31b145de37c2f9ebf4f711d174dc2.msu
+   ```
+1. Desmontamos confirmando los cambios.
+   ```powershell
+   Dismount-WindowsImage -Path "C:\WinPE\mount" -Save
+   ```
+1. Volvemos a montar la imagen:
+   ```powershell
+   Mount-WindowsImage -ImagePath "C:\WinPE\media\sources\boot.wim" -Path "C:\WinPE\mount" -Index 1
+   ```
+1. Aplicamos la última LCU:
+   ```powershell
+   Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE\Updates\windows10.0-kb5004476-x64_d921e030a0749cb41551bbfa9b53c35edbb1e763.msu
+   ```
+1. Desmontamos confirmando los cambios.
+   ```powershell
+   Dismount-WindowsImage -Path "C:\WinPE\mount" -Save
+   ```
+Ya tenemos actualizada la imagen de inicio de Windows a la última versión.
+
 ## Cómo añadir controladores de dispositivo adicionales
 1. Montamos la imagen de inicio:
    ```powershell
