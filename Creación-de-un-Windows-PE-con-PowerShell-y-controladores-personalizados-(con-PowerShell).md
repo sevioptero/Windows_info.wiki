@@ -2,6 +2,7 @@
 
 Contenido
 * [Creación de un Windows PE](#creación-de-un-windows-pe)
+* [Cómo aplicar actualizaciones a la imagen de Windows](#cómo-aplicar-actualizaciones-a-la-imagen-de-windows)
 * [Cómo añadir controladores de dispositivo adicionales](#cómo-añadir-controladores-de-dispositivo-adicionales)
 * [Cómo establecer el idioma a español](#cómo-establecer-el-idioma-a-español)
 * [Añadir soporte para PowerShell y otros componentes opcionales](#añadir-soporte-para-powershell-y-otros-componentes-opcionales)
@@ -35,7 +36,7 @@ Contenido
    Dism /Get-WimInfo /WimFile:WinPE\media\sources\boot.wim /index:1
    ```
 
-## Cómo actualizar la imagen de Windows
+## Cómo aplicar actualizaciones a la imagen de Windows
 Primero se aplica la última [SSU](https://docs.microsoft.com/es-es/windows/deployment/update/servicing-stack-updates) y después la última LCU (Latest cumulative Update). Después de aplicar la SSU hay que desmontar y aplicar los cambios en la imagen.
 1. Montamos la imagen de inicio:
    ```powershell
