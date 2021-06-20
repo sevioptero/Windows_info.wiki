@@ -38,6 +38,9 @@ Contenido
 
 ## Cómo aplicar actualizaciones a la imagen de Windows
 Primero se aplica la última [SSU](https://docs.microsoft.com/es-es/windows/deployment/update/servicing-stack-updates) y después la última LCU (Latest cumulative Update). Después de aplicar la SSU hay que desmontar y aplicar los cambios en la imagen.
+
+Podemos ver cuál es la última actualización de Windows en el [Historial de actualizaciones de Windows 10, versión 2004](https://support.microsoft.com/es-es/topic/historial-de-actualizaciones-de-windows-10-24ea91f4-36e7-d8fd-0ddb-d79d9d0cdbda), donde también se indicará si se debe instalar una SSU previamente como prerequisito.
+
 1. Montamos la imagen de inicio:
    ```powershell
    Mount-WindowsImage -ImagePath "C:\WinPE\media\sources\boot.wim" -Path "C:\WinPE\mount" -Index 1
