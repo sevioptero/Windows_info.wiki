@@ -113,6 +113,8 @@ Ya tenemos actualizada la imagen de inicio de Windows a la última versión.
    ```
 
 ## Añadir soporte para PowerShell y otros componentes opcionales
+* [Referencia de componentes opcionales (OC) de WinPE](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/winpe-add-packages--optional-components-reference)
+
 1. Ejecutamos los siguientes comandos:
    ```powershell
    $PEDir = "C:\WinPE"
