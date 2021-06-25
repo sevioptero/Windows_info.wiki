@@ -117,22 +117,32 @@ Ya tenemos actualizada la imagen de inicio de Windows a la última versión.
 
 1. Ejecutamos los siguientes comandos:
    ```powershell
-   $PEDir = "C:\WinPE"
+   $WinPEFolder = "C:\WinPE"
    $PackagesDir = "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs"
 
-   Mount-WindowsImage -ImagePath "$PEDir\media\sources\boot.wim" -Index 1 -Path "$PEDir\mount"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\WinPE-WMI.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\es-es\WinPE-WMI_es-es.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\WinPE-NetFX.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\es-es\WinPE-NetFX_es-es.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\WinPE-Scripting.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\es-es\WinPE-Scripting_es-es.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\WinPE-PowerShell.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\es-es\WinPE-PowerShell_es-es.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\WinPE-StorageWMI.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\es-es\WinPE-StorageWMI_es-es.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\WinPE-DismCmdlets.cab"
-   Add-WindowsPackage -Path "$PEDir\mount" -PackagePath "$PackagesDir\es-es\WinPE-DismCmdlets_es-es.cab"
+   Mount-WindowsImage -ImagePath "$WinPEFolder\media\sources\boot.wim" -Index 1 -Path "$WinPEFolder\mount"
+   
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-WMI.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\es-es\WinPE-WMI_es-es.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-SecureStartup.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\es-es\WinPE-SecureStartup_es-es.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-NetFX.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\es-es\WinPE-NetFX_es-es.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-Scripting.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\es-es\WinPE-Scripting_es-es.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-PowerShell.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\es-es\WinPE-PowerShell_es-es.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-SecureBootCmdlets.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-StorageWMI.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\es-es\WinPE-StorageWMI_es-es.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-DismCmdlets.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\es-es\WinPE-DismCmdlets_es-es.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-WDS-Tools.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\es-es\WinPE-WDS-Tools_es-es.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-PlatformId.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\WinPE-EnhancedStorage.cab"
+   Add-WindowsPackage -Path "$WinPEFolder\mount" -PackagePath "$PackagesDir\es-es\WinPE-EnhancedStorage_es-es.cab"
+   
    Dismount-WindowsImage -Path "$PEDir\mount" -Save
    ```
 1. Para iniciar PowerShell desde el entorno de Windows PE lo haremos con el siguiente comando:
