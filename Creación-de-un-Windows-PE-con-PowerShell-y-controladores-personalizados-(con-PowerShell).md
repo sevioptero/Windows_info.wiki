@@ -33,7 +33,7 @@ Contenido
 
 1. También podemos ver más información, como la versión:
    ```Batchfile
-   Dism /Get-WimInfo /WimFile:WinPE\media\sources\boot.wim /index:1
+   Dism /Get-WimInfo /WimFile:C:\WinPE\media\sources\boot.wim /index:1
    ```
 
 ## Cómo aplicar actualizaciones a la imagen de Windows
