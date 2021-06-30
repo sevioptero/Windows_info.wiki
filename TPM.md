@@ -8,3 +8,6 @@ There add:
 ```
 
 * [Fuente](https://twitter.com/cadenzza_/status/1408866403743109125)
+
+# Enlaces
+* [Update HP TPM Firmware 1.2 to 2.0 using SCCM and HP TPM Configuration Utility](https://www.danielengberg.com/hp-tpm-firmware-version-upgrade-from-1-2-to-2-0-tpm-configuration-utility/)
