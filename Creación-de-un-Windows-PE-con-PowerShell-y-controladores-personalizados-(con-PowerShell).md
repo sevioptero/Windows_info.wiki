@@ -47,7 +47,7 @@ Podemos ver cuál es la última actualización de Windows en el [Historial de ac
    ```
 1. Aplicamos la última SSU:
    ```powershell
-   Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE\Updates\windows10.0-kb4598481-x64_749fe79fd2e31b145de37c2f9ebf4f711d174dc2.msu
+   Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE-Res\Updates\SSU\windows10.0-kb4598481-x64_749fe79fd2e31b145de37c2f9ebf4f711d174dc2.msu
    ```
 1. Desmontamos confirmando los cambios.
    ```powershell
@@ -59,11 +59,11 @@ Podemos ver cuál es la última actualización de Windows en el [Historial de ac
    ```
 1. Aplicamos una LCU prerequisito de la última LCU:
    ```powershell
-   Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE-res\Updates\LCU\windows10.0-kb5003173-x64_4e3b4345ad6e3bf44183d6f25879a0c5ca1b7ef9.msu
+   Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE-Res\Updates\LCU\windows10.0-kb5003173-x64_4e3b4345ad6e3bf44183d6f25879a0c5ca1b7ef9.msu
    ```
 1. Aplicamos la última LCU:
    ```powershell
-   Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE\Updates\windows10.0-kb5004476-x64_d921e030a0749cb41551bbfa9b53c35edbb1e763.msu
+   Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE-Res\Updates\LCU\windows10.0-kb5004476-x64_d921e030a0749cb41551bbfa9b53c35edbb1e763.msu
    ```
 1. Desmontamos confirmando los cambios.
    ```powershell
