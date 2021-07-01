@@ -57,6 +57,10 @@ Podemos ver cuál es la última actualización de Windows en el [Historial de ac
    ```powershell
    Mount-WindowsImage -ImagePath "C:\WinPE\media\sources\boot.wim" -Path "C:\WinPE\mount" -Index 1
    ```
+1. Aplicamos una LCU prerequisito de la última LCU:
+   ```powershell
+   Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE-res\Updates\LCU\windows10.0-kb5003173-x64_4e3b4345ad6e3bf44183d6f25879a0c5ca1b7ef9.msu
+   ```
 1. Aplicamos la última LCU:
    ```powershell
    Add-WindowsPackage -Path C:\WinPE\mount\ -PackagePath C:\WinPE\Updates\windows10.0-kb5004476-x64_d921e030a0749cb41551bbfa9b53c35edbb1e763.msu
