@@ -11,3 +11,4 @@ There add:
 
 # Enlaces
 * [Update HP TPM Firmware 1.2 to 2.0 using SCCM and HP TPM Configuration Utility](https://www.danielengberg.com/hp-tpm-firmware-version-upgrade-from-1-2-to-2-0-tpm-configuration-utility/)
+* [TPM Attestation: What can possibly go wrong?](https://oofhours.com/2019/07/09/tpm-attestation-what-can-possibly-go-wrong/)
