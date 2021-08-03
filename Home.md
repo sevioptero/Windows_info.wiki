@@ -40,6 +40,7 @@
 * [Microsoft Security Baselines](https://techcommunity.microsoft.com/t5/microsoft-security-baselines/bd-p/Security-Baselines)
 * [Local Administrator Password Solution (LAPS)](https://www.microsoft.com/en-us/download/details.aspx?id=46899)
 * [Active Directory Exploitation Cheat-Sheet](https://github.com/Integration-IT/Active-Directory-Exploitation-Cheat-Sheet)
+* [Deep dive: Logging on to Windows](https://techcommunity.microsoft.com/t5/itops-talk-blog/deep-dive-logging-on-to-windows/ba-p/2420705)
 
 # Varios
 * [Información de versión de Windows 10](https://docs.microsoft.com/es-es/windows/release-information/)
