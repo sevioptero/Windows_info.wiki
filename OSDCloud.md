@@ -12,3 +12,5 @@ New-OSDCloud.template -Language es-es -SetInputLocale es-es
 
 # Vídeos
 * [It's time to do imaging from the cloud!](https://www.youtube.com/watch?v=cRZA-84kaeI)
+* [Getting Started with OSDCloud](https://www.youtube.com/watch?v=wW4IZyH5RLU)
+* [OSDCloud ScriptPad - How to!](https://www.youtube.com/watch?v=PlMCfHrw43I)
