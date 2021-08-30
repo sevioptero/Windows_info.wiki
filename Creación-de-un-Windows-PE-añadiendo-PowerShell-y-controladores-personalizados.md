@@ -165,3 +165,5 @@ Windows Vista | 6.0
 ## Out of Office Hours
 * [Windows PE startup, revisited](https://oofhours.com/2020/12/03/windows-pe-startup-revisited/)
 
+## OSDeploy
+* [WinPE PowerShell Gallery](https://www.osdeploy.com/blog/2021/winpe-powershell-gallery)
