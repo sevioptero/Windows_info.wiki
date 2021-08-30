@@ -218,3 +218,6 @@ Windows Vista | 6.0
 
 ## Deployment Research
 * [A Good ISO File is a Quiet ISO File](https://deploymentresearch.com/a-good-iso-file-is-a-quiet-iso-file/)
+
+## OSDeploy
+* [WinPE PowerShell Gallery](https://www.osdeploy.com/blog/2021/winpe-powershell-gallery)
