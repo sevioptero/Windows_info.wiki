@@ -147,3 +147,4 @@ HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Notifications\Settings\Microsoft.
 * [Listado de directivas configurables en OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy#list-of-policies)
 * [Usar la directiva de grupo para controlar la configuración de sincronización de OneDrive](https://docs.microsoft.com/es-es/onedrive/use-group-policy)
 * [Top 5 tips for efficiently deploying and configuring OneDrive](https://techcommunity.microsoft.com/t5/Microsoft-OneDrive-Blog/Top-5-tips-for-efficiently-deploying-and-configuring-OneDrive/ba-p/913188)
+* [Notas de la versión de OneDrive](https://support.microsoft.com/es-es/office/notas-de-la-versi%c3%b3n-de-onedrive-845dcf18-f921-435e-bf28-4e24b95e5fc0?ui=es-es&rs=es-es&ad=es)
