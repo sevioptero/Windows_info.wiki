@@ -1,7 +1,11 @@
-# Ejemplo de creación de una ISO con arranque múltiple para BIOS y UEFI
-
+# Ejemplo de creación de una ISO con arranque múltiple para BIOS y UEFI para un Windows PE
 ```dosbatch
 oscdimg.exe -m -h "-lEtiqueta_De_Volumen" -u2 -udfver102  -bootdata:2#p0,e,b"C:\BootFiles\etfsboot.com"#pEF,e,b"C:\BootFiles\efisys.bin" "C:\WinPE\Mount" "C:\WinPE\Output\New_WinPE.iso"
+```
+# Ejemplo de creación de una ISO con arranque múltiple para BIOS y UEFI para un Windows 10
+
+```dosbatch
+oscdimg.exe -m -h "-lCCCOMA_X64FRE_ES-ES_DV9" -u2 -udfver102  -bootdata:2#p0,e,b"C:\Win10\ISO\Boot\etfsboot.com"#pEF,e,b"C:\Win10\ISO\efi\microsoft\Boot\efisys.bin" "C:\Win10\ISO" "C:\Win10\New_Win10.iso"
 ```
 
 ## Explicación de parámetros
