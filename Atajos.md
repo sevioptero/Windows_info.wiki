@@ -24,6 +24,12 @@ Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en 
    ```
 1. Pulsamos Aceptar.
 
+# Actualizar Windows desde OOBE
+1. En la pantalla de OOBE pulsamos [Mayúsculas] + [F10] para que se abra el Símbolo del sistema.
+1. Pulsamos en el icono de Accesibilidad y se abre Configuración del sistema.
+1. Pulsamos en Inicio y luego en Actualización y seguridad.
+
+
 # Recopilación de trucos y atajos en Windows
 * [What's a computer tip/trick that you think everyone should know?](https://twitter.com/JenMsft/status/1218526323271823360)
 
