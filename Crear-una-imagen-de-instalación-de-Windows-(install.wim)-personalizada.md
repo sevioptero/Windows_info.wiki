@@ -6,7 +6,7 @@ Contenido
 * [Montado de la imagen](#montado-de-la-imagen)
 * [Añadir controladores adicionales](#añadir-controladores-adicionales)
 * [Aplicar actualizaciones](#aplicar-actualizaciones)
-* [Instalar .NET Framework 3.5](#)
+* [Instalar .NET Framework 3.5](#instalar-net-framework-35)
 * [Desmontado de la imagen](#desmontado-de-la-imagen)
 * [División del archivo WIM en partes](#división-del-archivo-wim-en-partes)
 * [Copia de la imagen al medio de instalación](#copia-de-la-imagen-al-medio-de-instalación)
