@@ -6,6 +6,7 @@ Contenido
 * [Montado de la imagen](#montado-de-la-imagen)
 * [Añadir controladores adicionales](#añadir-controladores-adicionales)
 * [Aplicar actualizaciones](#aplicar-actualizaciones)
+* [Instalar .NET Framework 3.5](#)
 * [Desmontado de la imagen](#desmontado-de-la-imagen)
 * [División del archivo WIM en partes](#división-del-archivo-wim-en-partes)
 * [Copia de la imagen al medio de instalación](#copia-de-la-imagen-al-medio-de-instalación)
@@ -101,6 +102,11 @@ DISM /Image:Mount /Add-Package /PackagePath:CualityUpdates\windows10.0-kb4284848
 O desde PowerShell:
 ```powershell
 Add-WindowsPackage -Path ".\Mount" -PackagePath ".\Updates"
+```
+
+# Instalar .NET Framework 3.5
+```powershell
+Add-WindowsCapability -Path ".\Mount" -Name NetFx3~~~~ –Source .\Win10\sources\sxs
 ```
 
 # Desmontado de la imagen
