@@ -44,6 +44,7 @@ Sustituiremos `True` por `False` para deshabilitarla.
 * [Ocultar actualizaciones de Windows o de controladores](https://support.microsoft.com/es-es/help/4026726/windows-10-hide-updates-or-driver-updates)
 * [The benefits of Windows 10 Dynamic Update](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/the-benefits-of-windows-10-dynamic-update/ba-p/467847)
 * [WinRE - Eliminar actualizaciones offline ante fallas de arranque](https://www.youtube.com/watch?v=i6Y3Fpx095U)
+* [How many types of Windows updates are there?](https://oofhours.com/2021/10/25/how-many-types-of-windows-updates-are-there/)
 
 # Alternativas
 * [Patchfluent](https://github.com/builtbybel/patchfluent)
