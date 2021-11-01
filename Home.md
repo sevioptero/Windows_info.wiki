@@ -44,6 +44,7 @@
 * [Hardentools](https://github.com/securitywithoutborders/hardentools)
 
 # Varios
+* [Windows 10 release information](https://docs.microsoft.com/en-us/windows/release-health/release-information)
 * [Información de versión de Windows 10](https://docs.microsoft.com/es-es/windows/release-information/)
 * [Buscar información sobre el ciclo de vida de los productos y servicios](https://docs.microsoft.com/es-es/lifecycle/products/)
 * [Fechas de soporte técnico de Windows 10 Enterprise y Education](https://docs.microsoft.com/es-es/lifecycle/products/windows-10-enterprise-and-education)
