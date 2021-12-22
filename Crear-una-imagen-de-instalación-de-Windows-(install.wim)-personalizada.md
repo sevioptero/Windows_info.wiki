@@ -154,3 +154,6 @@ Hecho esto, eliminamos el archivo install.wim del directorio sources del medio d
 
 ## 4sysops
 * [Create a customized Windows 10 image using PowerShell and Hyper-V](https://4sysops.com/archives/create-a-customized-windows-10-image-using-powershell-and-hyper-v/)
+
+## TenForums
+* [Convert ESD file to WIM using DISM in Windows 10](https://www.tenforums.com/tutorials/95308-convert-esd-file-wim-using-dism-windows-10-a.html)
