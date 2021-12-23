@@ -1,3 +1,10 @@
+# Oscdimg
+La herramienta Oscdimg está incluida en Windows ADK.
+
+* [Descarga e instalación del Windows ADK](https://docs.microsoft.com/es-es/windows-hardware/get-started/adk-install)
+
+Se halla en el directorio `C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\Oscdimg`.
+
 # Ejemplo de creación de una ISO con arranque múltiple para BIOS y UEFI para un Windows PE
 ```dosbatch
 oscdimg.exe -m -h "-lEtiqueta_De_Volumen" -u2 -udfver102  -bootdata:2#p0,e,b"C:\BootFiles\etfsboot.com"#pEF,e,b"C:\BootFiles\efisys.bin" "C:\WinPE\Mount" "C:\WinPE\Output\New_WinPE.iso"
