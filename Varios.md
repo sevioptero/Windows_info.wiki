@@ -1,5 +1,6 @@
 Contenidos:
 * [Desactivar experiencias del consumidor de Windows](#desactivar-experiencias-del-consumidor-de-windows)
+* [Script para optimizar experiencia de uso de Windows 10 en equipos con pocos recursos](#script-para-optimizar-experiencia-de-uso-de-windows-10-en-equipos-con-pocos-recursos)
 * [Recursos](#recursos)
 
 ***
