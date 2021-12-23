@@ -20,6 +20,10 @@ reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\CloudContent" /v
 reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\CloudContent" /v "DisableWindowsConsumerFeatures"  /t REG_DWORD /d 1 /f
 ```
 
+## Script para optimizar experiencia de uso de Windows 10 en equipos con pocos recursos
+* [DNXDOScript](https://github.com/Deen0X/DNXDOScript/)
+
+
 ## Recursos
 ### Microsoft TechNet:
 * [Opciones de línea de comandos de administración de imágenes de DISM](https://technet.microsoft.com/es-es/library/hh825258.aspx)
