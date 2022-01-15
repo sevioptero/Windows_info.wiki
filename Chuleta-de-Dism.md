@@ -5,6 +5,7 @@ Contenido:
 * [Aplicar una imagen en formato FFU a una unidad](#aplicar-una-imagen-en-formato-ffu-a-una-unidad)
 * [Exportar a un archivo la definición de las asociaciones de archivo por defecto](#exportar-a-un-archivo-la-definición-de-las-asociaciones-de-archivo-por-defecto)
 * [Importar desde un archivo la definición de las asociaciones de archivo por defecto](#importar-desde-un-archivo-la-definición-de-las-asociaciones-de-archivo-por-defecto)
+* [Desinstalar una actualización](#desinstalar-una-actualización)
 * [Recursos](#recursos)
 
 ***
