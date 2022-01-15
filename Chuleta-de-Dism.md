@@ -46,6 +46,20 @@ Cuando estemos preparando un master, podemos configurar la asociación de extens
 Dism /Online /Import-DefaultAppAssociations:D:\AppAssoc.xml
 ```
 
+# Desinstalar una actualización
+Iniciamos desde una ISO de Windows 10. Cuando aparece el programa de instalación pulsamos [Mayúsculas]+[F10] y se abre el Símbolo del sistema.
+Listamos los paquetes instalados:
+```dosbatch
+dism.exe /Image:c: /Get-Packages /Format:table
+```
+Buscamos el paquete que queremos desinstalar y copiamos su nombre (columna Identidad del paquete).
+Procedemos a desinstalar el paquete:
+```dosbatch
+dism.exe /Image:c: /Remove-Package /PackageName:Package_for_KB4589208~*
+```
+Tras reiniciar el paquete ya no estará instalado.
+
+
 # Recursos
 ## Microsoft Docs
 * [WIM vs. VHD vs. FFU: comparing image file formats](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/wim-vs-ffu-image-file-formats)
