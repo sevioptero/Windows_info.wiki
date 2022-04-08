@@ -12,6 +12,7 @@
 
 # Intune
 * [Administración de aplicaciones Win32 en Microsoft Intune](https://docs.microsoft.com/es-es/mem/intune/apps/apps-win32-app-management)
+* [Intune Win32 App Deployment Detection Methods](https://www.anoopcnair.com/intune-win32-app-deployment-detection-methods/)
 
 # PowerShell
 * [PowerShell Intune Samples](https://github.com/microsoftgraph/powershell-intune-samples)
