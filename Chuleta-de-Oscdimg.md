@@ -28,7 +28,20 @@ oscdimg.exe -m -h "-lCCCOMA_X64FRE_ES-ES_DV9" -u2 -udfver102  -bootdata:2#p0,e,b
 | C:\WinPE\Mount                | Directorio con los archivos a copiar en la imagen ISO.       |
 | C:\WinPE\Output\New_WinPE.iso | Ruta completa al archivo ISO que se va a generar.            |
 
+# Crear un backup de una memoria USB en una imagen ISO
+```dosbatch
+oscdimg -m "-lMemoria_USB" -u2 -udfver102 E:\ D:\Memoria_USB_Bak.iso
+```
+## Explicación de parámetros
 
+| Parámetro                     | Descripción                                                  |
+| ----------------------------- | ------------------------------------------------------------ |
+| -m                            | Ignora el límite de tamaño máximo de una imagen.             |
+| -l                            | Especifica la etiqueta del volumen. No se deben usar espacios. <br />Ejemplo: -lEtiqueta_De_Volumen |
+| -u2                           | Produce una imagen que contiene solo el sistema de archivos UDF. |
+| -udfver102                    | Especifica sistema de archivos UDF versión 1.02              |
+| E:\                | Directorio con los archivos a copiar en la imagen ISO.       |
+| D:\Memoria_USB_Bak.iso | Ruta completa al archivo ISO que se va a generar.            |
 
 # Referencia
 ## Microsoft Docs
