@@ -33,6 +33,7 @@ Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en 
 
 
 # Recopilación de trucos y atajos en Windows
+* [Métodos abreviados de teclado de Windows](https://support.microsoft.com/es-es/windows/m%C3%A9todos-abreviados-de-teclado-de-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec)
 * [What's a computer tip/trick that you think everyone should know?](https://twitter.com/JenMsft/status/1218526323271823360)
 
 # Microsoft Mouse and Keyboard Center
