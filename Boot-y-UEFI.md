@@ -6,10 +6,10 @@
 Confirm-SecureBootUEFI
 ```
 Otra forma:
-`0` = está deshabilitado, `1` = está habilitado.
 ```powershell
 Get-ItemProperty -Path hklm:\System\CurrentControlSet\Control\SecureBoot\State | Select-Object UEFISecureBootEnabled
 ```
+`0` = está deshabilitado, `1` = está habilitado.
 
 # Enlaces
 * [Reparar arranque UEFI en Windows 10](https://es.easeus.com/partition-manager-tips/fix-uefi-boot-in-windows-10.html)
