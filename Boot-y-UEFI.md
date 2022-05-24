@@ -2,6 +2,10 @@
 ***
 
 ## Comprobar si un equipo tiene Secure Boot habilitado
+```powershell
+Confirm-SecureBootUEFI
+```
+Otra forma:
 `0` = está deshabilitado, `1` = está habilitado.
 ```powershell
 Get-ItemProperty -Path hklm:\System\CurrentControlSet\Control\SecureBoot\State | Select-Object UEFISecureBootEnabled
