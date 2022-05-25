@@ -109,3 +109,6 @@ wmic csproduct get uuid
 
 ## Powershell One
 * [WMI Reference for PowerShell](https://powershell.one/wmi/)
+
+## HideAndSec
+* [WMI](https://hideandsec.sh/books/cheatsheets-82c/page/wmi)
