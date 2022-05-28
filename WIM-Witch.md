@@ -1,3 +1,6 @@
+# Vídeos
+* [Getting Started with WIM Witch](https://www.youtube.com/watch?v=0kcwVvHtEtU)
+
 # Autopilot
 * [Windows Autopilot Deployment dispositivos existentes](https://docs.microsoft.com/es-es/mem/autopilot/existing-devices)
 
