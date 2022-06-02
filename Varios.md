@@ -20,6 +20,9 @@ Si por ejemplo queremos iniciar PowerShell desde una aplicación de 32 bits, har
 ```dosbatch
 c:\Windows\sysnative\WindowsPowerShell\v1.0\powershell.exe
 ```
+Fuente: 
+* [The Sysnative Witch Project](https://call4cloud.nl/2021/05/the-sysnative-witch-project/)
+
 
 ## Desactivar experiencias del consumidor de Windows
 Desactivando experiencias del consumidor de Windows evitamos que tras el priemr inicio de sesión en el sistema se instalen aplicaciones recomendadas por Microsoft sin internvención del usuario (Photoshop Elements, etc.).
