@@ -12,6 +12,22 @@
 # Tamaño máximo de ruta
 * [Maximum Path Length Limitation](https://docs.microsoft.com/es-es/windows/win32/fileio/maximum-file-path-limitation)
 
+# Determinar URL de descarga de un archivo
+En las particiones NTFS Windows almacena en los metadatos la URL desde la que se descargó un archivo.
+
+Abrimos un Símbolo del sistema con privilegios de administrador.
+```dosbatch
+notepad EViews12Installer(64-bit).exe:Zone.Identifier
+```
+Nos abre el archivo con los metadatos:
+```
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://eviews.com/
+HostUrl=https://cdn1.eviews.com/EViews12Installer%2864-bit%29.exe
+```
+No funciona con archivos que tengan espacios en el nombre.
+
 # Referencia
 ## Microsoft Docs:
 * [Hard drives and partitions](https://docs.microsoft.com/es-es/windows-hardware/manufacture/desktop/hard-drives-and-partitions).
