@@ -42,6 +42,7 @@
 * [Active Directory Exploitation Cheat-Sheet](https://github.com/Integration-IT/Active-Directory-Exploitation-Cheat-Sheet)
 * [Deep dive: Logging on to Windows](https://techcommunity.microsoft.com/t5/itops-talk-blog/deep-dive-logging-on-to-windows/ba-p/2420705)
 * [Hardentools](https://github.com/securitywithoutborders/hardentools)
+* [Security identifiers](https://docs.microsoft.com/en-us/windows/security/identity-protection/access-control/security-identifiers)
 
 # Varios
 * [Windows 10 release information](https://docs.microsoft.com/en-us/windows/release-health/release-information)
