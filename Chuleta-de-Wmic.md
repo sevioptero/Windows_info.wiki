@@ -90,6 +90,7 @@ wmic csproduct get uuid
 
 # Utilidades
 * [WMI Explorer](https://github.com/vinaypamnani/wmie2/)
+* [SimpleWMIView](https://www.nirsoft.net/utils/simple_wmi_view.html)
 
 
 # Referencia
