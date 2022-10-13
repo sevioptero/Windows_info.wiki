@@ -1,5 +1,9 @@
 Contenido:
 
+# Descarga
+* [Elija entre la versión de 64 bits, 32 y ARM de OneDrive](https://support.microsoft.com/es-es/office/elija-entre-la-versi%C3%B3n-de-64-bits-32-y-arm-de-onedrive-9d36d262-4fc2-4019-a8f6-314ef41a29d1)
+
+# Configuración
 * [Ubicación de las plantillas .adml y .admx](#ubicación-de-las-plantillas-adml-y-admx)
 * [Configurar las cuentas de usuario silenciosamente en OneDrive](#configurar-las-cuentas-de-usuario-silenciosamente-en-onedrive)
 * [Eliminar la configuración de OneDrive](#eliminar-la-configuración-de-onedrive)
