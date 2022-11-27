@@ -55,7 +55,7 @@
 * [Windows 10 message center](https://docs.microsoft.com/es-es/windows/release-information/windows-message-center)
 * [endoflife.date](https://endoflife.date/)
 
-## Erreores
+## Errores
 * [System Error Codes](https://docs.microsoft.com/es-es/windows/win32/debug/system-error-codes)
 * [Microsoft Error Lookup Tool](https://www.microsoft.com/en-us/download/details.aspx?id=100432)
 
