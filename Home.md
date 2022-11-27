@@ -54,8 +54,12 @@
 * [Productos cuyo soporte finaliza en 2020](https://docs.microsoft.com/es-es/lifecycle/end-of-support/end-of-support-2020)
 * [Windows 10 message center](https://docs.microsoft.com/es-es/windows/release-information/windows-message-center)
 * [endoflife.date](https://endoflife.date/)
+
+## Erreores
 * [System Error Codes](https://docs.microsoft.com/es-es/windows/win32/debug/system-error-codes)
 * [Microsoft Error Lookup Tool](https://www.microsoft.com/en-us/download/details.aspx?id=100432)
+
+## KB
 * [Microsoft KB Archive Search](https://mskb.pkisolutions.com/kb/search)
 * [Windows Red Team Cheat Sheet](https://morph3sec.com/2019/07/16/Windows-Red-Team-Cheat-Sheet/)
 * [Pósteres del proceso de implementación de Windows 10](https://docs.microsoft.com/es-es/windows/deployment/windows-10-deployment-posters)
