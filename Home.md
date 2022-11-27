@@ -45,6 +45,7 @@
 * [Security identifiers](https://docs.microsoft.com/en-us/windows/security/identity-protection/access-control/security-identifiers)
 
 # Varios
+## End of life
 * [Windows 10 release information](https://docs.microsoft.com/en-us/windows/release-health/release-information)
 * [Información de versión de Windows 10](https://docs.microsoft.com/es-es/windows/release-information/)
 * [Buscar información sobre el ciclo de vida de los productos y servicios](https://docs.microsoft.com/es-es/lifecycle/products/)
@@ -52,6 +53,7 @@
 * [Hoja de datos del ciclo de vida de Windows](https://support.microsoft.com/es-es/help/13853/windows-lifecycle-fact-sheet)
 * [Productos cuyo soporte finaliza en 2020](https://docs.microsoft.com/es-es/lifecycle/end-of-support/end-of-support-2020)
 * [Windows 10 message center](https://docs.microsoft.com/es-es/windows/release-information/windows-message-center)
+* [endoflife.date](https://endoflife.date/)
 * [System Error Codes](https://docs.microsoft.com/es-es/windows/win32/debug/system-error-codes)
 * [Microsoft Error Lookup Tool](https://www.microsoft.com/en-us/download/details.aspx?id=100432)
 * [Microsoft KB Archive Search](https://mskb.pkisolutions.com/kb/search)
