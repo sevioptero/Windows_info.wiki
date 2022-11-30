@@ -74,6 +74,7 @@
 * [In the SCCM Lab](https://sccmf12twice.com/2019/05/in-the-sccm-lab/)
 * [AutomatedLab](https://github.com/AutomatedLab/AutomatedLab)
 * [Microsoft Endpoint Manager evaluation lab kit now available as free download](https://techcommunity.microsoft.com/t5/microsoft-endpoint-manager-blog/microsoft-endpoint-manager-evaluation-lab-kit-now-available-as/ba-p/1676367)
+* [Deployment guides for Microsoft 365](https://setup.microsoft.com/)
 
 # Windows Evaluaciones
 * [Windows 10 Enterprise Evaluación](https://www.microsoft.com/es-es/evalcenter/evaluate-windows-10-enterprise)
