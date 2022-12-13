@@ -56,6 +56,19 @@ Eliminando la instancia \\PC01\ROOT\CIMV2:Win32_Printer.DeviceID="HP Color Laser
 Instancia eliminada correctamente.
 ```
 # Hardware
+## Consultar número de serie de la placa base
+El número de serie de la placa base puede ser distinto del número de serie del equipo.
+```
+wmic baseboard get serialnumber
+```
+
+## Consultar número de serie del equipo
+El número de serie de la placa base puede ser distinto del número de serie del equipo.
+```
+wmic bios get serialnumber
+```
+
+
 ## Consultar datos sobre la BIOS del sistema
 ```
 wmic bios get Manufacturer, SMBIOSBIOSVersion, Version
