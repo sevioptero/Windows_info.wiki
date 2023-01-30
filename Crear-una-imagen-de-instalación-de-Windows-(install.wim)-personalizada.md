@@ -146,8 +146,8 @@ Hecho esto, eliminamos el archivo install.wim del directorio sources del medio d
 * [Split-WindowsImage](https://docs.microsoft.com/es-es/powershell/module/dism/split-windowsimage)
 
 ## Microsoft
-* [Información de versión de Windows 10](https://www.microsoft.com/es-es/itpro/windows-10/release-information)
-* [Historial de actualizaciones de Windows 10](https://support.microsoft.com/es-es/help/4099479/windows-10-update-history)
+* [Información de versión de Windows 10](https://learn.microsoft.com/es-es/windows/release-health/release-information)
+* [Historial de actualizaciones de Windows 10](https://support.microsoft.com/es-es/topic/historial-de-actualizaciones-de-windows-10-8127c2c6-6edf-4fdf-8b9f-0f7be1ef3562)
 
 ## Mike's Tech Blog
 * [Optimizing Win10 OS Upgrade WIM Sizes](https://miketerrill.net/2018/06/23/optimizing-win10-os-upgrade-wim-sizes/)
