@@ -93,7 +93,7 @@ bcdedit /set {NewGUID} systemroot \windows
 * [Editing Boot Options](https://docs.microsoft.com/es-es/windows-hardware/drivers/devtest/editing-boot-options)
 
 ## Microsoft MSDN:
-* [BCDEdit Options Reference](https://msdn.microsoft.com/library/windows/hardware/ff542205)
+* [BCDEdit Options Reference](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/bcd-boot-options-reference)
 
 ## Win10-guru
 * [Make Windows Boot menu work for you](https://win10.guru/make-windows-boot-menu-work-for-you/)
