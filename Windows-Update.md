@@ -52,7 +52,7 @@ Sustituiremos `True` por `False` para deshabilitarla.
 * [Windows Update MiniTool](https://www.majorgeeks.com/files/details/windows_update_minitool.html)
 * [Módulo PS PSWindowsUpdate](https://www.powershellgallery.com/packages/PSWindowsUpdate/)
 * [UUP dump](https://uupdump.ml/)
-* [Windows Update Restore](http://windowsupdaterestored.com/)
+* [Windows Update Restored](http://windowsupdaterestored.com/)
 
 # HP
 * [HP Commercial Systems Automatic BIOS Update Through Windows Update Whitepaper](https://t.co/hd3eBNFmRG)
