@@ -1,6 +1,6 @@
 # Lanzar el Administrador de tareas
 
-<kbd>Ctrl</kbd> + <kdb>Shift</kdb> + <kdb>Esc</kdb>
+<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd>
 
 # Reiniciar driver gráfico de Windows
 <kdb>WIN</kdb> + <kdb>Ctrl</kdb> + <kdb>Shift</kdb> + <kdb>B</kdb>
