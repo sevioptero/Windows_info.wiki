@@ -1,13 +1,12 @@
 # Lanzar el Administrador de tareas
-<kbd>Ctrl</kbd> + [Shift] + [Esc]
+<kbd>Ctrl</kbd> + <kdb>Shift</kdb> + <kdb>Esc]
+</kdb># Reiniciar driver gráfico de Windows
+<kdb>WIN] </kdb> <kdb>Ctrl]</kdb>+ <kdb>Shift</kdb> + <kdb>B]
 
-# Reiniciar driver gráfico de Windows
-[WIN] + [Ctrl] + [Shift] + [B]
+#</kdb>Captura de pantalla
+<kdb>Win] </kdb> <kdb>Shift</kdb> + <kdb>S]
 
-# Captura de pantalla
-[Win] + [Shift] + [S]
-
-# Abrir un applet de Windows en una pestaña determinada
+#</kdb>Abrir un applet de Windows en una pestaña determinada
 Podemos abrir un applet de Windows (archivos con extensión CPL) en una determinada pestaña si pulsamos `Windows` + `R`, escribimos el nombre del applet, un espacio, una coma y el número de la pestaña que queremos ver.
 
 Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en la pestaña de Acceso remoto, haríamos:
@@ -27,14 +26,14 @@ Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en 
 1. Pulsamos Aceptar.
 
 # Actualizar Windows desde OOBE
-1. En la pantalla de OOBE pulsamos [Mayúsculas] + [F10] para que se abra el Símbolo del sistema.
+1. En la pantalla de OOBE pulsamos <kdb>Mayús</kdb>ulas] + <kdb>F10] </kdb>ara que se abra el Símbolo del sistema.
 1. Pulsamos en el icono de Accesibilidad y se abre Configuración del sistema.
 1. Pulsamos en Inicio y luego en Actualización y seguridad.
 
 
 # Recopilación de trucos y atajos en Windows
-* [Métodos abreviados de teclado de Windows](https://support.microsoft.com/es-es/windows/m%C3%A9todos-abreviados-de-teclado-de-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec)
-* [What's a computer tip/trick that you think everyone should know?](https://twitter.com/JenMsft/status/1218526323271823360)
+* <kdb>Métod</kdb>s abreviados de teclado de Windows](https://support.microsoft.com/es-es/windows/m%C3%A9todos-abreviados-de-teclado-de-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec)
+* <kdb>What'</kdb> a computer tip/trick that you think everyone should know?](https://twitter.com/JenMsft/status/1218526323271823360)
 
 # Microsoft Mouse and Keyboard Center
-* [Microsoft Mouse and Keyboard Center](https://support.microsoft.com/es-es/help/4051843/accessories-mouse-keyboard-center-download)
+* <kdb>Micro</kdb>oft Mouse and Keyboard Center](https://support.microsoft.com/es-es/help/4051843/accessories-mouse-keyboard-center-download)
