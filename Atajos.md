@@ -3,16 +3,16 @@
 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd>
 
 # Reiniciar driver gráfico de Windows
-<kdb>WIN</kdb> + <kdb>Ctrl</kdb> + <kdb>Shift</kdb> + <kdb>B</kdb>
+<kbd>WIN</kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>
 
 # Captura de pantalla
-<kdb>Win</kdb> + <kdb>Shift</kdb> + <kdb>S</kdb>
+<kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>
 
 # Abrir un applet de Windows en una pestaña determinada
-Podemos abrir un applet de Windows (archivos con extensión CPL) en una determinada pestaña si pulsamos <kdb>Windows</kdb> + <kdb>R</kdb>, escribimos el nombre del applet, un espacio, una coma y el número de la pestaña que queremos ver.
+Podemos abrir un applet de Windows (archivos con extensión CPL) en una determinada pestaña si pulsamos <kbd>Windows</kbd> + <kbd>R</kbd>, escribimos el nombre del applet, un espacio, una coma y el número de la pestaña que queremos ver.
 
 Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en la pestaña de Acceso remoto, haríamos:
-1. Pulsamos <kdb>Windows</kdb> + <kdb>R</kdb>.
+1. Pulsamos <kbd>Windows</kbd> + <kbd>R</kbd>.
 1. Escribimos:
    ```
    sysdm.cpl ,5
@@ -20,7 +20,7 @@ Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en 
 1. Pulsamos Aceptar.
 
 # Acceso rápido a Obtener acceso a trabajo o escuela
-1. Pulsamos <kdb>Windows</kdb> + <kdb>R</kdb>.
+1. Pulsamos <kbd>Windows</kbd> + <kbd>R</kbd>.
 1. Escribimos:
    ```
    ms-settings:workplace
@@ -28,7 +28,7 @@ Por ejemplo, para iniciar el applet de Propiedades del sistema, iniciándose en 
 1. Pulsamos Aceptar.
 
 # Actualizar Windows desde OOBE
-1. En la pantalla de OOBE pulsamos <kdb>Mayúsulas</kdb> + <kdb>F10</kdb> para que se abra el Símbolo del sistema.
+1. En la pantalla de OOBE pulsamos <kbd>Mayúsulas</kbd> + <kbd>F10</kbd> para que se abra el Símbolo del sistema.
 1. Pulsamos en el icono de Accesibilidad y se abre Configuración del sistema.
 1. Pulsamos en Inicio y luego en Actualización y seguridad.
 
