@@ -1,5 +1,5 @@
 # Lanzar el Administrador de tareas
-[Ctrl] + [Shift] + [Esc]
+<kbd>Ctrl</kbd> + [Shift] + [Esc]
 
 # Reiniciar driver gráfico de Windows
 [WIN] + [Ctrl] + [Shift] + [B]
