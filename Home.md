@@ -9,6 +9,7 @@
 * [Remove Built-in apps for Windows 10 version 1903](https://www.scconfigmgr.com/2019/05/03/remove-built-in-apps-for-windows-10-version-1903/)
 * [Entorno de desarrollo de Windows](https://docs.microsoft.com/es-es/windows/dev-environment/)
 * [Obtener un entorno de desarrollo de Windows 10](https://developer.microsoft.com/es-es/windows/downloads/virtual-machines/)
+* [Create a free lab for Microsoft 365 and Intune](https://4sysops.com/archives/create-a-free-lab-for-microsoft-365-and-intune/)
 
 # KMS y licencias
 * [Claves de configuración de cliente KMS](https://docs.microsoft.com/es-es/windows-server/get-started/kmsclientkeys)
