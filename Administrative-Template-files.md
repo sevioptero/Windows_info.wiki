@@ -70,6 +70,9 @@ copy /Y %localappdata%\Microsoft\OneDrive\%Version%\adm\es\OneDrive.adml %windir
 ## Mozilla Firefox
 * [Mozilla Firefox - Policy-templates](https://github.com/mozilla/policy-templates).
 
+## Microsoft Edge
+* [Microsoft Edge - Policy-templates](https://www.microsoft.com/es-es/edge/business/download)
+
 # Varios
 ## Microsoft Desktop Optimization Pack
 * [Plantillas administrativas de Microsoft Desktop Optimization Pack](https://www.microsoft.com/es-es/download/details.aspx?id=55531).
