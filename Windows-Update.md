@@ -53,6 +53,7 @@ Sustituiremos `True` por `False` para deshabilitarla.
 * [Módulo PS PSWindowsUpdate](https://www.powershellgallery.com/packages/PSWindowsUpdate/)
 * [UUP dump](https://uupdump.ml/)
 * [Windows Update Restored](http://windowsupdaterestored.com/)
+* [Legacy Update](https://legacyupdate.net/)
 
 # HP
 * [HP Commercial Systems Automatic BIOS Update Through Windows Update Whitepaper](https://t.co/hd3eBNFmRG)
